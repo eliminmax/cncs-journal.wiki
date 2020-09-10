@@ -1,0 +1,1 @@
+This wiki is for my tech journal for classes at Champlain College.
