@@ -1,3 +1,5 @@
+***TODO: ADD IMAGES***
+
 ## Setting Up Active Directory Domain Services on a custom local domain
 *(On MS Windows Server 2019)*
 
