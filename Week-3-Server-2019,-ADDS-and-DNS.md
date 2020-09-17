@@ -20,6 +20,6 @@
 
 ***IMPORTANT NOTE: do not just change the Description. I overlooked this, and had to go back after rebooting, and reboot a second time.***
 
-    ![Screenshot of the System Properties window, with the Change button highlighted](https://raw.githubusercontent.com/eliminmax/cncs_journal/master/wiki_images/sys255/lab_2/windows_server_19_server_manager_3.png)
+    ![Screenshot of the System Properties window](https://raw.githubusercontent.com/eliminmax/cncs_journal/master/wiki_images/sys255/lab_2/windows_server_19_server_manager_3.png)
 
 5. Set the new hostname and reboot.
