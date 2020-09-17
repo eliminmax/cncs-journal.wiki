@@ -18,8 +18,6 @@
 
 4. Click the **Computer Name**, and, in the configuration window that comes up, click the **Change...** button.
 
-***IMPORTANT NOTE: do not just change the Description. I overlooked this, and had to go back after rebooting, and reboot a second time.***
-
     ![Screenshot of the System Properties window](https://raw.githubusercontent.com/eliminmax/cncs_journal/master/wiki_images/sys255/lab_2/windows_server_19_server_manager_3.png)
 
 5. Set the new hostname and reboot.
