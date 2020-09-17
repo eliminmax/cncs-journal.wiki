@@ -2,7 +2,7 @@
 
 ## Configuring the Server using:
 ### Setting the Hostname and IP
-0. Open the *Server Manager* app. On the sidebar, click **Local Server**.
+0. Open the **Server Manager** app. On the sidebar, click **Local Server**.
 
     ![Screenshot of Server Manager UI](https://raw.githubusercontent.com/eliminmax/cncs_journal/master/wiki_images/sys255/lab_2/windows_server_19_server_manager_0.png)
 
