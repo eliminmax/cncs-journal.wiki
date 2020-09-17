@@ -1,0 +1,1 @@
+Page was renamed. Find it [here](https://github.com/eliminmax/cncs_journal/wiki/Week-2-Environment-Setup-Working-Notes).
