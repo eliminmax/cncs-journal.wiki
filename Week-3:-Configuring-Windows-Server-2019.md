@@ -18,6 +18,4 @@
 
     ![Screenshot of the System Properties window](https://raw.githubusercontent.com/eliminmax/cncs_journal/master/wiki_images/sys255/lab_2/windows_server_19_server_manager_3.png)
 
-*IMPORTANT NOTE: do not just change the Computer Description. I overlooked this, and had to go back and fix it.*
-
 5. Set the new hostname and reboot.
