@@ -1,10 +1,12 @@
-## SYS 255
-### Working Notes:
-[Week 1: Environment Setup](https://github.com/eliminmax/cncs_journal/wiki/Week-1-Environment-Setup-Working-Notes)
-
-[Week 2: Windows Server 2019, AD DS, and DNS](https://github.com/eliminmax/cncs_journal/wiki/Week-2-Server-2019,-ADDS-and-DNS-Working-Notes)
-
-[Week 3: Linux](https://github.com/eliminmax/cncs_journal/wiki/Week-3-Linux-Working-Notes)
+## SYS 255 Working Notes:
+* [Week 1: Environment Setup](https://github.com/eliminmax/cncs_journal/wiki/Week-1-Environment-Setup-Working-Notes)
+* [Week 2: Win Server '19, AD DS, & DNS](https://github.com/eliminmax/cncs_journal/wiki/Week-2-Server-2019,-ADDS-and-DNS-Working-Notes)
+* [Week 3: Linux](https://github.com/eliminmax/cncs_journal/wiki/Week-3-Linux-Working-Notes)
 
 ## Quick Guides
 *Not super detailed, but (hopefully) make for a useful quick reference/refresher.*
+
+* [AD DD & DNS Setup](https://github.com/eliminmax/cncs_journal/wiki/AD-DS-and-DNS-Setup)
+* [Win Server '19 Setup](https://github.com/eliminmax/cncs_journal/wiki/Configuring-Windows-Server-2019)
+* [CentOS hostname & IP](https://github.com/eliminmax/cncs_journal/wiki/CentOS-Setup:-Hostname-and-Static-IP)
+* [CentOS create user](https://github.com/eliminmax/cncs_journal/wiki/CentOS-Setup:-Create-a-user-and-set-password)
