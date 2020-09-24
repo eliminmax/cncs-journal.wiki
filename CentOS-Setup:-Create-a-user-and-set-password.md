@@ -1,4 +1,4 @@
-> ***NOTE:** There are plenty of in-depth guides to the useradd and passwd commands on the internet, such as [this one on useradd](https://www.computerhope.com/unix/useradd.htm), and [this one on passwd](https://www.computerhope.com/unix/upasswor.htm), both from [Computer Hope](https://www.computerhope.com/). This is just a quick overview of how to use them in some very straightforward cases.*
+> ***NOTE:** There are plenty of in-depth guides to the useradd and passwd commands on the internet, such as [this one on useradd](https://www.computerhope.com/unix/useradd.htm), and [this one on passwd](https://www.computerhope.com/unix/upasswor.htm), both from [Computer Hope](https://www.computerhope.com/). This is just a quick overview of how to use them in a very straightforward case.*
 
 To add a user through the command line, use the `useradd` command.
 
