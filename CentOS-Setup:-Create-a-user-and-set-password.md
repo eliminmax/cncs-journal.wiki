@@ -2,7 +2,7 @@
 
 To add a user through the command line, use the `useradd` command.
 
-As an example, this run this command (as root) to add a user called **eli**, with a base directory of **/home/eli/**, and a member of the group **wheel**: `useradd -d /home/eli -G wheel -m eli`.
+As an example, run this command (as root) to add a user called **eli**, with a base directory of **/home/eli/**, and set that user to be a member of the group **wheel**: `useradd -d /home/eli -G wheel -m eli`.
 
 Breaking the options used here down:
 * `-d /home/eli`: set the home directory to the desired directory
