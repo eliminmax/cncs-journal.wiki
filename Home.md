@@ -1,1 +1,16 @@
-This wiki is for my tech journal for classes at Champlain College.
+# SYS-255
+
+## Working Notes
+
+> *These are my working notes for each of my SYS-255 Labs:*
+* [Week 1: Environment Setup](https://github.com/eliminmax/cncs_journal/wiki/Week-1-Environment-Setup-Working-Notes)
+* [Week 2: Win Server '19, AD DS, & DNS](https://github.com/eliminmax/cncs_journal/wiki/Week-2-Server-2019,-ADDS-and-DNS-Working-Notes)
+* [Week 3: Linux](https://github.com/eliminmax/cncs_journal/wiki/Week-3-Linux-Working-Notes)
+
+## Quick Guides
+ > *Simple step-by-step guides for things that I did in labs for class. Mostly for my own future reference, but freely available to anyone who happens upon this wiki. Not super detailed, but (hopefully) make for a useful quick reference/refresher.*
+
+* [AD DD and DNS Setup](https://github.com/eliminmax/cncs_journal/wiki/AD-DS-and-DNS-Setup)
+* [Configuring Windows Server 2019](https://github.com/eliminmax/cncs_journal/wiki/Configuring-Windows-Server-2019)
+* [CentOS Setup: Hostname and Static IP](https://github.com/eliminmax/cncs_journal/wiki/CentOS-Setup:-Hostname-and-Static-IP)
+* [CentOS Setup: Create a user and set password](https://github.com/eliminmax/cncs_journal/wiki/CentOS-Setup:-Create-a-user-and-set-password)
