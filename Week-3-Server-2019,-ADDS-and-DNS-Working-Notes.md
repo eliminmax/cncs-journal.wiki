@@ -1,8 +1,8 @@
 *(This week, I decided to document my process in more detail, in part as a way to get a better sense of how to use GitHub's Wiki functionality. Links to my documentation below)*
 
-> [Configuring Windows Server 2019](https://github.com/eliminmax/cncs_journal/wiki/Week-3:-Configuring-Windows-Server-2019)
+> [Configuring Windows Server 2019](https://github.com/eliminmax/cncs_journal/wiki/Configuring-Windows-Server-2019)
 
-> [AD DS Setup](https://github.com/eliminmax/cncs_journal/wiki/Week-3:-AD-DS-Setup)
+> [AD DS Setup](https://github.com/eliminmax/cncs_journal/wiki/AD-DS-and-DNS-Setup)
 
 # Working Notes
 
