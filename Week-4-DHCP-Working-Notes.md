@@ -1,7 +1,7 @@
 DHCP Setup Guides:
 > [CentOS: Set Up DHCP Service](https://github.com/eliminmax/cncs_journal/wiki/CentOS:-Set-Up-DHCP-Service)
 
-> link
+> [Windows 10: Accessing IPv4 Settings](https://github.com/eliminmax/cncs_journal/wiki/Windows-10:-Accessing-IPv4-Settings)
 
 vi Guide:
 > [Basic how to for vi](https://github.com/eliminmax/cncs_journal/wiki/Basic-how-to-for-vi)
