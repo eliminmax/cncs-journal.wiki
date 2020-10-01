@@ -11,3 +11,4 @@
 * [Win Server '19 Setup](https://github.com/eliminmax/cncs_journal/wiki/Configuring-Windows-Server-2019)
 * [CentOS hostname & IP](https://github.com/eliminmax/cncs_journal/wiki/CentOS-Setup:-Hostname-and-Static-IP)
 * [CentOS create user](https://github.com/eliminmax/cncs_journal/wiki/CentOS-Setup:-Create-a-user-and-set-password)
+* [Basic vi commands](https://github.com/eliminmax/cncs_journal/wiki/Basic-how-to-for-vi)
