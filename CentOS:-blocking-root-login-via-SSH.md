@@ -1,0 +1,1 @@
+To block root logins via SSH, locate the entry `PermitRootLogin`. If it is commented, (i.e. if the line begins with `#`), uncomment it. If the full line is `PermitRootLogin yes`, change it to `PermitRootLogin no`.
