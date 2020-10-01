@@ -8,7 +8,7 @@ vi Guide:
 
 # Working Notes
 
-## INTRODUCING THE HIT NEW MYSTERY/HORROR SERIES: NIGHTMARISH VM-CEPTION
+## INTRODUCING THE HIT NEW MYSTERY/HORROR/ADVENTURE SERIES: NIGHTMARISH VM-CEPTION
 ### Nightmarish VM-ception and the mystery of the glitchy cursor
 Starting this week, instead of accessing the network that the lab VMs are on using VMWare Horizon, I decided to try connecting with a VPN. I had tried that previously on my laptop, but the school network's VPN software doesn't seem to play nice with Linux desktops. The difference this time is that I'm connecting via my Windows 10 VM, rather than my host OS, which is an Ubuntu-based Linux distro. As I'm writing this, there's been one problem, and as I'm writing this, I have no idea whether it's with the VSphere software, my VSphere Windows 10 VM, my local Windows 10 VM, my VirtualBox installation, or my Kubuntu host. Enabling "Display Cursor Trail" on the VSphere Windows 10 VM fixes it, but also can be a bit jarring on its own.
 
