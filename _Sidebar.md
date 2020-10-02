@@ -7,9 +7,13 @@
 ## Quick Guides
 *Not super detailed, but (hopefully) make for a useful quick reference/refresher.*
 
+### Windows Server
 * [AD DS & DNS Setup](https://github.com/eliminmax/cncs_journal/wiki/AD-DS-and-DNS-Setup)
 * [Win Server '19 Setup](https://github.com/eliminmax/cncs_journal/wiki/Configuring-Windows-Server-2019)
-* [CentOS hostname & IP](https://github.com/eliminmax/cncs_journal/wiki/CentOS-Setup:-Hostname-and-Static-IP)
-* [CentOS create user](https://github.com/eliminmax/cncs_journal/wiki/CentOS-Setup:-Create-a-user-and-set-password)
+
+### Linux
+* [create user](https://github.com/eliminmax/cncs_journal/wiki/CentOS-Setup:-Create-a-user-and-set-password)
 * [Basic vi commands](https://github.com/eliminmax/cncs_journal/wiki/Basic-how-to-for-vi)
 * [Block SSH root login](https://github.com/eliminmax/cncs_journal/wiki/CentOS:-blocking-root-login-via-SSH)
+* [CentOS hostname & IP](https://github.com/eliminmax/cncs_journal/wiki/CentOS-Setup:-Hostname-and-Static-IP)
+* [groups & permissions](https://github.com/eliminmax/cncs_journal/wiki/Linux-Groups-and-File-Permissions)
