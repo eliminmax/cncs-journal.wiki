@@ -9,11 +9,13 @@
 * [Week 4: DHCP](https://github.com/eliminmax/cncs_journal/wiki/Week-4-DHCP-Working-Notes)
 
 ## Quick Guides
- > *Simple step-by-step guides for things that I did in labs and assignments for class. Mostly for my own future reference, but freely available to anyone who happens upon this wiki. Not super detailed, but (hopefully) make for a useful quick reference/refresher.*
-
+> *Simple step-by-step guides for things that I did in labs and assignments for class. Mostly for my own future reference, but freely available to anyone who happens upon this wiki. Not super detailed, but (hopefully) make for a useful quick reference/refresher.*
+### Windows Server 2019
 * [AD DD and DNS Setup](https://github.com/eliminmax/cncs_journal/wiki/AD-DS-and-DNS-Setup)
 * [Configuring Windows Server 2019](https://github.com/eliminmax/cncs_journal/wiki/Configuring-Windows-Server-2019)
+### Linux
 * [CentOS Setup: Hostname and Static IP](https://github.com/eliminmax/cncs_journal/wiki/CentOS-Setup:-Hostname-and-Static-IP)
 * [CentOS Setup: Create a user and set password](https://github.com/eliminmax/cncs_journal/wiki/CentOS-Setup:-Create-a-user-and-set-password)
 * [CentOS: blocking root login via SSH](https://github.com/eliminmax/cncs_journal/wiki/CentOS:-blocking-root-login-via-SSH)
 * [Basic how to for vi](https://github.com/eliminmax/cncs_journal/wiki/Basic-how-to-for-vi)
+* [Linux Groups and File Permissions](https://github.com/eliminmax/cncs_journal/wiki/Linux-Groups-and-File-Permissions)
