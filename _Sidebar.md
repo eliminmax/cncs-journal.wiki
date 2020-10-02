@@ -9,11 +9,11 @@
 
 ### Windows Server
 * [AD DS & DNS Setup](https://github.com/eliminmax/cncs_journal/wiki/AD-DS-and-DNS-Setup)
-* [Win Server '19 Setup](https://github.com/eliminmax/cncs_journal/wiki/Configuring-Windows-Server-2019)
+* [Server Configuration](https://github.com/eliminmax/cncs_journal/wiki/Configuring-Windows-Server-2019)
 
 ### Linux
-* [create user](https://github.com/eliminmax/cncs_journal/wiki/CentOS-Setup:-Create-a-user-and-set-password)
-* [Basic vi commands](https://github.com/eliminmax/cncs_journal/wiki/Basic-how-to-for-vi)
+* [Create a User](https://github.com/eliminmax/cncs_journal/wiki/CentOS-Setup:-Create-a-user-and-set-password)
+* [Basic vi/vim commands](https://github.com/eliminmax/cncs_journal/wiki/Basic-how-to-for-vi)
 * [Block SSH root login](https://github.com/eliminmax/cncs_journal/wiki/CentOS:-blocking-root-login-via-SSH)
-* [CentOS hostname & IP](https://github.com/eliminmax/cncs_journal/wiki/CentOS-Setup:-Hostname-and-Static-IP)
-* [groups & permissions](https://github.com/eliminmax/cncs_journal/wiki/Linux-Groups-and-File-Permissions)
+* [Hostname & IP](https://github.com/eliminmax/cncs_journal/wiki/CentOS-Setup:-Hostname-and-Static-IP)
+* [Groups & Permissions](https://github.com/eliminmax/cncs_journal/wiki/Linux-Groups-and-File-Permissions)
