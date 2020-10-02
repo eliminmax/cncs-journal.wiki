@@ -21,8 +21,3 @@ I changed my setup a bit, installing the VSphere Client within my VM, so that I 
 
 ### Nightmarish VM-ception and the great vi escape
 When editing the DHCP config file with `vi`, I ran into a problem. To exit vi, first, you must first switch from insert mode to command mode, which requires hitting escape. Because I accessed VSphere through a browser, hitting escape also took me out of fullscreen. Not the end of the world, but an annoyance nonetheless. My workaround is not to have anything in fullscreen, but that can get annoying, with my host OS bottom panel, the VirtualBox User Interface, Local Windows 10 VM taskbar, the Firefox user interface, the VSphere control panel, and the VSphere VM taskbar all taking up screen space. I will change the Firefox settings in my VM, so that a different key or combination exits fullscreen after I complete the lab so that this doesn't happen again.
-
-***
-
-## Notes on Wireshark Capture of DHCP request:
-
