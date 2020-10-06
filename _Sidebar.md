@@ -3,7 +3,7 @@
 * [Week 2: Win Server '19, AD DS, & DNS](https://github.com/eliminmax/cncs_journal/wiki/Week-2-Server-2019,-ADDS-and-DNS-Working-Notes)
 * [Week 3: Linux](https://github.com/eliminmax/cncs_journal/wiki/Week-3-Linux-Working-Notes)
 * [Week 4: DHCP](https://github.com/eliminmax/cncs_journal/wiki/Week-4-DHCP-Working-Notes)
-
+* [Week 5: AD DS](https://github.com/eliminmax/cncs_journal/wiki/Week-5-ADDS-Working-Notes)
 ## Quick Guides
 *Not super detailed, but (hopefully) make for a useful quick reference/refresher.*
 
