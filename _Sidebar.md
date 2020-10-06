@@ -14,8 +14,8 @@
 * [IPv4 Settings](https://github.com/eliminmax/cncs_journal/wiki/Windows-10:-Accessing-IPv4-Settings)
 
 ### Linux
-* [Create a User](https://github.com/eliminmax/cncs_journal/wiki/CentOS-Setup:-Create-a-user-and-set-password)
-* [Basic vi/vim commands](https://github.com/eliminmax/cncs_journal/wiki/Basic-how-to-for-vi)
-* [Block SSH root login](https://github.com/eliminmax/cncs_journal/wiki/CentOS:-blocking-root-login-via-SSH)
 * [Hostname & IP](https://github.com/eliminmax/cncs_journal/wiki/CentOS-Setup:-Hostname-and-Static-IP)
+* [Create a User](https://github.com/eliminmax/cncs_journal/wiki/CentOS-Setup:-Create-a-user-and-set-password)
+* [Block SSH root login](https://github.com/eliminmax/cncs_journal/wiki/CentOS:-blocking-root-login-via-SSH)
+* [Basic vi/vim commands](https://github.com/eliminmax/cncs_journal/wiki/Basic-how-to-for-vi)
 * [Groups & Permissions](https://github.com/eliminmax/cncs_journal/wiki/Linux-Groups-and-File-Permissions)
