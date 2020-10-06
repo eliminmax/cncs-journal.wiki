@@ -10,6 +10,7 @@
 ### Windows Server
 * [AD DS & DNS Setup](https://github.com/eliminmax/cncs_journal/wiki/AD-DS-and-DNS-Setup)
 * [Server Configuration](https://github.com/eliminmax/cncs_journal/wiki/Configuring-Windows-Server-2019)
+* [AD DS: GPOs](https://github.com/eliminmax/cncs_journal/wiki/AD-DS:-Group-Policy-Objects)
 
 ### Linux
 * [Create a User](https://github.com/eliminmax/cncs_journal/wiki/CentOS-Setup:-Create-a-user-and-set-password)
