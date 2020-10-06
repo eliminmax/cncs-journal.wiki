@@ -13,6 +13,9 @@
 ### Windows Server 2019
 * [AD DD and DNS Setup](https://github.com/eliminmax/cncs_journal/wiki/AD-DS-and-DNS-Setup)
 * [Configuring Windows Server 2019](https://github.com/eliminmax/cncs_journal/wiki/Configuring-Windows-Server-2019)
+* [AD DS: Group Policy Objectss](https://github.com/eliminmax/cncs_journal/wiki/AD-DS:-Group-Policy-Objects)
+* [Windows 10: AccessingIPv4 Settings](https://github.com/eliminmax/cncs_journal/wiki/Windows-10:-Accessing-IPv4-Settings)
+
 ### Linux
 * [CentOS Setup: Hostname and Static IP](https://github.com/eliminmax/cncs_journal/wiki/CentOS-Setup:-Hostname-and-Static-IP)
 * [CentOS Setup: Create a user and set password](https://github.com/eliminmax/cncs_journal/wiki/CentOS-Setup:-Create-a-user-and-set-password)
