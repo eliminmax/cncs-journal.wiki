@@ -1,7 +1,6 @@
-***TODO: ADD IMAGES***
+> This is made for Windows Server 2019 Standard Edition version 1809, and I can not guarantee it works on any other version of Windows Server.
 
 ## Setting Up Active Directory Domain Services on a custom local domain
-*(On MS Windows Server 2019)*
 
 0. Within the Windows Server OS, open **Server Manager**, and switch to the **Local Server** tab on the sidebar.
 
@@ -38,8 +37,14 @@
 
 ## Add users to the network
 
-0. Once again starting within **Server Manager**, switch to the **AD DS** tab, and right click the server. This time, click **`Active Directory Users and Computers`**.
+0. Starting within **Server Manager**, switch to the **AD DS** tab, and right click the server. Click **`Active Directory Users and Computers`**.
 
-1. Find the `Users` directory, right click it, and select **`New > User`**. Enter the user information.
+1. Find the desired location, right click it, and select **`New > User`**. Enter the user information.
 
-2. ***If you want the user to be a Domain Admin***, right click the User object, select **`Add to a group...`**, and add "Domain Admins" to the *Object Names* List
+2. ***If you want the user to be a part of a group***, right click the User object, select **`Add to a group...`**, and add the group's name to the *Object Names* List
+
+## Add other objects to the network
+
+0. Starting within **Server Manager**, switch to the **AD DS** tab, and right click the server. Click **`Active Directory Users and Computers`**.
+
+1. Find the desired location, right click it, and select **`New > <desired object type>`**. Enter the object name, and select the desired settings.
