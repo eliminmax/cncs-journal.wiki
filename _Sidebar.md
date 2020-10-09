@@ -22,6 +22,6 @@
 * [Hostname & IP](https://github.com/eliminmax/cncs_journal/wiki/CentOS-Setup:-Hostname-and-Static-IP)
 * [Create a User](https://github.com/eliminmax/cncs_journal/wiki/CentOS-Setup:-Create-a-user-and-set-password)
 * [Block SSH root login](https://github.com/eliminmax/cncs_journal/wiki/CentOS:-blocking-root-login-via-SSH)
+* [CentOS DHCP](https://github.com/eliminmax/cncs_journal/wiki/CentOS:-Set-Up-DHCP-Service)
 * [Basic vi/vim commands](https://github.com/eliminmax/cncs_journal/wiki/Basic-how-to-for-vi)
 * [Groups & Permissions](https://github.com/eliminmax/cncs_journal/wiki/Linux-Groups-and-File-Permissions)
-* [CentOS DHCP](https://github.com/eliminmax/cncs_journal/wiki/CentOS:-Set-Up-DHCP-Service)
