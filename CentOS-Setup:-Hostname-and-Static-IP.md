@@ -16,7 +16,7 @@ PREFIX=<Subnet Mask Size>
 GATEWAY=<Default Gateway>
 DNS1=<DNS Server>
 ```
-Additionally, to specify a Search Domain, add the line 'DOMAIN=<search.domain>'
+Additionally, to specify a Search Domain, add the line `DOMAIN=<search.domain>`
 
 As a more concrete example, if you were setting up a static IP of 192.168.1.140 on the network 192.168.1.128/25, with a default gateway of 192.168.1.129, and Cloudflare's `1.1.1.1` DNS server, and the search domain `example.local`, you would want to use the following values:
 ```
