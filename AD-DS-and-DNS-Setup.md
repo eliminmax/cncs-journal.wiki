@@ -31,7 +31,8 @@
 
 5. On the device you want to add, change the DNS Server to the IP address of the server you've been working on.
 
-6. *Note: everything beyond this point assumes that you have at least one domain admin on the network. If you don't, follow the instructions below to add one, then come back.* On the device you want to add, open **Control Panel**, and navigate to `Control Panel\System and Security\System`, and open System Properties. 
+###### Note: everything beyond this point assumes that you have at least one domain admin on the network. If you don't, before you continue, follow the instructions below to add a user, and add it to the group "Domain Admins"
+6. On the device you want to add, open **Control Panel**, and navigate to `Control Panel\System and Security\System`, and open System Properties. 
 
 7. Click the **`Change..`** button, and within the `Member of` box, select `domain`, and enter the name of the domain. Enter a Domain Admin's username and password, then reboot.
 
