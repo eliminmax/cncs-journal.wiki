@@ -1,3 +1,5 @@
+# Eli's CNCS Journal
+
 [Home](https://github.com/eliminmax/cncs_journal/wiki/Home)
 
 ## SYS 255 Working Notes:
@@ -22,3 +24,4 @@
 * [Block SSH root login](https://github.com/eliminmax/cncs_journal/wiki/CentOS:-blocking-root-login-via-SSH)
 * [Basic vi/vim commands](https://github.com/eliminmax/cncs_journal/wiki/Basic-how-to-for-vi)
 * [Groups & Permissions](https://github.com/eliminmax/cncs_journal/wiki/Linux-Groups-and-File-Permissions)
+* [CentOS DHCP](https://github.com/eliminmax/cncs_journal/wiki/CentOS:-Set-Up-DHCP-Service)
