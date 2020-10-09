@@ -4,7 +4,7 @@
 
 1. Within the **Properties** window, click on the **Ethernet0** field.
 
-2. In the new window, double-click the Ethernet0 option, click the **Configuration** button, and scroll to the **IPv4** option.
+2. In the new window, double-click the Ethernet0 option, click the **Properties** button, and scroll to the **IPv4** option.
 
 3. Click the **Properties** button, and enter the static IP configuration. Switch back over to the main **Server Manager**
 
