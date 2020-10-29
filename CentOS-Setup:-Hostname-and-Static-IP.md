@@ -1,4 +1,4 @@
-## Set IP
+## Set Hostname
 To set the hostname on Red Hat Enterprise Linux or CentOS, run the following as root: `hostnamectl set-hostname <new_hostname>`, then log out and log back in (or reboot).
 
 ## Configure Static IP
