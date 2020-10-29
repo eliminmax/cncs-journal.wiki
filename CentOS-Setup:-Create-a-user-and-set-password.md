@@ -13,4 +13,4 @@ To set the password for the new user, use the `passwd` command.
 
 If you are creating an account for your own personal use, as root, run `passwd <username>`, and enter the new password.
 
-If you are creating an account for someone else, and setting up a temporary password, instead run `passwd -e <username`. This will force the user to change their password the next time that they log in.
+If you are creating an account for someone else, and setting up a temporary password, instead run `passwd -e <username>`. This will force the user to change their password the next time that they log in.
