@@ -1,8 +1,8 @@
 # Adding a CentOS server to an AD DS network
-To add a CentOS server to an AD DS network, do the following:
+To add a CentOS server to an AD DS network, do the following (either with sudo or as root):
 
 0. Run the following command to install the required software:
-`sudo yum install realmd samba samba-common oddjob oddjob-mkhomedir sssd`
+`yum install realmd samba samba-common oddjob oddjob-mkhomedir sssd`
 
 1. Join the domain with the following command `realm join --user=<a_domain_admin>@<domain> <domain>` (You will need to enter the domain admin's password
 
