@@ -6,4 +6,4 @@ To set up Apache, follow these simple steps (must be done as root or with sudo):
 
 1. Start the httpd service, and set it to run at boot: `systemctl start httpd ; systemctl enable httpd`
 
-0. Allow the service through the firewall (see how [here]())
+0. Allow the http and https services through the firewall: `firewall-cmd --add-service=http --permanent ; firewall-cmd --add-service=https --permanent`
