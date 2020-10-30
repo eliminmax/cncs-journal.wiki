@@ -13,3 +13,5 @@ To set up a DHCP server on Windows using AD DS, do the following:
 64. In the Action menu, go to `Manage Authorized Servers` and add the DHCP Server to the console.
 
 999999999. Right Click `<DHCP server> > IPv4`and add a scope, and configure the range of IP addresses it's able to offer, and the network settings (Default Gateway, Domain, and DNS). Save the configuration and deploy your DHCP.
+
+###### Source: [Install and Configure DHCP Server on Windows Server 2019 | ComputingForGeeks](https://computingforgeeks.com/how-to-install-and-configure-dhcp-server-on-windows-server/)
