@@ -12,16 +12,20 @@
 ## Quick Guides
 *Not super detailed, but (hopefully) make for a useful quick reference/refresher.*
 
-### Windows Server
+### Windows / AD DS
 * [AD DS & DNS Setup](https://github.com/eliminmax/cncs_journal/wiki/AD-DS-and-DNS-Setup)
 * [Server Configuration](https://github.com/eliminmax/cncs_journal/wiki/Configuring-Windows-Server-2019)
 * [AD DS: GPOs](https://github.com/eliminmax/cncs_journal/wiki/AD-DS:-Group-Policy-Objects)
 * [IPv4 Settings](https://github.com/eliminmax/cncs_journal/wiki/Windows-10:-Accessing-IPv4-Settings)
+* [Network Folder to Drive](https://github.com/eliminmax/cncs_journal/wiki/Windows-AD-DS:-Map-Shared-Network-Folder-to-Drive)
+* [Windows DHCP](https://github.com/eliminmax/cncs_journal/wiki/AD-DS:-Setting-up-a-Windows-DHCP-Server)
 
-### Linux
+### Linux / CentOS
 * [Hostname & IP](https://github.com/eliminmax/cncs_journal/wiki/CentOS-Setup:-Hostname-and-Static-IP)
 * [Create a User](https://github.com/eliminmax/cncs_journal/wiki/CentOS-Setup:-Create-a-user-and-set-password)
 * [Block SSH root login](https://github.com/eliminmax/cncs_journal/wiki/CentOS:-blocking-root-login-via-SSH)
 * [CentOS DHCP](https://github.com/eliminmax/cncs_journal/wiki/CentOS:-Set-Up-DHCP-Service)
+* [CentOS Apache Server](https://github.com/eliminmax/cncs_journal/wiki/CentOS-Server:-Setting-up-an-Apache-Server)
 * [Basic vi/vim commands](https://github.com/eliminmax/cncs_journal/wiki/Basic-how-to-for-vi)
 * [Groups & Permissions](https://github.com/eliminmax/cncs_journal/wiki/Linux-Groups-and-File-Permissions)
+* [CentOS AD DS](https://github.com/eliminmax/cncs_journal/wiki/Adding-a-CentOS-Server-to-AD-DS)
