@@ -8,8 +8,8 @@ Unless otherwise specified, assume a need to run them as root or with `sudo`.
 
 ### groupadd
 **`groupadd sample`**: create a group called **sample**
-### useradd -aG
-**`useradd -aG sample test`**: add the user **test** to the group **sample**
+### usermod -a -G
+**`usermod -a -G sample test`**: add the user **test** to the group **sample**
 ### gpasswd -d
 **`gpasswd -d test sample`**: remove the user **test** from the group **sample**
 
