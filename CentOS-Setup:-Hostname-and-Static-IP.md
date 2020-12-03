@@ -28,4 +28,4 @@ GATEWAY=192.168.1.129
 DNS1=1.1.1.1
 DOMAIN=example.local
 ```
-
+2. Restart the network service with `systemctl restart network`.
