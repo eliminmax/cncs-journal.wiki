@@ -14,7 +14,7 @@
 ## SYS-265 Working Notes
 
 > *These are my working notes for some of my SYS-265 Labs:*
-* [Lab 00: Routing and Windows](https://github.com/eliminmax/cncs_journal/wiki/null)
+* [Lab 00: Routing and Windows](https://github.com/eliminmax/cncs_journal/wiki/SYS265-Lab-00-Routing-and-Windows)
 
 ## Quick Guides
 
