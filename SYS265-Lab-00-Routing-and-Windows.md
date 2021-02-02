@@ -1,1 +1,1 @@
-TODO
+For the first lab this semester, I had to set up four devices on a VMware VSphere network: an Active Directory Domain Controller and DNS server, a pfSense firewall/router, a Windows 10 workstation, and a Windows Server set up for remote management. It was a bit more command-line heavy than I expected, but I'm not complaining.
