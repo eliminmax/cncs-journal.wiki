@@ -18,8 +18,9 @@ Add the line `Plug '<github_user>/<repo>'` to ~/.vimrc, between the `plug#begin`
 > Example: to add the plugin [lightline.vim by itchyny](https://github.com/itchyny/lightline.vim) (which I am a huge fan of), add the following to ~/.vimrc:
 > ``` vim 
 > call plug#begin('~/.vim/plugged')
-> # Other plugins here
+> " Other plugins here
 > Plug 'itchyny/lightline.vim'
-> # Other plugins here
+> " Other plugins here
 > call plug#end()
 > ```
+
