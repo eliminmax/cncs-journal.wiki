@@ -2,12 +2,15 @@
 
 [Home](https://github.com/eliminmax/cncs_journal/wiki/Home)
 
-## SYS 255 Working Notes:
-* [Week 1: Environment Setup](https://github.com/eliminmax/cncs_journal/wiki/Week-1-Environment-Setup-Working-Notes)
-* [Week 2: Win Server '19, AD DS, & DNS](https://github.com/eliminmax/cncs_journal/wiki/Week-2-Server-2019,-ADDS-and-DNS-Working-Notes)
-* [Week 3: Linux](https://github.com/eliminmax/cncs_journal/wiki/Week-3-Linux-Working-Notes)
-* [Week 4: DHCP](https://github.com/eliminmax/cncs_journal/wiki/Week-4-DHCP-Working-Notes)
-* [Week 5: AD DS](https://github.com/eliminmax/cncs_journal/wiki/Week-5-ADDS-Working-Notes)
+## SYS-255 Working Notes:
+* [Week 1: Environment Setup](https://github.com/eliminmax/cncs_journal/wiki/SYS255-Week-1-Environment-Setup-Working-Notes)
+* [Week 2: Win Server '19, AD DS, & DNS](https://github.com/eliminmax/cncs_journal/wiki/SYS255-Week-2-Server-2019,-ADDS-and-DNS-Working-Notes)
+* [Week 3: Linux](https://github.com/eliminmax/cncs_journal/wiki/SYS255-Week-3-Linux-Working-Notes)
+* [Week 4: DHCP](https://github.com/eliminmax/cncs_journal/wiki/SYS255-Week-4-DHCP-Working-Notes)
+* [Week 5: AD DS](https://github.com/eliminmax/cncs_journal/wiki/SYS255-Week-5-ADDS-Working-Notes)
+
+## SYS-265 Working Notes:
+* [Lab 00: Routing and Windows](https://github.com/eliminmax/cncs_journal/wiki/SYS265-Lab-00-Routing-and-Windows)
 
 ## Quick Guides
 *Not super detailed, but (hopefully) make for a useful quick reference/refresher.*
