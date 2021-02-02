@@ -11,7 +11,7 @@
 * [Week 4: DHCP](https://github.com/eliminmax/cncs_journal/wiki/SYS255-Week-4-DHCP-Working-Notes)
 * [Week 5: ADDS](https://github.com/eliminmax/cncs_journal/wiki/SYS255-Week-5-ADDS-Working-Notes)
 
-## SYS-265 (Sysadmin & Net Services II)Working Notes
+## SYS-265 (Sysadmin & Net Services II) Working Notes
 
 > *These are my working notes for some of my SYS-265 Labs:*
 * [Lab 00: Routing and Windows](https://github.com/eliminmax/cncs_journal/wiki/SYS265-Lab-00-Routing-and-Windows)
