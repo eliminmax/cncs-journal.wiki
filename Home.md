@@ -1,6 +1,6 @@
 # WIKI DIRECTORY
 
-[This Page](https://github.com/eliminmax/cncs_journal/wiki/Home)
+[This Page](https://github.com/eliminmax/cncs_journal/wiki)
 
 ## SYS-255 (Sysadmin & Net Services I) Working Notes
 
