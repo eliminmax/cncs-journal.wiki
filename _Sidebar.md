@@ -1,6 +1,6 @@
-# Eli's CNCS Journal
+# Eli Minkoff's CNCS Journal
 
-[Home](https://github.com/eliminmax/cncs_journal/wiki/Home)
+[Home](https://github.com/eliminmax/cncs_journal/wiki)
 
 ## SYS-255 Working Notes:
 * [Week 1: Environment Setup](https://github.com/eliminmax/cncs_journal/wiki/SYS255-Week-1-Environment-Setup-Working-Notes)
