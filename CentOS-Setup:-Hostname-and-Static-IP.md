@@ -4,7 +4,7 @@ To set the hostname on Red Hat Enterprise Linux or CentOS, run the following as 
 ## Configure Static IP
 To set up a static IP on CentOS, do the following as root:
 
-0. Run `ifconfig`, and note the interface you are connected to. (In my case, it's **ens192**).
+0. Run `ip a`, and note the interface you are connected to. (In my case, it's **ens192**).
 
 1. Edit the file `/etc/sysconfig/network-scripts/ifcfg-<interface name>` to edit or add the following values:
 
