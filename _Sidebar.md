@@ -22,6 +22,7 @@
 * [IPv4 Settings](https://github.com/eliminmax/cncs_journal/wiki/Windows-10:-Accessing-IPv4-Settings)
 * [Network Folder to Drive](https://github.com/eliminmax/cncs_journal/wiki/Windows-AD-DS:-Map-Shared-Network-Folder-to-Drive)
 * [Windows DHCP](https://github.com/eliminmax/cncs_journal/wiki/AD-DS:-Setting-up-a-Windows-DHCP-Server)
+* [AD DS Command Line](https://github.com/eliminmax/cncs_journal/wiki/AD-DS-via-Command-Line)
 
 ### Linux / CentOS
 * [Hostname & IP](https://github.com/eliminmax/cncs_journal/wiki/CentOS-Setup:-Hostname-and-Static-IP)
