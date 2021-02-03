@@ -2,6 +2,7 @@
 
 ### Install and Configure Active Directory Domain Controller Software
 To install and configure the Active Directory Domain Controller software, do the following:
+
 0. Configure the hostname and network using **`sconfig`**.
 
 1. Invoke powershell and run **`Install-WindowsFeature AD-Domain-Services -IncludeManagementTools`**
