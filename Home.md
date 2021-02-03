@@ -2,20 +2,6 @@
 
 [This Page](https://github.com/eliminmax/cncs_journal/wiki)
 
-## SYS-255 (Sysadmin & Net Services I) Working Notes
-
-> *These are my working notes for some of my SYS-255 Labs:*
-* [Week 1: Environment Setup](https://github.com/eliminmax/cncs_journal/wiki/SYS255-Week-1-Environment-Setup-Working-Notes)
-* [Week 2: Win Server '19, AD DS, & DNS](https://github.com/eliminmax/cncs_journal/wiki/SYS255-Week-2-Server-2019,-ADDS-and-DNS-Working-Notes)
-* [Week 3: Linux](https://github.com/eliminmax/cncs_journal/wiki/SYS255-Week-3-Linux-Working-Notes)
-* [Week 4: DHCP](https://github.com/eliminmax/cncs_journal/wiki/SYS255-Week-4-DHCP-Working-Notes)
-* [Week 5: ADDS](https://github.com/eliminmax/cncs_journal/wiki/SYS255-Week-5-ADDS-Working-Notes)
-
-## SYS-265 (Sysadmin & Net Services II) Working Notes
-
-> *These are my working notes for some of my SYS-265 Labs:*
-* [Lab 00: Routing and Windows](https://github.com/eliminmax/cncs_journal/wiki/SYS265-Lab-00-Routing-and-Windows)
-
 ## Quick Guides
 
 > *Simple step-by-step guides for things that I did in labs and assignments for class. Mostly for my own future reference, but freely available to anyone who happens upon this wiki. Not super detailed, but (hopefully) make for a useful quick reference/refresher.*
@@ -39,3 +25,19 @@
 * [Basic how to for vi](https://github.com/eliminmax/cncs_journal/wiki/Basic-how-to-for-vi)
 * [Linux Groups and File Permissions](https://github.com/eliminmax/cncs_journal/wiki/Linux-Groups-and-File-Permissions)
 * [Adding a CentOS Server to AD DS](https://github.com/eliminmax/cncs_journal/wiki/Adding-a-CentOS-Server-to-AD-DS)
+
+## Working Notes
+
+### SYS-255 (Sysadmin & Net Services I) Working Notes
+
+> *These are my working notes for some of my SYS-255 Labs:*
+* [Week 1: Environment Setup](https://github.com/eliminmax/cncs_journal/wiki/SYS255-Week-1-Environment-Setup-Working-Notes)
+* [Week 2: Win Server '19, AD DS, & DNS](https://github.com/eliminmax/cncs_journal/wiki/SYS255-Week-2-Server-2019,-ADDS-and-DNS-Working-Notes)
+* [Week 3: Linux](https://github.com/eliminmax/cncs_journal/wiki/SYS255-Week-3-Linux-Working-Notes)
+* [Week 4: DHCP](https://github.com/eliminmax/cncs_journal/wiki/SYS255-Week-4-DHCP-Working-Notes)
+* [Week 5: ADDS](https://github.com/eliminmax/cncs_journal/wiki/SYS255-Week-5-ADDS-Working-Notes)
+
+### SYS-265 (Sysadmin & Net Services II) Working Notes
+
+> *These are my working notes for some of my SYS-265 Labs:*
+* [Lab 00: Routing and Windows](https://github.com/eliminmax/cncs_journal/wiki/SYS265-Lab-00-Routing-and-Windows)
