@@ -27,6 +27,7 @@
 * [Windows 10: Accessing IPv4 Settings](https://github.com/eliminmax/cncs_journal/wiki/Windows-10:-Accessing-IPv4-Settings)
 * [Windows AD DS: Map Shared Network Folder to Drive](https://github.com/eliminmax/cncs_journal/wiki/Windows-AD-DS:-Map-Shared-Network-Folder-to-Drive)
 * [AD DS: Setting up a Windows DHCP Server](https://github.com/eliminmax/cncs_journal/wiki/AD-DS:-Setting-up-a-Windows-DHCP-Server)
+* [AD DS via Command Line](https://github.com/eliminmax/cncs_journal/wiki/AD-DS-via-Command-Line)
 
 #### Linux / CentOS
 
