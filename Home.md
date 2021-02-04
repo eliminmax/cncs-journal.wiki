@@ -7,7 +7,7 @@
 > *Simple step-by-step guides for things that I did in labs and assignments for class. Mostly for my own future reference, but freely available to anyone who happens upon this wiki. Not super detailed, but (hopefully) make for a useful quick reference/refresher.*
 
 #### Windows / AD DS
-* [AD DD and DNS Setup](https://github.com/eliminmax/cncs_journal/wiki/AD-DS-and-DNS-Setup)
+* [AD DD DNS Setup](https://github.com/eliminmax/cncs_journal/wiki/AD-DS-and-DNS-Setup)
 * [Configuring Windows Server 2019](https://github.com/eliminmax/cncs_journal/wiki/Configuring-Windows-Server-2019)
 * [AD DS: Group Policy Objects](https://github.com/eliminmax/cncs_journal/wiki/AD-DS:-Group-Policy-Objects)
 * [Windows 10: Accessing IPv4 Settings](https://github.com/eliminmax/cncs_journal/wiki/Windows-10:-Accessing-IPv4-Settings)
