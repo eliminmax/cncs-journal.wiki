@@ -1,6 +1,6 @@
 To set up a DHCP server on Windows using AD DS, do the following:
 
-0. In Server Manager, add the **DHCP** role to the server you intend to use for DHCP, and add **DHCP Server Tools** feature (found In Remote Server Administration Tools > Role Administration Tools) to the Domain Controller
+0. In Server Manager, add the **DHCP** role to the server you intend to use for DHCP, and add **DHCP Server Tools** feature
 
 1. A DHCP tab will appear on the sidebar of Server Manager. Switch over to it.
 
