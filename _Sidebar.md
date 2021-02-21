@@ -33,3 +33,4 @@
 
 ## SYS-265 Working Notes:
 * [Lab 00: Routing and Windows](https://github.com/eliminmax/cncs_journal/wiki/SYS265-Lab-00-Routing-and-Windows)
+* [Network Management](https://github.com/eliminmax/cncs_journal/wiki/SYS265-Lab-Network-Management)
