@@ -6,7 +6,7 @@
 
 > *Simple step-by-step guides for things that I did in labs and assignments for class. Mostly for my own future reference, but freely available to anyone who happens upon this wiki. Not super detailed, but (hopefully) make for a useful quick reference/refresher.*
 
-#### Windows / AD DS
+### Windows / AD DS
 * [AD DD DNS Setup](https://github.com/eliminmax/cncs_journal/wiki/AD-DS-DNS-Setup)
 * [Configuring Windows Server 2019](https://github.com/eliminmax/cncs_journal/wiki/Configuring-Windows-Server-2019)
 * [AD DS: Group Policy Objects](https://github.com/eliminmax/cncs_journal/wiki/AD-DS:-Group-Policy-Objects)
@@ -15,7 +15,7 @@
 * [AD DS: Setting up a Windows DHCP Server](https://github.com/eliminmax/cncs_journal/wiki/AD-DS:-Setting-up-a-Windows-DHCP-Server)
 * [AD DS via Command Line](https://github.com/eliminmax/cncs_journal/wiki/AD-DS-via-Command-Line)
 
-#### Linux / CentOS
+### Linux / CentOS
 
 * [CentOS Setup: Hostname and Static IP](https://github.com/eliminmax/cncs_journal/wiki/CentOS-Setup:-Hostname-and-Static-IP)
 * [CentOS Setup: Create a user and set password](https://github.com/eliminmax/cncs_journal/wiki/CentOS-Setup:-Create-a-user-and-set-password)
@@ -25,6 +25,11 @@
 * [Basic how to for vi](https://github.com/eliminmax/cncs_journal/wiki/Basic-how-to-for-vi)
 * [Linux Groups and File Permissions](https://github.com/eliminmax/cncs_journal/wiki/Linux-Groups-and-File-Permissions)
 * [Adding a CentOS Server to AD DS](https://github.com/eliminmax/cncs_journal/wiki/Adding-a-CentOS-Server-to-AD-DS)
+
+#### Making Linux Your Own
+> *These are things that I do to make the Linux command line more personalized. Some might make things more efficient. Others are just for fun (for a certain definition of fun).*
+* [Change Account Username](https://github.com/eliminmax/cncs_journal/wiki/Change-Account-Username-(Linux))
+
 
 ## Working Notes
 
