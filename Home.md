@@ -47,3 +47,4 @@
 > *These are my working notes for some of my SYS-265 Labs:*
 * [Lab 00: Routing and Windows](https://github.com/eliminmax/cncs_journal/wiki/SYS265-Lab-00-Routing-and-Windows)
 * [Network Management Lab](https://github.com/eliminmax/cncs_journal/wiki/SYS265-Lab-Network-Management)
+* [Amazon EC2 Lab](https://github.com/eliminmax/cncs_journal/wiki/SYS265-Amazon-EC2-Lab)
