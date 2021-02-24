@@ -24,6 +24,10 @@
 * [Groups & Permissions](https://github.com/eliminmax/cncs_journal/wiki/Linux-Groups-and-File-Permissions)
 * [CentOS AD DS](https://github.com/eliminmax/cncs_journal/wiki/Adding-a-CentOS-Server-to-AD-DS)
 
+#### Making Linux Your Own
+* [Change Account Username](https://github.com/eliminmax/cncs_journal/wiki/Change-Account-Username-(Linux))
+
+
 ## SYS-255 Working Notes:
 * [Week 1: Environment Setup](https://github.com/eliminmax/cncs_journal/wiki/SYS255-Week-1-Environment-Setup-Working-Notes)
 * [Week 2: Win Server '19, AD DS, & DNS](https://github.com/eliminmax/cncs_journal/wiki/SYS255-Week-2-Server-2019,-ADDS-and-DNS-Working-Notes)
