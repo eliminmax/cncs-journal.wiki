@@ -6,16 +6,23 @@
 
 This one is simple, assuming that you have the identity file saved to your hard drive.
 
-### Using a terminal emulator on Linux or MacOS:
+#### Terminal Emulator on Linux/MacOS:
 
 Run `$ ssh <username>@<ec2host> -i <path/to/identityfile.pem>`
 
-The default username is ec2-user, but I [renamed the account to eliminmax](https://github.com/eliminmax/cncs_journal/wiki/Change-Account-Username-(Linux)). My identity file is stored on my primary system (A Laptop running Ubuntu Budgie 20.04) at *~/.aws/SYS265-SP21TRAD-EM.pem*, so for me, to access my RHEL instance at 203.0.113.203[\*](#Disclaimer), I would run the following:
+#### PowerShell on Windows 10
 
-`$ ssh eliminmax@203.0.113.203 -i ~/.aws/SYS265-SP21TRAD-EM.pem`
+Run `> ssh <username>@<ec2host> -i 'C:\<path\to\identityfile.pem>'`
+
+##### Example:
+Linux: `$ ssh eliminmax@203.0.113.203 -i ~/.aws/SYS265-SP21TRAD-EM.pem`
+
+Windows: `> ssh eliminmax@203.0.113.203 -i 'C:\Users\Eli Minkoff\.aws\SYS265-SP21TRAD-EM.pem'`
+
+> Note: The default username is ec2-user, but I [renamed the account to eliminmax](https://github.com/eliminmax/cncs_journal/wiki/Change-Account-Username-(Linux)). My identity file is stored on my primary system (A Laptop running Ubuntu Budgie 20.04) at *~/.aws/SYS265-SP21TRAD-EM.pem*, so for me, to access my RHEL instance at 203.0.113.203[\*](#Disclaimer), I would run the following:
 
 
-##### Adding EC2 devices to SSH config
+##### Adding EC2 devices to SSH config (Linux)
 
 > To avoid needing to specify the identity file every time, assuming that you only use one identity file, you can use my hacked-together script found [here](https://github.com/eliminmax/cl-net-utils/blob/main/ec2-ssh-config.sh).
 > <details>
@@ -32,6 +39,14 @@ The default username is ec2-user, but I [renamed the account to eliminmax](https
 2. Mark it as executable with `$ chmod u+x ec2-ssh-config.ssh`
 
 3. Run the script with `$ ./ec2-ssh-config.ssh`, and enter the path to the identity file.
+
+## Accessing a Windows Server instance with RDP
+
+Ensure that the EC2 firewall is configured to allow Inbound RDP traffic. ([Amazon EC2: Firewall Management](https://github.com/eliminmax/cncs_journal/wiki/Amazon-EC2:-Firewall-Management))
+
+#### On Windows:
+
+Use Remote Desktop Connection. Enter the IP address, and when it asks for your credentials, enter them. ([How to find the default password for your instance](https://github.com/eliminmax/cncs_journal/wiki/Amazon-EC2:-Get-Default-Windows-Password))
 
 
 
