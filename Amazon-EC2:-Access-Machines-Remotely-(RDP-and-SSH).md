@@ -48,6 +48,9 @@ Ensure that the EC2 firewall is configured to allow Inbound RDP traffic. ([Amazo
 
 Use Remote Desktop Connection. Enter the IP address, and when it asks for your credentials, enter them. ([How to find the default password for your instance](https://github.com/eliminmax/cncs_journal/wiki/Amazon-EC2:-Get-Default-Windows-Password))
 
+#### On Linux:
+I'd recommend [Remmina](https://remmina.org/), with the Remmina RDP plugin. From the **Remmina Remote Desktop Client Window**, choose **RDP** in the drop-down, and enter the IP address. Enter the credentials when prompted. ([How to find the default password for your instance](https://github.com/eliminmax/cncs_journal/wiki/Amazon-EC2:-Get-Default-Windows-Password))
+
 
 
 ###### Disclaimer
