@@ -1,6 +1,6 @@
 # Change Account Username
 
-I have, on occasion, wanted to change the username of a pre-configured account on a Linux system. Most recently, I had to set up a Red Hat Enterprise Linux instance on EC2 for [a class lab](). The default username was **ec2-user**, but I prefer the username **eliminmax**, so I changed it. Here's how to do that:
+I have, on occasion, wanted to change the username of a pre-configured account on a Linux system. Most recently, I had to set up a Red Hat Enterprise Linux instance on EC2 for [a class lab](https://github.com/eliminmax/cncs_journal/wiki/SYS265-Amazon-EC2-Lab). The default username was **ec2-user**, but I prefer the username **eliminmax**, so I changed it. Here's how to do that:
 
 > Note: for the purposes of this tutorial, I'm writing commands to rename the user "old" to "new". Replace those words with the actual values when running the commands. It also assumes that you have root/superuser access on the system.
 
