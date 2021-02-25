@@ -23,3 +23,13 @@
 
 7. Edit your crontab with `crontab -e`, and add the line `@reboot /root/update-ddns &>/dev/null`
 
+
+## For Windows EC2 instances:
+
+3. Download and install [DDNS Updater](https://ddnsupdater.videocoding.org/download.html).
+
+4. In the configuration window, enter your credentials, and set the IPv4 Update URL to **https://ydns.io/api/v1/update/?host=example.ydns.eu** (replacing "**example.ydns.eu**" with the name and domain you chose in step 2).
+
+5. (Optional) Set the External check URL to **https://ydns.io/api/v1/ip**.
+
+Note: I've noticed when testing this that it takes a minute or two after starting a Windows instance for DDNS Updater to work its magic.
