@@ -29,9 +29,10 @@
 ##### Making Linux Your Own
 * [Change Account Username](https://github.com/eliminmax/cncs_journal/wiki/Change-Account-Username-(Linux))
 
-#### Amazon EC2
-* [TODO: Access Machines Remotely](https://github.com/eliminmax/cncs_journal/wiki/Amazon-EC2:-Access-Machines-Remotely-(RDP-and-SSH))
-* [TODO: EC2 Firewall](https://github.com/eliminmax/cncs_journal/wiki/Amazon-EC2-Firewall))
+### Amazon EC2
+* [Access Machines Remotely](https://github.com/eliminmax/cncs_journal/wiki/Amazon-EC2:-Access-Machines-Remotely-(RDP-and-SSH))
+* [Firewall Management](https://github.com/eliminmax/cncs_journal/wiki/Amazon-EC2:-Firewall-Management)
+* [Get Default Windows Password](https://github.com/eliminmax/cncs_journal/wiki/Amazon-EC2:-Get-Default-Windows-Password)
 
 ### SYS-255 Working Notes:
 * [Week 1: Environment Setup](https://github.com/eliminmax/cncs_journal/wiki/SYS255-Week-1-Environment-Setup-Working-Notes)
