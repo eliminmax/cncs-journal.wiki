@@ -22,13 +22,15 @@ Windows: `> ssh eliminmax@203.0.113.203 -i 'C:\Users\Eli Minkoff\.aws\SYS265-SP2
 > Note: The default username is ec2-user, but I [renamed the account to eliminmax](https://github.com/eliminmax/cncs_journal/wiki/Change-Account-Username-(Linux)). My identity file is stored on my primary system (A Laptop running Ubuntu Budgie 20.04) at *~/.aws/SYS265-SP21TRAD-EM.pem*, so for me, to access my RHEL instance at 203.0.113.203[\*](#Disclaimer), I would run the following:
 
 
-##### Adding EC2 devices to SSH config (Linux)
+##### Adding EC2 devices to SSH config
 
-> To avoid needing to specify the identity file every time, assuming that you only use one identity file, you can use my hacked-together script found [here](https://github.com/eliminmax/cl-net-utils/blob/main/ec2-ssh-config.sh).
-> <details>
-> <summary><em>Why use this script?</em></summary>
-> There are a few intersecting problems at play that prevent this from being a straightforward process: Amazon EC2 instances do not have static IP addresses, and every time they stop and start again, they have a new IP address any of several hundred different IP ranges, so adding a Host to your SSH config doesn't work. OpenSSH does not play nice with CIDR notation in its config files, so I adapted <a href="https://serverfault.com/a/1043429">this techinque for using Match in SSH config files</a> to use a list of addresses. Getting the list requires parsing a JSON file provided by Amazon, filtering out the non-EC2 IP ranges, and removing any excess data, and saving the result to a file. The script just does that automatically, rather than making you deal with it yourself.
-> </details>
+**Method 1 (not recommended, Linux only):**
+
+ To avoid needing to specify the identity file every time, assuming that you only use one identity file, you can use my hacked-together script found [here](https://github.com/eliminmax/cl-net-utils/blob/main/ec2-ssh-config.sh).
+<details>
+<summary><em>Why use this script?</em></summary>
+There are a few intersecting problems at play that prevent this from being a straightforward process: Amazon EC2 instances do not have static IP addresses, and every time they stop and start again, they have a new IP address any of several hundred different IP ranges, so adding a Host to your SSH config doesn't work. OpenSSH does not play nice with CIDR notation in its config files, so I adapted <a href="https://serverfault.com/a/1043429">this techinque for using Match in SSH config files</a> to use a list of addresses. Getting the list requires parsing a JSON file provided by Amazon, filtering out the non-EC2 IP ranges, and removing any excess data, and saving the result to a file. The script just does that automatically, rather than making you deal with it yourself.
+</details>
 
 0. Install `jq` and `grepcidr`
 
@@ -39,6 +41,17 @@ Windows: `> ssh eliminmax@203.0.113.203 -i 'C:\Users\Eli Minkoff\.aws\SYS265-SP2
 2. Mark it as executable with `$ chmod u+x ec2-ssh-config.ssh`
 
 3. Run the script with `$ ./ec2-ssh-config.ssh`, and enter the path to the identity file.
+
+**Method 2 (recommended):**
+
+0. [Set up Dynamic DNS with ydns.io](https://github.com/eliminmax/cncs_journal/wiki/Amazon-EC2:-Dynamic-DNS-with-ydns.io)
+
+1. Edit or create user-specific ssh config (**~/.ssh/config** on Linux, and **%userprofile%\.ss.\config** on Windows), adding the following:
+
+```
+Host name.ydns.eu
+	IdentityFile path/to/identityfile
+```
 
 ## Accessing a Windows Server instance with RDP
 
