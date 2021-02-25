@@ -1,3 +1,7 @@
+<details>
+<summary> Wiki Directory </summary>
+<br>
+
 ### [Home](https://github.com/eliminmax/cncs_journal/wiki)
 
 ### Quick Guides
@@ -41,3 +45,4 @@
 * [Lab 00: Routing and Windows](https://github.com/eliminmax/cncs_journal/wiki/SYS265-Lab-00-Routing-and-Windows)
 * [Network Management](https://github.com/eliminmax/cncs_journal/wiki/SYS265-Lab-Network-Management)
 * [Amazon EC2 Lab](https://github.com/eliminmax/cncs_journal/wiki/SYS265-Amazon-EC2-Lab)
+</details>
