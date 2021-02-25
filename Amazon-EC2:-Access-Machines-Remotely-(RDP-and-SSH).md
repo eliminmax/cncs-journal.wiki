@@ -44,7 +44,7 @@ There are a few intersecting problems at play that prevent this from being a str
 
 **Method 2 (recommended):**
 
-0. [Set up Dynamic DNS with ydns.io](https://github.com/eliminmax/cncs_journal/wiki/Amazon-EC2:-Dynamic-DNS-with-ydns.io)
+0. [Set up Dynamic DNS with YDNS.io](https://github.com/eliminmax/cncs_journal/wiki/Amazon-EC2:-Dynamic-DNS-with-YDNS.io)
 
 1. Edit or create user-specific ssh config (**~/.ssh/config** on Linux, and **%userprofile%\.ss.\config** on Windows), adding the following:
 
