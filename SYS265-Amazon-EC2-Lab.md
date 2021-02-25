@@ -6,6 +6,8 @@ NEW PAGES:
 > [Amazon EC2: Firewall Management](https://github.com/eliminmax/cncs_journal/wiki/Amazon-EC2:-Firewall-Management)
 >
 > [Amazon EC2: Get Default Windows Password](https://github.com/eliminmax/cncs_journal/wiki/Amazon-EC2:-Get-Default-Windows-Password)
+>
+> **Added after submitting lab, because I felt like it and couldn't sleep:** [Amazon EC2: Dynamic DNS with YDNS.io](https://github.com/eliminmax/cncs_journal/wiki/Amazon-EC2:-Dynamic-DNS-with-YDNS.io)
 
 # Amazon Web Services: EC2 Lab
 
