@@ -31,7 +31,7 @@
 ###### Ubuntu
 
 ##### Making Linux Your Own
-* [Change Account Username](https://github.com/eliminmax/cncs_journal/wiki/Change-Account-Username-(Linux))
+* [Change Account Username](https://github.com/eliminmax/cncs_journal/wiki/Making-Linux-Your-Own:-Change-Account-Username)
 
 ### Amazon EC2
 * [Access Machines Remotely](https://github.com/eliminmax/cncs_journal/wiki/Amazon-EC2:-Access-Machines-Remotely-(RDP-and-SSH))
