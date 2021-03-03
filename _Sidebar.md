@@ -27,7 +27,7 @@
 ###### CentOS
 * [CentOS DHCP](CentOS:-Set-Up-DHCP-Service)
 * [CentOS ApacCentOS-Server:-Setting-up-an-Apache-Server)
-* [CentOS AD DS](Adding-a-CentOS-Server-to-AD-DS)
+* [CentOS AD DS](CentOS:-Join-AD-DS)
 
 ###### Ubuntu
 
