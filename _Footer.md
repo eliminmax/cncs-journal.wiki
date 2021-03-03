@@ -17,7 +17,7 @@
 * [AD DS Command Line](https://github.com/eliminmax/cncs_journal/wiki/AD-DS-via-Command-Line)
 
 #### Linux / CentOS
-* [Hostname & IP](https://github.com/eliminmax/cncs_journal/wiki/CentOS-Setup:-Hostname-and-Static-IP)
+* [Hostname & IP](https://github.com/eliminmax/cncs_journal/wiki/Linux-Setup:-Hostname-and-Static-IP)
 * [Create a User](https://github.com/eliminmax/cncs_journal/wiki/CentOS-Setup:-Create-a-user-and-set-password)
 * [Block SSH root login](https://github.com/eliminmax/cncs_journal/wiki/CentOS:-blocking-root-login-via-SSH)
 * [CentOS DHCP](https://github.com/eliminmax/cncs_journal/wiki/CentOS:-Set-Up-DHCP-Service)
