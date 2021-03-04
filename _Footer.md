@@ -22,6 +22,7 @@
 * [Block SSH root login](Linux%3a-blocking-root-login-via-SSH)
 * [Groups & Permissions](Linux%3a-Groups-and-File-Permissions)
 * [Basic vi/vim commands](Basic-how-to-for-vi)
+* [Sudoers](Linux%3a-Sudoers)
 
 ###### CentOS
 * [CentOS DHCP](CentOS%3a-Set-Up-DHCP-Service)
@@ -29,9 +30,10 @@
 * [CentOS AD DS](CentOS%3a-Join-AD-DS)
 
 ###### Ubuntu
+* [Useful Docker Commands](Ubuntu%3a-Useful Docker-Commands)
 
 ##### Making Linux Your Own
-* [Change Account Username](Making-Linux-Your-Own%3a-Change-Account-Username)
+* [Change Account Username](Making-Linux-Your-Own%3a-Change-Account-Username):
 
 ### Amazon EC2
 * [Access Machines Remotely](Amazon-EC2%3a-Access-Machines-Remotely-(RDP-and-SSH))
@@ -50,4 +52,6 @@
 * [Lab 00: Routing and Windows](SYS265-Lab-00-Routing-and-Windows)
 * [Network Management](SYS265-Lab-Network-Management)
 * [Amazon EC2 Lab](SYS265-Amazon-EC2-Lab)
+* [Docker Lab](SYS265-Lab-Docker)
+
 </details>
