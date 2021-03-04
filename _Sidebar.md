@@ -33,7 +33,7 @@
 * [Useful Docker Commands](Ubuntu%3a-Useful Docker-Commands)
 
 ##### Making Linux Your Own
-* [Change Account Username](Making-Linux-Your-Own%3a-Change-Account-Username):
+* [Change Account Username](Making-Linux-Your-Own%3a-Change-Account-Username)
 
 ### Amazon EC2
 * [Access Machines Remotely](Amazon-EC2%3a-Access-Machines-Remotely-(RDP-and-SSH))
