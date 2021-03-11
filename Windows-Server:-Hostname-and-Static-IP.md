@@ -1,5 +1,7 @@
 # Configuring the Server using the Server Manager App:
-### Setting the IP and Hostname
+
+## Setting the IP and Hostname
+
 0. Open the **Server Manager** app. On the sidebar, click **Local Server**.
 
 1. Within the **Properties** window, click on the **Ethernet0** field.

@@ -1,4 +1,4 @@
-# Amazon EC2: Get Defaul Windows Password
+# Amazon EC2: Get Default Windows Password
 
 The process for getting the default windows password is simple:
 

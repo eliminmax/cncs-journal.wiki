@@ -1,14 +1,23 @@
 # Intro to Git
 
+> <details>
+> <summary>Meaning of different command prompts</summary>
+> Unix/Linux: <code>$</code>: can be run as normal user<br>
+> Unix/Linux: <code>#</code>: must be run as root (or with <code>sudo</code>)<br>
+> Windows: <code>></code>: Command Prompt or PowerShell<br>
+> Windows: <code>PS></code>: PowerShell only<br>
+> Unix/Linux and Windows: <code>$/></code>,<code>#/></code>: Works in Windows and Unix/Linux. On Windows, you might need to put file paths in quotes.
+> </details>
+
 This page will introduce the most basic uses of the `git` version control system
 
-## Installing git
+## Installing Git
 
 ### Debian, Ubuntu, and derivatives:
 
 Odds are, you already have **git** installed. If not, you can install it:
 
-* On modern systems that support the `apt` command, run `# apt install -y git`.
+* On modern systems that support the `apt` command, run `# apt install -y git`
 
 * On older systems that don't support the `apt` command, run `# apt-get install -y git`
 
@@ -22,17 +31,17 @@ If you don't have **git** installed already, run `# yum -y install git`
 
 0. Go to https://git-scm.com/download, and click the Windows icon.
 
-1. Run the installer.
+1. Run the installer
 
 ## Basic Git commands
 
 ### Clone a repository:
 
-##### Clone via ssh:
+#### Clone via ssh:
 
 `$ git clone user@host-or-ip:path/to/repository.git`
 
-##### Clone via https:
+#### Clone via https:
 
 `$ git clone https://host-or-ip/path/to/repository.git`
 
@@ -54,15 +63,15 @@ If you don't have **git** installed already, run `# yum -y install git`
 
 ### Commit changes
 
-##### Commit all changes
+#### Commit all changes
 
 `$ git commit`
 
-##### Commit changes to specific files:
+#### Commit changes to specific files:
 
 `$ git commit file0.ext file1.ext file2.ext`
 
-##### Specify commit message in command:
+#### Specify commit message in command:
 
 `$ git commit -m "Commit message"`
 

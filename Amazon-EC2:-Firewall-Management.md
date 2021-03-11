@@ -1,6 +1,6 @@
 # Amazon EC2 Firewall Management
 
-### Unblock an in-bound port
+## Unblock an in-bound port
 
 0. From the EC2 Management homepage, navigate to the instance you want to modify, and open its instance summary.
 

@@ -1,48 +1,69 @@
-# Set Hostname
+# Linux Setup: Hostname and Static IP
 
-Run `# hostnamectl set-hostname <new_hostname>`
->  Any currently logged-in users will need to log out and log back in to see the new hostname reflected.
+> <details>
+> <summary>Meaning of different command prompts</summary>
+> Unix/Linux: <code>$</code>: can be run as normal user<br>
+> Unix/Linux: <code>#</code>: must be run as root (or with <code>sudo</code>)<br>
+> Windows: <code>></code>: Command Prompt or PowerShell<br>
+> Windows: <code>PS></code>: PowerShell only<br>
+> Unix/Linux and Windows: <code>$/></code>,<code>#/></code>: Works in Windows and Unix/Linux. On Windows, you might need to put file paths in quotes.
+> </details>
 
-# Configure Static IP
+## Set Hostname
+
+run `# hostnamectl set-hostname <NEW_HOSTNAME>`
+
+   * `<NEW_HOSTNAME>`: new hostname
+
+Any currently logged-in users will need to log out and log back in to see the new hostname reflected.
+
+## Configure Static IP
 
 > Different distos have different systems for managing and configuring internet connections
 
-[Jump to CentOS](#centos)<br>
+[Jump to CentOS](#centos)
+
 [Jump to Ubuntu](#ubuntu)
 
-## CentOS
+### CentOS
 
 0. Run `$ ip link show`, and note the interface you are going to change. (In my case, it's **ens192**).
 
-1. Edit the file `/etc/sysconfig/network-scripts/ifcfg-<interface name>` to edit or add the following values (replacing `<PLACEHOLDERS>` as needed):
+1. Edit the file `/etc/sysconfig/network-scripts/ifcfg-<IFNAME>` to edit or add the following values (replacing `<PLACEHOLDERS>` as needed):
 
-```bash
+```
 BOOTPROTO=none
 ONBOOT=yes
-IPADDR=<IP_ADDRESS>
-PREFIX=<PREFIX>
-GATEWAY=<DEFAULT_GATEWAY>
-DNS1=<DNS_IP_ADDRESS_0>
+IPADDR=<​IP_ADDR>
+PREFIX=<​PREFIX>
+GATEWAY=<​GATEWAY>
+DNS1=<​DNS_IP>
 ```
+* `<IFNAME>`: name of the interface
+* `<IP_ADDR>`: the IP address
+* `<PREFIX>`: number of bits in the subnet mask
+* `<GATEWAY>`: the default gateway
+* `<DNS_IP>`: the IP address of the default gateway
+
 Additionally, to specify a Search Domain, add the line `DOMAIN=<SEARCH_DOMAIN_0>`
 
-As a more concrete example, if you were setting up a static IP of 192.168.1.140 on the network 192.168.1.128/25, with a default gateway of 192.168.1.129, and Cloudflare's `1.1.1.1` DNS server, and the search domain `example.local`, you would want to use the following values:
-```bash
+As a more concrete example, if you were setting up a static IP of **192.0.2.131** on the network **192.0.2.0/25**, with a default gateway of **192.0.2.129**, and a DNS server at **192.0.2.130**, and the search domain **for.example**, you would want to use the following values:
+```
 BOOTPROTO=none
 ONBOOT=yes
-IPADDR=192.168.1.140
+IPADDR=192.0.2.131
 PREFIX=25
-GATEWAY=192.168.1.129
-DNS1=1.1.1.1
-DOMAIN=example.local
+GATEWAY=192.0.2.129
+DNS1=192.0.2.131
+DOMAIN=for.example
 ```
 2. Restart the network service with `# systemctl restart network`.
 
 
-## Ubuntu
+### Ubuntu
 > Starting with Ubuntu 18.04, networking can be configured with either **NetworkManager** or **netplan**, which will automatically configure networking based on the contents of a YAML file using either **NetworkManager** or **Systemd-networkd**.
 
-### Using [Netplan](https://netplan.io)
+#### Using [Netplan](https://netplan.io)
 
 0. escalate to root: `$ sudo -i`
 
@@ -53,52 +74,65 @@ DOMAIN=example.local
 2. create a new YAML file in */etc/netplan/*.
    * For the sake of these notes, I'm naming mine **02-static-ensp3s0.yaml**, but any file ending in **.yaml** should work. It's best to start with a number, so that it's clear which are prioritised (**02-static-ensp3s0.yaml** would override any contradictory settings in an existing file called **01-old-configuration.yaml**)
 
-3. using a text editor (e.g. `vim`, `nano`, or `gedit`), add the following to the YAML file you created, replacing `<PLACEHOLDERS>` with the appropriate values:
+3. using a text editor (e.g. `vim`, `nano`, or `gedit`), add the following to the YAML file you created, replacing `<PLACEHOLDER_TEXT>` with the appropriate values:
 
-###### FOR ETHERNET CONNECTIONS:
+##### FOR ETHERNET CONNECTIONS:
 
-```YAML
+```
 network:
     version: 2
-    renderer: <RENDERER>
+    renderer: <​RENDERER>
     ethernets:
         enp3s0:
             dhcp4: no
             dhcp6: no
             addresses:
-                - <IP_ADDRESS>/<PREFIX>
-            gateway4: <DEFAULT_GATEWAY>
+                - <​IP_ADDRESS>/<​PREFIX>
+            gateway4: <​GATEWAY>
             nameservers:
-                search: [<SEARCH_DOMAIN_0>]
-                addresses: [<DNS_IP_ADDRESS_0>]
+                search: [<​SEARCH>]
+                addresses: [<​DNS_IP>]
 
 ```
 
-###### FOR WIFI NETWORKS:
+##### FOR WIFI NETWORKS:
 
-```YAML
+```
 network:
     version: 2
-    renderer: <RENDERER>
+    renderer: <​RENDERER>
     wifis:
         wlp2s0:
             dhcp4: no
             dhcp6: no
             addresses:
-                - <IP_ADDRESS>/<PREFIX>
-            gateway4: <DEFAULT_GATEWAY>
+                - <​IP_ADDRESS>/<​PREFIX>
+            gateway4: <​GATEWAY>
             nameservers:
-                search: [<SEARCH_DOMAIN_0>]
-                addresses: [<DNS_IP_ADDRESS_0>]
+                search: [<​SEARCH>]
+                addresses: [<​DNS_IP>]
             access-points:
-                "<SSID>":
-                    password: <WPA2_PASSWORD>
+                "<​SSID>":
+                    password: <​WPA2_PASS>
 
 ```
-   > * *If you want/need to, you can put multiple items into the square brackets, seperated with commas.*
-   > * *If you want/need to use DHCP, change the values of `dhcp4` and `dhcp6` to `yes`, and remove the `addresses`, `gateway`, and (optionally) `nameservers` sections.*
-   > * `<RENDERER>` can be either `networkd` or `NetworkManager`, depeding on which you use. (**NetworkManager** is the default on Ubuntu Desktop, and **systemd-networkd** is the default for Ubuntu Server).
-4. test the configuration file with `# netplan try` - this will attempt to use your settings, and revert to a previous configuration if they don't work.
+
+
+* `<RENDERER>`: `networkd` or `NetworkManager`, depending on which you use.
+  * **NetworkManager** is the default on Ubuntu Desktop, and **systemd-networkd** is the default for Ubuntu Server
+* `<IP_ADDRESS>`: the IP address of the server
+* `<PREFIX>`: the number of bits in the subnet mask
+* `<GATEWAY>`: the default gateway
+* `<SEARCH>`: search domains
+* `<DNS_IP>`: ip address/es of DNS Server/s
+   * if you have multiple search domains or DNS servers,separate them with a comma followed by a space
+* `<SSID>`: the SSID (display name) of the network
+* `<WPA2_PASS>`: The WPA2 password for the network
+
+
+4. test the configuration file with `# netplan try`
+
+* this will attempt to use your settings, and revert to a previous configuration if they don't work.
 
 5. apply the netplan configuration: `# netplan apply`
 
@@ -108,7 +142,8 @@ network:
    * if using **systemd-network**: `# systemctl restart systemd-networkd`
 
 ### Using nmcli
-> this assumes that netplan is set up to delegate control to **NetworkManager**, which is the default on Ubuntu Desktop, but not Ubuntu Server. If on Ubuntu Server, I'd reccomend sticking with **netplan/systemd-networkd**
+
+> This assumes that netplan is set up to delegate control to **NetworkManager**, which is the default on Ubuntu Desktop, but not Ubuntu Server. If on Ubuntu Server, I'd recommend sticking with **netplan/systemd-networkd**
 
 0. escalate to root: `$ sudo -i`
 
@@ -117,11 +152,12 @@ network:
 
 2. edit the active connection with the following command (replacing `<PLACEHOLDERS>` as needed)
 
-```BASH
-nmcli con mod <CONNECTION> \ 
-    ipv4.addresses "<IP_ADDRESS>/<PREFIX>" \
-    ipv4.gateway "<DEFAULT_GATEWAY>" \
-    ipv4.dns "<DNS_IP_ADDRESS_0,DNS_IP_ADDRESS_1...>" \
-    ipv4.dns-search "<SEARCH_DOMAIN_0,SEARCH_DOMAIN_1...>" \
+```
+# nmcli con mod <​CONNECTION> \ 
+    ipv4.addresses "<​IP_ADDRESS>/<​PREFIX>" \
+    ipv4.gateway "<​DEFAULT_GATEWAY>" \
+    ipv4.dns "<​DNS_IP_ADDRESS_0,DNS_IP_ADDRESS_1...>" \
+    ipv4.dns-search "<​SEARCH_DOMAIN_0,SEARCH_DOMAIN_1...>" \
     ipv4.method "manual"
 ```
+

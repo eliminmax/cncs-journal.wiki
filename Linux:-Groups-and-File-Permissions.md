@@ -1,32 +1,47 @@
 # Linux Groups and File Permissions
-These commands are important-to-know Linux commands for changing file permissions and managing groups.
-> there are plenty of guides to this topic out there already. More than anything, this one is for my own future reference.
 
-Unless otherwise specified, assume a need to run them as root or with `sudo`.
+> <details>
+> <summary>Meaning of different command prompts</summary>
+> Unix/Linux: <code>$</code>: can be run as normal user<br>
+> Unix/Linux: <code>#</code>: must be run as root (or with <code>sudo</code>)<br>
+> Windows: <code>></code>: Command Prompt or PowerShell<br>
+> Windows: <code>PS></code>: PowerShell only<br>
+> Unix/Linux and Windows: <code>$/></code>,<code>#/></code>: Works in Windows and Unix/Linux. On Windows, you might need to put file paths in quotes.
+> </details>
+
+These commands are important-to-know Linux commands for changing file permissions and managing groups.
 
 ## Creating and modifying groups
 
 ### groupadd
-**`groupadd sample`**: create a group called **sample**
-### usermod -a -G
-**`usermod -a -G sample test`**: add the user **test** to the group **sample**
-### gpasswd -d
-**`gpasswd -d test sample`**: remove the user **test** from the group **sample**
 
+`# groupadd sample`: create a group called **sample**
+
+### usermod -a -G
+
+`# usermod -a -G sample test`: add the user **test** to the group **sample**
+
+### gpasswd -d
+
+`# gpasswd -d test sample`: remove the user **test** from the group **sample**
 
 ## Changing file ownership
 
 ### chown
-**`chown test example.txt`**: change the owner of **example.txt** to **test**
 
-**`chown test:sample example.txt`**: change the owner of **example.txt** to **test**, and the group to **sample**
-> * **test** does not need to be a member of **sample**
+`# chown test example.txt`: change the owner of **example.txt** to **test**
 
-**`chown :sample example.txt`**: change the group of **example.txt** to **sample** 
-> * can be run by a normal user, as long as they are both the owner of **example.txt**, and a member of **sample**.
-> * root or the file's owner can also run `chgrp sample example.txt` for the same effect, with the same restrictions as `chown :sample example.txt` for the owner
+`# chown test:sample example.txt`: change the owner of **example.txt** to **test**, and the group to **sample**
 
-> * if run as root, the owner does not need to be a member of **sample**.
+* **test** does not need to be a member of **sample**
+
+`$ chown :sample example.txt`: change the group of **example.txt** to **sample** 
+
+* can be run by a normal user, as long as they are both the owner of **example.txt**, and a member of **sample**.
+
+* root or the file's owner can also run `$ chgrp sample example.txt` for the same effect, with the same restrictions as `$ chown :sample example.txt` for the owner
+
+* if run as root, the owner does not need to be a member of **sample**.
 
 ## File permissions
 
@@ -48,12 +63,13 @@ It can also be shortened to a set of three octal numerals. **4** is read permiss
 |`--x-w-rwx`|127|yes|yes|no|no|yes|no|yes|yes|yes|
 
 ### chmod
-**`chmod 754 example.sh`**: changes the permissions for **example.sh** to `rwxr-xr--` (anyone can read, user+group can execute, user can write)
 
-**`chmod u+x,g-w example.sh`**: grants execute permissions to the **u**ser, revokes write permissions from **g**roup.
+`$ chmod 754 example.sh`: changes the permissions for **example<nolink>.sh** to `rwxr-xr--` (anyone can read, user+group can execute, user can write)
 
-**`chmod u=rwx,g=rx,o=r example.sh`**: changes the permissions for **example.sh** to `rwxr-xr--`
+`$ chmod u+x,g-w example.sh`: grants execute permissions to the **u**ser, revokes write permissions from **g**roup.
 
-**`chmod a+x example.sh`**, **`chmod +x example.sh`**: allow **a**ll to execute
 
-> `chmod` can be run by either the file's owner, or by root.
+`$ chmod u=rwx,g=rx,o=r example.sh`: changes the permissions for **example<nolink>.sh** to `rwxr-xr--`
+
+`$ chmod a+x example.sh`, `$chmod +x example.sh`: allow **a**ll to execute
+

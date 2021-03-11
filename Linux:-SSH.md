@@ -7,7 +7,7 @@
 > * <a href="#set-up-key-based-authentication">Set Up Key-based Authentication</a><br>
 > * * <a href="#with-openssh-client">With OpenSSH Client</a><br>
 > * * <a href="#with-putty">With PuTTY</a><br>
-> * <a href="#use-ssh-agent">Use SSH-Agent</a><br>
+> * <a href="#how-to-use-ssh-agent">How to use SSH-Agent</a><br>
 > <a href="#scp">SCP</a><br>
 > * <a href="#copy-files-tofrom-machines-with-scp">Copy files to/from machines with SCP</a><br>
 > * <a href="#edit-remote-files-with-vim">Edit remote files with Vim</a><br>
@@ -53,9 +53,8 @@ This is a page documenting the use of **OpenSSH**, the *de facto* standard syste
 
 * on Unix and Linux, this can be done automatically with `ssh-copy-id user@host`
 
----
 
-##### With PuTTY
+#### With PuTTY
 
 > Available on Windows
 
@@ -70,11 +69,11 @@ This is a page documenting the use of **OpenSSH**, the *de facto* standard syste
 
 4. Append the **public** key to the end of *~/.ssh/authorized_keys* file on whatever servers you want to use it with.
 
----
+
 
 **IMPORTANT**: You should ***NEVER, EVER*** publish or share the private key (*.ssh/id_rsa* by default). It is called the private key for a reason - treat it with at least as much care as a password. 
 
-### Use SSH-Agent
+### How to use SSH-Agent
 
 > If you are password-protecting your private key, you can set up **SSH-Agent** to remember the password, so you don't need to type it every time you run an ssh command. That said, you should set a reasonably short lifetime.
 
@@ -106,7 +105,7 @@ You can also use pattern matching:
 
 ### Edit remote files with Vim
 
-> If you want to edit a remote document with a local copy of Vim, you can open it with the following formats:
+> If you want to edit a remote document with a local copy of **Vim**, you can do so with the following formats:
 
 `scp://user@host//absolute/path/to/file.ext`
 

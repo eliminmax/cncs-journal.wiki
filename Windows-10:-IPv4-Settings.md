@@ -1,4 +1,4 @@
-> Personally, I find the way Windows handles IP configuration to be very convoluted and unintuitive, and that's coming from a Linux Desktop user. Here are instructions for getting to the settings and either manually setting up an IP address, or switching it back to DHCP.
+# Windows 10: IPv4 Settings
 
 To access the IPv4 Settings, do the following as an administrator:
 

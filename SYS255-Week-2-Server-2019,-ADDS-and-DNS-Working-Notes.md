@@ -1,10 +1,13 @@
-*(This week, I decided to document my process in more detail, in part as a way to get a better sense of how to use GitHub's Wiki functionality. Links to my documentation below)*
+## SYS255: Week 2 - Windows Server 2019, AD DS, and DNS
 
-> [Configuring Windows Server 2019](https://github.com/eliminmax/cncs_journal/wiki/Configuring-Windows-Server-2019)
+> **NEW PAGES:**
+>
+> * [Configuring Windows Server 2019](Windows-Server%3a-Hostname-and-Static-IP)
+> * [AD DS Setup](AD-DS-DNS-Setup)
 
-> [AD DS Setup](https://github.com/eliminmax/cncs_journal/wiki/AD-DS-and-DNS-Setup)
+## Working Notes
 
-# Working Notes
+This week, I decided to document my process in more detail, in part as a way to get a better sense of how to use GitHub's Wiki functionality. Links to my documentation below
 
 ### Configuring Windows Server 2019
 * While trying to change the hostname, I accidentally changed the Computer description instead. I caught it immediately after rebooting, so it wasn't the end of the world, but it still sucked.

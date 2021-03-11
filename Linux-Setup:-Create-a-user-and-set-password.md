@@ -1,16 +1,34 @@
-> ***NOTE:** There are plenty of in-depth guides to the useradd and passwd commands on the internet, such as [this one on useradd](https://www.computerhope.com/unix/useradd.htm), and [this one on passwd](https://www.computerhope.com/unix/upasswor.htm), both from [Computer Hope](https://www.computerhope.com/). This is just a quick overview of how to use them in a very straightforward case.*
+# Create a User and Set/Reset password
 
-To add a user through the command line, use the `useradd` command.
+> <details>
+> <summary>Meaning of different command prompts</summary>
+> Unix/Linux: <code>$</code>: can be run as normal user<br>
+> Unix/Linux: <code>#</code>: must be run as root (or with <code>sudo</code>)<br>
+> Windows: <code>></code>: Command Prompt or PowerShell<br>
+> Windows: <code>PS></code>: PowerShell only<br>
+> Unix/Linux and Windows: <code>$/></code>,<code>#/></code>: Works in Windows and Unix/Linux. On Windows, you might need to put file paths in quotes.
+> </details>
 
-As an example, run this command (as root) to add a user called **eli**, with a base directory of **/home/eli/**, and set that user to be a member of the group **wheel**: `useradd -d /home/eli -G wheel -m eli`.
+## Create a User
 
-Breaking the options used here down:
-* `-d /home/eli`: set the home directory to the desired directory
-* `-G wheel`: adds the new user to the group **wheel**.
-* `-m`: creates the home directory if it doesn't already exist.
+run the following, replcing `<PLACEHOLDER_VALUES>` as needed:
+
+ `# useradd -d <HOMEDIR> -G <GROUPS> -s <SHELL> -m <USERNAME>`
+
+   * `<HOMEDIR>`: path to the new user's home directory
+   * `<GROUPS>`: should be a comma separated list of groups
+   * `<SHELL>`: shell that the user defaults to on login. If you're not sure, go with `/bin/bash`
+   * `<USERNAME>` name of the new user
+
+## Set Password
 
 To set the password for the new user, use the `passwd` command.
 
-If you are creating an account for your own personal use, as root, run `passwd <username>`, and enter the new password.
+`# passwd <USERNAME>`
 
-If you are creating an account for someone else, and setting up a temporary password, instead run `passwd -e <username>`. This will force the user to change their password the next time that they log in.
+  * `<USERNAME>`: name of the user who's password is changing
+    
+
+If you are setting/resetting someone else's password, pass the `-e` flag to make change the password when they log in
+
+`# passwd -e <USERNAME>`

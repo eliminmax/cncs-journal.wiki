@@ -1,28 +1,23 @@
 # Amazon EC2: Access Machines Remotely
 
-> NOTE: This covers the following two types of EC2 instances: **Red Hat Enterprise Linux** and **Windows Server 2019 with Containers**. I can't promise it will work on any other instance types.
+> **NOTE:** This covers the following two types of EC2 instances: **Red Hat Enterprise Linux** and **Windows Server 2019 with Containers**. I can't promise it will work on any other instance types.
+
+<details>
+<summary>Meaning of different command prompts</summary>
+<code>$</code>: can be run as any user<br>
+<code>#</code>: must be run as root (or with <code>sudo</code>)<br>
+<code>></code>: <strong>Command Prompt</strong> or <strong>PowerShell</strong><br>
+<code>PS></code>: <strong>PowerShell</strong> only<br>
+<code>$/></code>,<code>#/></code>: Works in Windows and Unix/Linux. On Windows, you might need to put file paths in quotes.
+</details>
 
 ## Accessing a RHEL Instance via SSH
 
 This one is simple, assuming that you have the identity file saved to your hard drive.
 
-#### Terminal Emulator on Linux/MacOS:
+Run `$/> ssh <username>@<ec2host> -i <path/to/identityfile.pem>`
 
-Run `$ ssh <username>@<ec2host> -i <path/to/identityfile.pem>`
-
-#### PowerShell on Windows 10
-
-Run `> ssh <username>@<ec2host> -i 'C:\<path\to\identityfile.pem>'`
-
-##### Example:
-Linux: `$ ssh eliminmax@203.0.113.203 -i ~/.aws/SYS265-SP21TRAD-EM.pem`
-
-Windows: `> ssh eliminmax@203.0.113.203 -i 'C:\Users\Eli Minkoff\.aws\SYS265-SP21TRAD-EM.pem'`
-
-> Note: The default username is ec2-user, but I [renamed the account to eliminmax](https://github.com/eliminmax/cncs_journal/wiki/Change-Account-Username-(Linux)). My identity file is stored on my primary system (A Laptop running Ubuntu Budgie 20.04) at *~/.aws/SYS265-SP21TRAD-EM.pem*, so for me, to access my RHEL instance at 203.0.113.203[\*](#Disclaimer), I would run the following:
-
-
-##### Adding EC2 devices to SSH config
+### Adding EC2 instancesto SSH config
 
 **Method 1 (not recommended, Linux only):**
 
@@ -46,25 +41,26 @@ There are a few intersecting problems at play that prevent this from being a str
 
 0. [Set up Dynamic DNS with YDNS.io](https://github.com/eliminmax/cncs_journal/wiki/Amazon-EC2:-Dynamic-DNS-with-YDNS.io)
 
-1. Edit or create user-specific ssh config (**~/.ssh/config** on Linux, and **%userprofile%\.ss.\config** on Windows), adding the following:
+1. Edit or create user-specific ssh config (**~/.ssh/config** on Linux, and **'%userprofile%\.ssh.\config'** on Windows), adding the following:
 
 ```
-Host name.ydns.eu
+Host hostname.ydns.eu
 	IdentityFile path/to/identityfile
 ```
 
 ## Accessing a Windows Server instance with RDP
 
-Ensure that the EC2 firewall is configured to allow Inbound RDP traffic. ([Amazon EC2: Firewall Management](https://github.com/eliminmax/cncs_journal/wiki/Amazon-EC2:-Firewall-Management))
+Ensure that the EC2 firewall is configured to allow Inbound RDP traffic.
 
-#### On Windows:
+   - [Amazon EC2: Firewall Management](https://github.com/eliminmax/cncs_journal/wiki/Amazon-EC2:-Firewall-Management)
 
-Use Remote Desktop Connection. Enter the IP address, and when it asks for your credentials, enter them. ([How to find the default password for your instance](https://github.com/eliminmax/cncs_journal/wiki/Amazon-EC2:-Get-Default-Windows-Password))
-
-#### On Linux:
-I'd recommend [Remmina](https://remmina.org/), with the Remmina RDP plugin. From the **Remmina Remote Desktop Client Window**, choose **RDP** in the drop-down, and enter the IP address. Enter the credentials when prompted. ([How to find the default password for your instance](https://github.com/eliminmax/cncs_journal/wiki/Amazon-EC2:-Get-Default-Windows-Password))
+[How to find the default password for your instance](https://github.com/eliminmax/cncs_journal/wiki/Amazon-EC2:-Get-Default-Windows-Password)
 
 
+### On Windows:
 
-###### Disclaimer
-> Note: for the sake of security and clarity, I replaced the actual IP addresses of the EC2 instances with fake ones, chosen from the Documentation Address Blocks defined in [RFC 5737](https://tools.ietf.org/html/rfc5737). The actual addresses are different, and changed throughout, because EC2 instances get a new public IP address every time they start up.
+Use Remote Desktop Connection. Enter the IP address, and when it asks for your credentials, enter them.
+
+### On Linux:
+
+I'd recommend [Remmina](https://remmina.org/), with the Remmina RDP plugin. From the **Remmina Remote Desktop Client Window**, choose **RDP** in the drop-down, and enter the IP address. Enter the credentials when prompted.
