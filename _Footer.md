@@ -1,36 +1,36 @@
 <details>
-<summary> Wiki Directory </summary>
+<summary>Wiki Directory</summary>
 <br>
 
 ### [Home](https://github.com/eliminmax/cncs_journal/wiki)
 
 ### Quick Guides
-*Not super detailed, but (hopefully) make for a useful quick reference/refresher.*
 
 #### Windows / AD DS
-* [AD DS & DNS Setup](AD-DS-and-DNS-Setup)
-* [Server Configuration](Configuring-Windows-Server-2019)
-* [AD DS%3a GPOs](AD-DS%3a-Group-Policy-Objects)
-* [IPv4 Settings](Windows-10%3a-Accessing-IPv4-Settings)
-* [Network Folder to Drive](Windows-AD-DS%3a-Map-Shared-Network-Folder-to-Drive)
-* [Windows DHCP](AD-DS%3a-Setting-up-a-Windows-DHCP-Server)
-* [AD DS Command Line](AD-DS-via-Command-Line)
+* [AD DS & DNS Setup](AD-DS-DNS-Setup)
+* [AD DS: Command Line](AD-DS%3a-Command-Line)
+* [AD DS: Group Policy Objects](AD-DS%3a-Group-Policy-Objects)
+* [AD DS: Map Network Folder to Drive](AD-DS%3a-Map-Shared-Network-Folder-to-Drive)
+* [AD DS: Windows DHCP Server](AD-DS%3a-Setting-up-a-Windows-DHCP-Server)
+* [Windows Server: Hostname & IP](Windows-Server-)
+* [Windows 10: IPv4 Settings](Windows-10%3a-IPv4-Settings)
 
 #### Linux
 * [Hostname & IP](Linux-Setup%3a-Hostname-and-Static-IP)
 * [Create a User](Linux-Setup%3a-Create-a-user-and-set-password)
 * [SSH](Linux%3a-SSH)
-* [Groups & Permissions](Linux%3a-Groups-and-File-Permissions)
-* [Basic vi/vim commands](Linux%3a-Basic-how-to-for-vi)
+* [Groups and File Permissions](Linux%3a-Groups-and-File-Permissions)
+* [Basic how-to for Vi/Vim](Linux%3a-Basic-how-to-for-vi)
 * [Sudoers](Linux%3a-Sudoers)
+* [SSH](Linux%3a-Sudoers)
 
 ###### CentOS
 * [CentOS DHCP](CentOS%3a-Set-Up-DHCP-Service)
-* [CentOS Apache Server](CentOS-Server%3a-Setting-up-an-Apache-Server)
-* [CentOS AD DS](CentOS%3a-Join-AD-DS)
+* [Install Apache](CentOS%3a-Installing-Apache)
+* [Join AD DS](CentOS%3a-Join-AD-DS)
 
-###### Ubuntu
-* [Useful Docker Commands](Ubuntu%3a-Useful-Docker-Commands)
+##### Docker on Linux
+* [Useful Docker Commands](Docker%3a-Useful-Commands)
 
 ##### Making Linux Your Own
 * [Change Account Username](Making-Linux-Your-Own%3a-Change-Account-Username)
@@ -57,4 +57,5 @@
 * [Amazon EC2 Lab](SYS265-Amazon-EC2-Lab)
 * [Docker Lab](SYS265-Lab-Docker)
 * [Git and SSH Lab](SYS265-Lab-Git-And-SSH)
+
 </details>
