@@ -19,7 +19,7 @@
 #### Linux
 * [Hostname & IP](Linux-Setup%3a-Hostname-and-Static-IP)
 * [Create a User](Linux-Setup%3a-Create-a-user-and-set-password)
-* [Block SSH root login](Linux%3a-blocking-root-login-via-SSH)
+* [SSH](Linux%3a-SSH)
 * [Groups & Permissions](Linux%3a-Groups-and-File-Permissions)
 * [Basic vi/vim commands](Linux%3a-Basic-how-to-for-vi)
 * [Sudoers](Linux%3a-Sudoers)
@@ -56,5 +56,5 @@
 * [Network Management](SYS265-Lab-Network-Management)
 * [Amazon EC2 Lab](SYS265-Amazon-EC2-Lab)
 * [Docker Lab](SYS265-Lab-Docker)
-
+* [Git and SSH Lab](SYS265-Lab-Git-And-SSH)
 </details>
