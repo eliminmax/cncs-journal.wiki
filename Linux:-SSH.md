@@ -9,7 +9,7 @@
 > * * <a href="#with-putty">With PuTTY</a><br>
 > * <a href="#use-ssh-agent">Use SSH-Agent</a><br>
 > <a href="#scp">SCP</a><br>
-> * <a href="#copy-files-to-from-machines-with-scp">Copy files to/from machines with SCP</a><br>
+> * <a href="#copy-files-tofrom-machines-with-scp">Copy files to/from machines with SCP</a><br>
 > * <a href="#edit-remote-files-with-vim">Edit remote files with Vim</a><br>
 > </details>
 
