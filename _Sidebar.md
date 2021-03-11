@@ -21,7 +21,7 @@
 * [Create a User](Linux-Setup%3a-Create-a-user-and-set-password)
 * [Block SSH root login](Linux%3a-blocking-root-login-via-SSH)
 * [Groups & Permissions](Linux%3a-Groups-and-File-Permissions)
-* [Basic vi/vim commands](Basic-how-to-for-vi)
+* [Basic vi/vim commands](Linux%3a-Basic-how-to-for-vi)
 * [Sudoers](Linux%3a-Sudoers)
 
 ###### CentOS
@@ -40,6 +40,9 @@
 * [Firewall Management](Amazon-EC2%3a-Firewall-Management)
 * [Get Default Windows Password](Amazon-EC2%3a-Get-Default-Windows-Password)
 * [DDNS with YDNS.io](Amazon-EC2%3a-Dynamic-DNS-with-YDNS.io)
+
+### Git
+* [Installation and Basic Usage](Git%3a-Installation-and-Basic-Usage)
 
 ### SYS-255 Working Notes:
 * [Week 1: Environment Setup](SYS255-Week-1-Environment-Setup-Working-Notes)
