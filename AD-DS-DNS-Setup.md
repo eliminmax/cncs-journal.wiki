@@ -20,7 +20,7 @@
 
 ## Add a DNS record
 
-0. Within **Server Manager**, switch to the ***DNS*** tab, right click the server, and click ***DNS Manager***.
+0. Within **Server Manager**, switch to the ***DNS*** tab, right click the server, and click ***DNS Manager***
 
 1. Expand the sidebar objects until you find the *Forward Lookup Zones* directory, and right click your domain within it. Click ***New Host (A or AAAA)...***.
 
