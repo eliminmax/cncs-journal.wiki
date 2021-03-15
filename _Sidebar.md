@@ -56,6 +56,7 @@
 * [Network Management](SYS265-Lab-Network-Management)
 * [Amazon EC2 Lab](SYS265-Amazon-EC2-Lab)
 * [Docker Lab](SYS265-Lab-Docker)
+* [Docker Project](SYS265-Docker-Project)
 * [Git and SSH Lab](SYS265-Lab-Git-And-SSH)
 
 </details>
