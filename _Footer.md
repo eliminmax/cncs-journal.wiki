@@ -34,7 +34,7 @@
 * [Change Account Username](Making-Linux-Your-Own%3a-Change-Account-Username)
 
 ### Ansible
-* [Basic Usage](Ansible%3a-Basic Usage)
+* [Basic Usage](Ansible%3a-Basic-Usage)
 
 ### SSH
 * [SSH](SSH)
