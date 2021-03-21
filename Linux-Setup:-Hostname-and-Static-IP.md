@@ -21,11 +21,15 @@ Any currently logged-in users will need to log out and log back in to see the ne
 
 > Different distos have different systems for managing and configuring internet connections
 
-[Jump to CentOS](#centos)
+[Jump to CentOS 7](#centos-7)
 
-[Jump to Ubuntu](#ubuntu)
+[Jump to Ubuntu with Netplan](#ubuntu)
 
-### CentOS
+[Jump to NetworkManager with nmcli](#networkmanager-with-nmcli)
+
+> Used on Ubuntu Desktop and CentOS 8, among others
+
+### CentOS 7
 
 0. Run `$ ip link show`, and note the interface you are going to change. (In my case, it's **ens192**).
 
@@ -60,10 +64,9 @@ DOMAIN=for.example
 2. Restart the network service with `# systemctl restart network`.
 
 
-### Ubuntu
-> Starting with Ubuntu 18.04, networking can be configured with either **NetworkManager** or **netplan**, which will automatically configure networking based on the contents of a YAML file using either **NetworkManager** or **Systemd-networkd**.
+### Ubuntu Netplan
 
-#### Using [Netplan](https://netplan.io)
+> Starting with Ubuntu 18.04, networking can be configured with **netplan**, which will automatically configure networking based on the contents of a YAML file using either **NetworkManager** or **Systemd-networkd**.
 
 0. escalate to root: `$ sudo -i`
 
@@ -76,7 +79,7 @@ DOMAIN=for.example
 
 3. using a text editor (e.g. `vim`, `nano`, or `gedit`), add the following to the YAML file you created, replacing `<PLACEHOLDER_TEXT>` with the appropriate values:
 
-##### FOR ETHERNET CONNECTIONS:
+#### FOR ETHERNET CONNECTIONS:
 
 ```
 network:
@@ -95,7 +98,7 @@ network:
 
 ```
 
-##### FOR WIFI NETWORKS:
+#### FOR WIFI NETWORKS:
 
 ```
 network:
@@ -134,23 +137,21 @@ network:
 
 * this will attempt to use your settings, and revert to a previous configuration if they don't work.
 
-5. apply the netplan configuration: `# netplan apply`
+5. apply the netplan configuration: `# netplan apply`m
 
 6. restart the network
 
    * if using **NetworkManager**: `# systemctl restart network-manager`
    * if using **systemd-network**: `# systemctl restart systemd-networkd`
 
-### Using nmcli
+## NetworkManager with nmcli
 
-> This assumes that netplan is set up to delegate control to **NetworkManager**, which is the default on Ubuntu Desktop, but not Ubuntu Server. If on Ubuntu Server, I'd recommend sticking with **netplan/systemd-networkd**
+> If on Ubuntu, this assumes that netplan is set up to delegate control to **NetworkManager**, which is the default on Ubuntu Desktop, but not Ubuntu Server. If on Ubuntu Server, I'd recommend sticking with **netplan/systemd-networkd**
 
-0. escalate to root: `$ sudo -i`
-
-1. get a list of connections with `# nmcli con show`
+0. get a list of connections with `# nmcli con show`
    * you can run `# nmcli con show --active` to only display active connections
 
-2. edit the active connection with the following command (replacing `<PLACEHOLDERS>` as needed)
+1. edit the active connection with the following command (replacing `<PLACEHOLDERS>` as needed)
 
 ```
 # nmcli con mod <​CONNECTION> \ 
@@ -160,4 +161,4 @@ network:
     ipv4.dns-search "<​SEARCH_DOMAIN_0,SEARCH_DOMAIN_1...>" \
     ipv4.method "manual"
 ```
-
+2. restart the connection: `# nmcli con down <CONNECTION> && nmcli con up <CONNECTION>`

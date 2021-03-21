@@ -39,8 +39,6 @@ This is a page documenting the use of **OpenSSH**, the *de facto* standard syste
 
 ### Set Up Key-based Authentication
 
----
-
 > Generate a public/private RSA key, and replace password-based authentication with something more secure
 
 #### With OpenSSH Client
@@ -69,9 +67,7 @@ This is a page documenting the use of **OpenSSH**, the *de facto* standard syste
 
 4. Append the **public** key to the end of *~/.ssh/authorized_keys* file on whatever servers you want to use it with.
 
-
-
-**IMPORTANT**: You should ***NEVER, EVER*** publish or share the private key (*.ssh/id_rsa* by default). It is called the private key for a reason - treat it with at least as much care as a password. 
+**IMPORTANT**: You should ***NEVER, EVER*** publish or share the private key (*~/.ssh/id_rsa* by default). It is called the private key for a reason - treat it with at least as much care as a password. 
 
 ### How to use SSH-Agent
 
