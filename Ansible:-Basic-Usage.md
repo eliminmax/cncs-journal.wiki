@@ -15,7 +15,7 @@ Follow the instructions in [the documentation](https://docs.ansible.com/ansible/
 
 (optional, but highly recommended) [Set up SSH Key-based Authentication](SSH#set-up-key-based-authentication)
 
-  * if you don't, you'll need to add `--ask-pass` and type out the SSH password every time, an 
+  * if you don't, you'll need to add `--ask-pass` and type out the SSH password every time 
 
 ## Basic Usage
 
