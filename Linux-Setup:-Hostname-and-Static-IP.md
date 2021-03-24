@@ -144,7 +144,7 @@ network:
    * if using **NetworkManager**: `# systemctl restart network-manager`
    * if using **systemd-network**: `# systemctl restart systemd-networkd`
 
-## NetworkManager with nmcli
+### NetworkManager with nmcli
 
 > If on Ubuntu, this assumes that netplan is set up to delegate control to **NetworkManager**, which is the default on Ubuntu Desktop, but not Ubuntu Server. If on Ubuntu Server, I'd recommend sticking with **netplan/systemd-networkd**
 
