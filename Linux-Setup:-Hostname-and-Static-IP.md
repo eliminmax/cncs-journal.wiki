@@ -137,7 +137,7 @@ network:
 
 * this will attempt to use your settings, and revert to a previous configuration if they don't work.
 
-5. apply the netplan configuration: `# netplan apply`m
+5. apply the netplan configuration: `# netplan apply`
 
 6. restart the network
 
