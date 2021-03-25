@@ -23,7 +23,7 @@
 * [Sudoers](Linux%3a-Sudoers)
 * [Join AD DS](Linux%3a-Sudoers)
 
-###### CentOS
+##### CentOS
 * [CentOS DHCP](CentOS%3a-Set-Up-DHCP-Service)
 * [Install Apache](CentOS%3a-Installing-Apache)
 
@@ -63,6 +63,7 @@
 * [Amazon EC2 Lab](SYS265-Amazon-EC2-Lab)
 * [Docker Lab](SYS265-Lab-Docker)
 * [Docker Project](SYS265-Docker-Project)
+* [Automation and Ansible](SYS265-Automation-and-Ansible)
 * [Git and SSH Lab](SYS265-Lab-Git-And-SSH)
 
 </details>
