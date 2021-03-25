@@ -36,7 +36,7 @@
 ### Ansible
 * [Basic Usage](Ansible%3a-Basic-Usage)
 
-### SSH
+#### SSH
 * [SSH](SSH)
 
 #### Amazon EC2
@@ -45,7 +45,7 @@
 * [Get Default Windows Password](Amazon-EC2%3a-Get-Default-Windows-Password)
 * [DDNS with YDNS.io](Amazon-EC2%3a-Dynamic-DNS-with-YDNS.io)
 
-#### Git
+##### Git
 * [Installation and Basic Usage](Git%3a-Installation-and-Basic-Usage)
 
 ### Working Notes
