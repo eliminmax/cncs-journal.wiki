@@ -21,11 +21,11 @@
 * [Groups and File Permissions](Linux%3a-Groups-and-File-Permissions)
 * [Basic how-to for Vi/Vim](Linux%3a-Basic-how-to-for-vi)
 * [Sudoers](Linux%3a-Sudoers)
+* [Join AD DS](Linux%3a-Sudoers)
 
 ###### CentOS
 * [CentOS DHCP](CentOS%3a-Set-Up-DHCP-Service)
 * [Install Apache](CentOS%3a-Installing-Apache)
-* [Join AD DS](CentOS%3a-Join-AD-DS)
 
 ##### Docker on Linux
 * [Useful Docker Commands](Docker%3a-Useful-Commands)
