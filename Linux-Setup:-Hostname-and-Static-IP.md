@@ -23,7 +23,7 @@ Any currently logged-in users will need to log out and log back in to see the ne
 
 [Jump to CentOS 7](#centos-7)
 
-[Jump to Ubuntu with Netplan](#ubuntu)
+[Jump to Ubuntu Netplan](#ubuntu-netplan)
 
 [Jump to NetworkManager with nmcli](#networkmanager-with-nmcli)
 
