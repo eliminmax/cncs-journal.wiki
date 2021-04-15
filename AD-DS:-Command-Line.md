@@ -23,14 +23,42 @@ To install and configure the Active Directory Domain Controller software, do the
 
 To set up a new AD DS Forest, run `PS> Install-ADDSForest -DomainName <yourdomain>`
 
-> (e.g. to set up the forest for the domain example.com, you would run `PS> Install-ADDSForest -DomainName example.com`
+> (e.g. to set up the forest for the domain for.example, you would run `PS> Install-ADDSForest -DomainName for.example`
 
 ### Print DNS Records
 
 To print all DNS type A records stored on the AD DNS Server, run `PS> Get-DnsServerResourceRecord -ZoneName <AD DS DNS Zone> -ComputerName <AD DS DNS Server> -RRType A`
 
-> e.g. for a domain in the network example.com, with a DNS server at dns01.example.com, it would be `PS> Get-DnsServerResourceRecord -ZoneName example.com -ComputerName dns01 -RRType A`
+> e.g. for a domain in the network for.example, with a DNS server at dns01.for.example, it would be `PS> Get-DnsServerResourceRecord -ZoneName for.example -ComputerName dns01 -RRType A`
 
 For reverse lookup zones, you can run the same command, but instead of `-RRType A`, you'd need to specify `-RRType Ptr`, and `-ZoneName` would need to be the reverse lookup zone.
 
 > e.g. for the same domain as before, if the network was at 192.0.2.0/24, the command would be `PS> Get-DnsServerResourceRecord -ZoneName 2.0.192.in-addr.arpa -ComputerName dns01 -RRType PTR`
+
+## Organizational Units
+
+### Create an Organizational Unit
+
+Use the `New-ADOrganizationalUnit` cmdlet: `PS> New-ADOrganizationalUnit -Name "Example OU" -Path "DC=for,DC=example"`
+
+   * Read more at the [PowerShell Docs](https://docs.microsoft.com/en-us/powershell/module/activedirectory/new-adorganizationalunit?view=windowsserver2019-ps)
+
+### Delete an Organizational Unit
+
+Use the `Remove-ADOrganizationalUnit` cmdlet: `PS> Remove-ADOrganizationalUnit -Identity "OU=Example OU,DC=for,DC=example"`
+
+   * Read more at the [PowerShell Docs](https://docs.microsoft.com/en-us/powershell/module/activedirectory/remove-adorganizationalunit?view=windowsserver2019-ps)
+
+### Move an Object into an Organizational Unit
+
+Use the `Move-ADObject` cmdlet: `PS> Move-ADObject -Identity "CN=Example User,CN=Users,DC=for,DC=example"`
+
+   * Read more at the [PowerShell Docs](https://docs.microsoft.com/en-us/powershell/module/activedirectory/move-adobject?view=windowsserver2019-ps)
+
+## Parsing Event Logs
+
+Use the `Get-WinEvent` command
+
+  * Read more at the [PowerShell Docs](https://docs.microsoft.com/en-us/powershell/module/microsoft.powershell.diagnostics/get-winevent?view=powershell-7.1)
+
+
