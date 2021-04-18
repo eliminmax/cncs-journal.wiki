@@ -19,7 +19,7 @@ To set up the DHCP service on CentOS, do the following:
 subnet ___.___.___.___ netmask ___.___.___.___ {
     option routers ___.___.___.___;
     option subnet-mask ___.___.___.___;
-    [option domain-name ________.___;]
+    [option domain-name "________.___";]
     option domain-name-servers ___.___.___.___[, ___.___.___.___];
     range ___.___.___.___ ___.___.___.___;
 }
@@ -31,7 +31,7 @@ subnet ___.___.___.___ netmask ___.___.___.___ {
 subnet 192.0.2.0 netmask 255.255.255.0 {
     option routers 192.0.2.1;
     option subnet-mask 255.255.255.0;
-    option domain-name for.example;
+    option domain-name "for.example";
     option domain-name-servers 192.0.2.0/24;
     range 192.0.2.128 192.0.2.254;
 }
