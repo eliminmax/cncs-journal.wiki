@@ -2,7 +2,7 @@
 <summary>Wiki Directory</summary>
 <br>
 
-### [Home](https://github.com/eliminmax/cncs_journal/wiki)
+### [Home](https://github.com/eliminmax/cncs-journal/wiki)
 
 ### Quick Guides
 
