@@ -1,4 +1,4 @@
-# SYS265: Routing and Windows<nolink>.md
+# SYS265: Routing and Windows
 
 Created the following, and added the first few entries:
 > [AD DS via Command Line](AD-DS%3-Command-Line)
