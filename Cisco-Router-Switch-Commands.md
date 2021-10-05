@@ -40,3 +40,8 @@ To set up FastEthernet0/1 as a trunk port, run the following:
 SW0(config)#interface FastEthernet0/1
 SW0(config-if)#switchport mode trunk
 ```
+
+### Enable Routing on a Multi Layer Switch
+```IOS
+SW0(config)#ip routing
+```
