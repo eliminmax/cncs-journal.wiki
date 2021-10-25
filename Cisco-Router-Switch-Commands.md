@@ -21,23 +21,23 @@ SW0(config-vlan)#exit
 ```
 
 ### Edit a range of interfaces
-To run the same commands for FastEthernet0/2, FastEthernet0/3, and FastEthernet0/4, run the following:
+To run the same commands for FastEthernet 0/2, FastEthernet 0/3, and FastEthernet 0/4, run the following:
 ```IOS
 SW0(config)#interface range FastEthernet 0/2-4
 SW0(config-if-range)#
 ```
 
 ### Configure an access port
-To set FastEthernet0/4 to use VLAN 120, run the following:
+To set FastEthernet 0/4 to use VLAN 120, run the following:
 ```IOS
-SW0(config)#interface FastEthernet0/4
+SW0(config)#interface FastEthernet 0/4
 SW0(config-if)#switchport access vlan 120
 ```
 
 ### Configure a trunk port
-To set up FastEthernet0/1 as a trunk port, run the following:
+To set up FastEthernet 0/1 as a trunk port, run the following:
 ```IOS
-SW0(config)#interface FastEthernet0/1
+SW0(config)#interface FastEthernet 0/1
 SW0(config-if)#switchport mode trunk
 ```
 
@@ -45,3 +45,51 @@ SW0(config-if)#switchport mode trunk
 ```IOS
 SW0(config)#ip routing
 ```
+
+### Enable and Configure OSPF
+OSPF requires each router to advertise connected networks to other routers. You can get a router `R0` to advertise the networks `192.168.0.0/23`, `192.168.2.0/24`, and `192.168.3.0/24` to OSPF area 0 with proccess #1 with the following:
+
+```IOS
+R0(config)#router ospf 1
+R0(config-router)#network 192.168.0.0 255.255.254.0 area 0
+R0(config-router)#network 192.168.2.0 255.255.255.0 area 0
+R0(config-router)#network 192.168.3.0 255.255.255.0 area 0
+```
+
+### Static NAT
+![Screenshot of sample setup in Cisco Packet Tracer](https://raw.githubusercontent.com/eliminmax/cncs-journal/master/wiki_images/net330/pt/Static-NAT.png)
+
+To set up a router `R0` to make the server `10.0.1.113` publicly accessible as `203.0.113.102`, do the following:
+```IOS
+R0(config)#interface FastEthernet 0/0
+R0(config-if)#ip address 20.0.113.101 255.255.255.0
+R0(config-if)#no shutdown
+R0(config-if)#ip nat outside
+R0(config-if)#exit
+R0(config)#
+R0(config)#interface FastEthernet 0/1
+R0(config-if)#ip address 10.0.1.65 255.255.255.192
+R0(config-if)#no shutdown
+R0(config-if)#ip nat inside
+R0(config-if)#exit
+R0(config)#
+R0(config)#ip nat inside source static 10.0.1.113 203.0.113.102
+```
+
+
+### Port Address Translation
+*Setup is similar to [above](#static-nat)*
+
+To configure PAT for addresses in the network `192.168.0.0/16` (connected to `GigabitEthernet 0/0`) to public addresses `198.51.100.10` through `192.51.100.15` (via `GigabitEthernet 0/1`), do the following:
+```IOS
+R0(config)#interface GigabitEthernet 0/0
+R0(config-if)#ip nat inside
+R0(config-if)#exit
+R0(config)#interface GigabitEthernet 0/1
+R0(config-if)#ip nat inside
+R0(config-if)#exit
+R0(config)#ip nat pool users 198.51.100.10 198.51.100.15 netmask 255.255.255.0
+R0(config)#access-list 1 permit 192.168.0.0 0.0.255.255
+R0(config)#ip nat inside source list 1 pool users overload
+```
+
