@@ -93,3 +93,30 @@ R0(config)#access-list 1 permit 192.168.0.0 0.0.255.255
 R0(config)#ip nat inside source list 1 pool users overload
 ```
 
+### BGP
+
+#### Set up communication
+
+To establish a router on Autonomous System 1234 with the IP address `198.51.100.22` and a rounter on Autonomous System 1111 with the IP address `198.51.100.23` as neigbors, run the following:
+
+##### ON 1234
+```IOS
+R1234(config)#router bgp 1234
+R1234(config-router)#neighbor 198.51.100.23 remote-as 1111
+```
+
+##### ON 1111
+```IOS
+R1111(config)#router bgp 1111
+R1111(config-router)#neighbor 198.51.100.22 remote-as 1234
+```
+
+#### Advertise a network
+
+To get `R1111` to advertise the 192.0.2.0/24 network to its neighbors, run the following:
+```IOS
+R111(config-router)#network 192.0.2.0 mask 255.255.255.0
+```
+It will then share this network with any mutually-established neighbors, and pass along other BGP routes from neighbor to neighbor.
+
+
