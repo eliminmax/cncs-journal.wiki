@@ -51,9 +51,9 @@ OSPF requires each router to advertise connected networks to other routers. You 
 
 ```IOS
 R0(config)#router ospf 1
-R0(config-router)#network 192.168.0.0 255.255.254.0 area 0
-R0(config-router)#network 192.168.2.0 255.255.255.0 area 0
-R0(config-router)#network 192.168.3.0 255.255.255.0 area 0
+R0(config-router)#network 192.168.0.0 0.0.1.255 area 0
+R0(config-router)#network 192.168.2.0 0.0.0.255 area 0
+R0(config-router)#network 192.168.3.0 0.0.0.255 area 0
 ```
 
 ### Static NAT
