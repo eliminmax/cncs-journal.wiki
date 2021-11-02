@@ -1,6 +1,6 @@
 # How to Map a Shared Network Folder as a Network Drive using GPOs
 
-0. Create a new GPO, or edit an existing one (see how [here](https://github.com/eliminmax/cncs_journal/wiki/AD-DS:-Group-Policy-Objects)).
+0. Create a new GPO, or edit an existing one (see how [here](./AD-DS%3A-Group-Policy-Objects)).
 
 1. In the sidebar, navigate to `User Configuration > Preferences > Windows Settings`, and right click `Drive Maps`, and select **`New > Mapped Drive`**
 

@@ -39,7 +39,7 @@ There are a few intersecting problems at play that prevent this from being a str
 
 **Method 2 (recommended):**
 
-0. [Set up Dynamic DNS with YDNS.io](https://github.com/eliminmax/cncs_journal/wiki/Amazon-EC2:-Dynamic-DNS-with-YDNS.io)
+0. [Set up Dynamic DNS with YDNS.io](./Amazon-EC2%3A-Dynamic-DNS-with-YDNS.io)
 
 1. Edit or create user-specific ssh config (**~/.ssh/config** on Linux, and **'%userprofile%\.ssh.\config'** on Windows), adding the following:
 
@@ -52,9 +52,9 @@ Host hostname.ydns.eu
 
 Ensure that the EC2 firewall is configured to allow Inbound RDP traffic.
 
-   - [Amazon EC2: Firewall Management](https://github.com/eliminmax/cncs_journal/wiki/Amazon-EC2:-Firewall-Management)
+   - [Amazon EC2: Firewall Management](./Amazon-EC2%3A-Firewall-Management)
 
-[How to find the default password for your instance](https://github.com/eliminmax/cncs_journal/wiki/Amazon-EC2:-Get-Default-Windows-Password)
+[How to find the default password for your instance](./Amazon-EC2%3A-Get-Default-Windows-Password)
 
 
 ### On Windows:

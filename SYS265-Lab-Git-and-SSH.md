@@ -1,7 +1,7 @@
 # SYS-265: Git and SSH
 
 New Guides:
-> **[Git: Installation and Basic Usage](Git%3a-Installation-and-Basic-Usage)** 
+> **[Git: Installation and Basic Usage](Git%3A-Installation-and-Basic-Usage)** 
 >
 > **[Linux: SSH](SSH)**
 

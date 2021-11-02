@@ -4,11 +4,11 @@
 
 **Note:** for the purposes of this tutorial, I'm writing commands to rename the user "old" to "new". Replace those words with the actual values when running the commands. It also assumes that you have root/superuser access on the system.
 
-0. [Create a new user](Linux-Setup%3a-Create-a-user-and-set-password) called **temp** with sudo access. This user should be deleted when you finish this process, but you can't rename a logged-in user.
+0. [Create a new user](Linux-Setup%3A-Create-a-user-and-set-password) called **temp** with sudo access. This user should be deleted when you finish this process, but you can't rename a logged-in user.
 
    * Only necessary if you can't log in as root directly.
 
-   * Depending on the configuration, you might need to add them to the group **wheel**, **sudo**, **admin**, et cetera - see [Sudoers](Linux%3a-Sudoers)
+   * Depending on the configuration, you might need to add them to the group **wheel**, **sudo**, **admin**, et cetera - see [Sudoers](Linux%3A-Sudoers)
 
 1. Log out, and log in as root if able, otherwise, log in as the new user, then elevate to root with: `$ sudo -i`
 

@@ -1,12 +1,12 @@
 # SYS255: Week 4 - DHCP
 
 DHCP Setup Guides:
-> [CentOS: Set Up DHCP Service](CentOS%3a-Set-Up-DHCP-Service)
+> [CentOS: Set Up DHCP Service](CentOS%3A-Set-Up-DHCP-Service)
 >
-> [Windows 10: Accessing IPv4 Settings](Windows-10%3a-IPv4-Settings)
+> [Windows 10: Accessing IPv4 Settings](Windows-10%3A-IPv4-Settings)
 >
 vi Guide:
-> [Basic how to for vi](https://github.com/eliminmax/cncs_journal/wiki/Basic-how-to-for-vi)
+> [Basic how to for vi](./Linux%3ABasic-how-to-for-vi)
 
 ## Working Notes
 

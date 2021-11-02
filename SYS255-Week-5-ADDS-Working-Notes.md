@@ -1,8 +1,8 @@
 # SYS255 Week 5 - AD DS Working Notes
 
-> [AD-DS-and-DNS-Setup](AD-DS-and-DNS-Setup) | not new, but edited and expanded upon.
+> [AD-DS-and-DNS-Setup](AD-DS%3A-DNS-Setup) | not new, but edited and expanded upon.
 >
-> [AD DS: Group Policy Objects](AD-DS%3a-Group-Policy-Objects)
+> [AD DS: Group Policy Objects](AD-DS%3A-Group-Policy-Objects)
 
 ## Working Notes
 

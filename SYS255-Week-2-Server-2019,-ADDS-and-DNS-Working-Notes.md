@@ -2,8 +2,8 @@
 
 > **NEW PAGES:**
 >
-> * [Configuring Windows Server 2019](Windows-Server%3a-Hostname-and-Static-IP)
-> * [AD DS Setup](AD-DS-DNS-Setup)
+> * [Configuring Windows Server 2019](Windows-Server%3A-Hostname-and-Static-IP)
+> * [AD DS Setup](AD-DS%3A-DNS-Setup)
 
 ## Working Notes
 

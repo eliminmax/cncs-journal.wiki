@@ -1,16 +1,16 @@
 > New Pages:
 >
-> [Ansible: Basic Usage](Ansible%3a-Basic-Usage)
+> [Ansible: Basic Usage](Ansible%3A-Basic-Usage)
 >
 > Edited Pages:
 >
-> [Linux Setup: Hostname and Static IP](Linux-setup%3a-Hostname-and-Static-IP)
+> [Linux Setup: Hostname and Static IP](Linux%3A-setup%3A-Hostname-and-Static-IP)
 > * Changed section titles for more accuracy
 >
 > ~~Linux: SSH~~ Renamed to [SSH](SSH)
 > 
-> [Linux: Sudoers](Linux%3a-Sudoers)
-> * Added new section: [Specify Permissions](Linux%3a-Sudoers#specify-permissions)
+> [Linux: Sudoers](Linux%3A-Sudoers)
+> * Added new section: [Specify Permissions](Linux%3A-Sudoers#specify-permissions)
 
 # Automation and Ansible Lab
 
@@ -35,7 +35,7 @@ I put the Nextcloud problem on hold - it did successfully run the Ansible playbo
 
 ## Problem the Third: Chocolatey Installation Issues
 
-This one was the worst of the bunch, and it is one that I decided to take screenshots of. I had to use **Ansible** from **controller-eli** (an Ubuntu system) to install **Firefox**, **7-zip**, and **Notepad++** on **mgmt01-eli** (Windows Server 2019) and **wks01-eli** (Windows 10). *([Link to the playbook I used.](https://github.com/eliminmax/cncs_journal/blob/master/SYS265/ansible/roles/windows_software.yml))* That would be easy enough, if it weren't for the fact that there seems to be some strange issue with the way env vars are handled by OpenSSH on Windows, resulting in the following error:
+This one was the worst of the bunch, and it is one that I decided to take screenshots of. I had to use **Ansible** from **controller-eli** (an Ubuntu system) to install **Firefox**, **7-zip**, and **Notepad++** on **mgmt01-eli** (Windows Server 2019) and **wks01-eli** (Windows 10). *([Link to the playbook I used.](https://github.com/eliminmax/cncs-journal/blob/master/SYS265/ansible/roles/windows_software.yml))* That would be easy enough, if it weren't for the fact that there seems to be some strange issue with the way env vars are handled by OpenSSH on Windows, resulting in the following error:
 
 ![error-1.png](https://raw.githubusercontent.com/eliminmax/cncs_journal/master/wiki_images/sys265/ansible/error-1.png)
 

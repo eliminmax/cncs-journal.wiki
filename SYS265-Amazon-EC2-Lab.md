@@ -2,15 +2,15 @@
 
 > **NEW PAGES:**
 >
-> [Making Linux Your Own: Change Account Username](https://github.com/eliminmax/cncs_journal/wiki/Change-Account-Username-(Linux))
+> [Making Linux Your Own: Change Account Username](./Linux%3A-Change-Account-Username)
 >
-> [Amazon EC2: Access Machines Remotely](https://github.com/eliminmax/cncs_journal/wiki/Amazon-EC2:-Access-Machines-Remotely-(RDP-and-SSH))
+> [Amazon EC2: Access Machines Remotely](./Amazon-EC2%3A-Access-Machines-Remotely-(RDP-and-SSH))
 >
-> [Amazon EC2: Firewall Management](https://github.com/eliminmax/cncs_journal/wiki/Amazon-EC2:-Firewall-Management)
+> [Amazon EC2: Firewall Management](./Amazon-EC2%3A-Firewall-Management)
 >
-> [Amazon EC2: Get Default Windows Password](https://github.com/eliminmax/cncs_journal/wiki/Amazon-EC2:-Get-Default-Windows-Password)
+> [Amazon EC2: Get Default Windows Password](./Amazon-EC2%3A-Get-Default-Windows-Password)
 >
-> **Added after submitting lab, because I felt like it and couldn't sleep:** [Amazon EC2: Dynamic DNS with YDNS.io](https://github.com/eliminmax/cncs_journal/wiki/Amazon-EC2:-Dynamic-DNS-with-YDNS.io)
+> **Added after submitting lab, because I felt like it and couldn't sleep:** [Amazon EC2: Dynamic DNS with YDNS.io](./Amazon-EC2%3A-Dynamic-DNS-with-YDNS.io)
 
 ## Working Notes
 
