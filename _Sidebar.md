@@ -1,6 +1,6 @@
-  * [AD DS DNS Setup](./AD-DS-DNS-Setup)
   * AD DS
     * [Command Line](./AD-DS%3A-Command-Line)
+    * [DNS Setup](./AD-DS%3A-DNS-Setup)
     * [Group Policy Objects](./AD-DS%3A-Group-Policy-Objects)
     * [Map Shared Network Folder to Drive](./AD-DS%3A-Map-Shared-Network-Folder-to-Drive)
     * [Setting up a Windows DHCP Server](./AD-DS%3A-Setting-up-a-Windows-DHCP-Server)
@@ -19,14 +19,14 @@
     * [Useful Commands](./Docker%3A-Useful-Commands)
   * Git
     * [Installation and Basic Usage](./Git%3A-Installation-and-Basic-Usage)
-  * Linux Setup
-    * [Create a user and set password](./Linux-Setup%3A-Create-a-user-and-set-password)
-    * [Hostname and Static IP](./Linux-Setup%3A-Hostname-and-Static-IP)
   * Linux
     * [Basic how to for vi](./Linux%3A-Basic-how-to-for-vi)
     * [Dynamic DNS with YDNS.io](./Linux%3A-Dynamic-DNS-with-YDNS.io)
     * [Groups and File Permissions](./Linux%3A-Groups-and-File-Permissions)
     * [Join AD DS](./Linux%3A-Join-AD-DS)
+    * Setup
+      * [Create a user and set password](./Linux%3A-Setup%3A-Create-a-user-and-set-password)
+      * [Hostname and Static IP](./Linux%3A-Setup%3A-Hostname-and-Static-IP)
     * [Sudoers](./Linux%3A-Sudoers)
   * Making Linux Your Own
     * [Change Account Username](./Making-Linux-Your-Own%3A-Change-Account-Username)
