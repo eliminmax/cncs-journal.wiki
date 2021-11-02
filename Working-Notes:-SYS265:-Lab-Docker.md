@@ -1,7 +1,7 @@
 # SYS 265 Lab: Docker
 
 **New Pages:**
-> [Ubuntu: Useful Docker Commands](Docker%3A-Useful-Commands)
+> [Ubuntu: Useful Docker Commands](Linux%3A-Docker%3A-Useful-Commands)
 >
 > [Linux: Sudoers](Linux%3A-Sudoers)
 >

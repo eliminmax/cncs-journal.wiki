@@ -1,7 +1,7 @@
 # SYS255: Week 4 - DHCP
 
 DHCP Setup Guides:
-> [CentOS: Set Up DHCP Service](CentOS%3A-Set-Up-DHCP-Service)
+> [CentOS: Set Up DHCP Service](Linux%3A-CentOS%3A-Set-Up-DHCP-Service)
 >
 > [Windows 10: Accessing IPv4 Settings](Windows-10%3A-IPv4-Settings)
 >
