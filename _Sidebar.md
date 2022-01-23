@@ -1,3 +1,4 @@
+  * [Home](./Home)
   * AD DS
     * [Command Line](./AD-DS%3A-Command-Line)
     * [DNS Setup](./AD-DS%3A-DNS-Setup)
@@ -8,33 +9,35 @@
     * [Access Machines Remotely (RDP and SSH)](./Amazon-EC2%3A-Access-Machines-Remotely-(RDP-and-SSH))
     * [Firewall Management](./Amazon-EC2%3A-Firewall-Management)
     * [Get Default Windows Password](./Amazon-EC2%3A-Get-Default-Windows-Password)
+  * Ansible
+    * [Basic Usage](./Ansible%3A-Basic-Usage)
+  * [Cisco Packet Tracer DHCP](./Cisco-Packet-Tracer-DHCP)
+  * [Cisco Router Switch Commands](./Cisco-Router-Switch-Commands)
+  * Git
+    * [Installation and Basic Usage](./Git%3A-Installation-and-Basic-Usage)
   * Linux
-    * Setup
-      * [Create a user and set password](./Linux%3A-Setup%3A-Create-a-user-and-set-password)
-      * [Hostname and Static IP](./Linux%3A-Setup%3A-Hostname-and-Static-IP)
-    * [Sudoers](./Linux%3A-Sudoers)
+    * [Basic how to for vi](./Linux%3A-Basic-how-to-for-vi)
     * CentOS
       * [Installing Apache](./Linux%3A-CentOS%3A-Installing-Apache)
       * [Set Up DHCP Service](./Linux%3A-CentOS%3A-Set-Up-DHCP-Service)
+    * [Change Account Username](./Linux%3A-Change-Account-Username)
     * Docker
       * [Useful Commands](./Linux%3A-Docker%3A-Useful-Commands)
     * [Dynamic DNS with YDNS.io](./Linux%3A-Dynamic-DNS-with-YDNS.io)
     * [Groups and File Permissions](./Linux%3A-Groups-and-File-Permissions)
     * [Join AD DS](./Linux%3A-Join-AD-DS)
-    * [Basic how to for vi](./Linux%3A-Basic-how-to-for-vi)
-    * [Change Account Username](./Linux%3A-Change-Account-Username)
-  * Git
-    * [Installation and Basic Usage](./Git%3A-Installation-and-Basic-Usage)
-  * Ansible
-    * [Basic Usage](./Ansible%3A-Basic-Usage)
+    * [Save Logs Remotely](./Linux%3A-Save-Logs-Remotely)
+    * Setup
+      * [Create a user and set password](./Linux%3A-Setup%3A-Create-a-user-and-set-password)
+      * [Hostname and Static IP](./Linux%3A-Setup%3A-Hostname-and-Static-IP)
+    * [Sudoers](./Linux%3A-Sudoers)
+    * [VyOS](./Linux%3A-VyOS)
+  * [SNMP on various systems](./SNMP-on-various-systems)
+  * [SSH](./SSH)
   * Windows 10
     * [IPv4 Settings](./Windows-10%3A-IPv4-Settings)
   * Windows Server
     * [Hostname and Static IP](./Windows-Server%3A-Hostname-and-Static-IP)
-  * [SNMP on various systems](./SNMP-on-various-systems)
-  * [SSH](./SSH)
-  * [Cisco Packet Tracer DHCP](./Cisco-Packet-Tracer-DHCP)
-  * [Cisco Router Switch Commands](./Cisco-Router-Switch-Commands)
   * Working Notes
     * SYS255
       * [Week 1 Environment Setup Working Notes](./Working-Notes%3A-SYS255%3A-Week-1-Environment-Setup-Working-Notes)
