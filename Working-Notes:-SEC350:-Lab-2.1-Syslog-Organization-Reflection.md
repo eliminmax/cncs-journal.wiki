@@ -1,7 +1,7 @@
 # SEC350: Lab 2.1 Syslog Organization on log01
 
 Edited Pages:
-> [Linux: VyOS](Linux%3aVyOS)
+> [Linux: VyOS](Linux%3a-VyOS)
 >
 > [Linux: Save Logs Remotely](Linux%3a-Save-Logs-Remotely)
 
