@@ -29,10 +29,32 @@ To leave configuration mode, run `exit`.
 * [the VyOS docs](https://docs.vyos.io/en/latest/configuration/system/login.html#local) explicitly state that passwords entered this way "will be automatically transferred into a secure hashed password and not saved anywhere in plaintext."
 * if you'd rather not enter a visible plaintext password at all (and who could blame you), and have a hashed password available, you could replace the `plaintext-password <password>` part of the command with `encrypted-password <hashed-password>`
 
+### Configure SSH to use Key-based Authentication
 
-#### Configure Routing
+#### The VyOS way
 
-> VyOS does its own thing that's different enough from other Linux systems to justify a section in the general [Linux: Setup: Hostname and Static IP](Linux%3a-Setup%3a-Hostname-and-Static-IP) page. ~~(I am not only writing this because I am supposed to have a single dedicated VyOS page on this wiki.)~~
+(from the [VyOS Docs](https://docs.vyos.io/en/latest/configuration/system/login.html#ssh-key-based-authentication))
+
+`set system login user <username> authentication public-keys <identifier> key <key>`
+
+#### The way I did it
+
+(on SSH client)
+
+`ssh-copy-id <username>@<address>`
+
+### Remote Syslog
+
+([from the VyOS Docs](https://docs.vyos.io/en/latest/configuration/system/syslog.html#cfgcmd-set-system-syslog-host-address-facility-keyword-level-keyword))
+
+`set system syslog host <address> facility <keyword> level <keyword>`
+
+For a list of keywords to use, see [The VyOS Docs](https://docs.vyos.io/en/latest/configuration/system/syslog.html#facilities)
+
+### Configure Routing
+
+> VyOS does its own thing that's different enough from other Linux systems to justify a section in the general [Linux: Setup: Hostname and Static IP](Linux%3a-Setup%3a-Hostname-and-Static-IP) page. 
+> ~~(I am not only writing this because I am supposed to have a single dedicated VyOS page on this wiki.)~~
 **For this example, I am using the interface eth0 connected to WAN, with the static IP address 203.0.113.5/24, and the default gateway 203.0.113.1, and Cloudflare's 1.1.1.1 DNS servers; and the interface eth1 connected to LAN, with the static IP address 10.10.40.1/24**
 
 ***YOU MUST `commit` AND `save` FOR CHANGES TO TAKE EFFECT***
