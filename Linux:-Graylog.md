@@ -118,17 +118,25 @@ firewall-cmd --reload
 
 ### ~~Automated approach to Steps 1, 2, and 3~~
 
-~~Download my setup script - it just does all of the above in one interactive script~~
+Download my setup script - it just does all of the above in one interactive script
 
-(Script is not yet verified to work - will upload it to the non-wiki eliminmax/cncs-journal repo and link it when complete)
+```sh
+# Download script
+wget https://raw.githubusercontent.com/eliminmax/cncs-journal/master/SEC350/graylog-deploy-el.sh
+
+# Read over script to ensure you trust it
+less graylog-deploy-el.sh
+
+# run script
+chmod +x graylog-deploy-el.sh
+sudo ./graylog-deploy-el.sh
+```
 
 #### Step 4 - Rsyslog Replacement
 
 Open up the web interface, and log in with the username `admin` and the password set in step 2.
 
 Navigate to the **System > Inputs** menu, and, in the **Select Input** Syslog UDP (the last option). Configure the options you want, and make sure that the port you select is not already in use (e.g. by the `rsyslog` service). Also, make sure to add the port you select through the firewall (`sudo firewall-cmd --permanent --add-port=<port>/udp && sudo firewall-cmd --reload`) (I forgot to do the latter when setting this up for a class lab.)
-
-
 
 #### Step 5 - change rsyslog client settings
 
