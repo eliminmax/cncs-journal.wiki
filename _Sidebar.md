@@ -31,6 +31,7 @@
     * Setup
       * [Create a user and set password](./Linux%3A-Setup%3A-Create-a-user-and-set-password)
       * [Hostname and Static IP](./Linux%3A-Setup%3A-Hostname-and-Static-IP)
+    * [Graylog](./Linux%3A-Graylog)
     * [Sudoers](./Linux%3A-Sudoers)
   * [SNMP on various systems](./SNMP-on-various-systems)
   * [SSH](./SSH)
