@@ -116,7 +116,7 @@ firewall-cmd --add-port=9000/tcp --permanent
 firewall-cmd --reload
 ```
 
-### ~~Automated approach to Steps 1, 2, and 3~~
+### Automated approach to Steps 1, 2, and 3
 
 Download my setup script - it just does all of the above in one interactive script
 
