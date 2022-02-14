@@ -1,5 +1,15 @@
 # Linux: VyOS Router and Firewall
 
+* [Entering Configuration Mode](#entering-configuration-mode)
+* [Save Configuration Changes](#save-configuration-changes)
+* [Change Password for User](#change-password-for-user)
+* [Configure SSH to use Key-based Authentication](#configure-ssh-to-use-key-based-authentication)
+* [Remote Syslog](#remote-syslog)
+* [Routing](#routing)
+* [Update VyOS (Nightly)](#update-vyos-nightly)
+* [Firewall Management](#firewall-management)
+* [Export/Import Configuration](#exportimport-configuration)
+
 ## Configuration
 
 *Much like [Cisco routers and switches](Cisco-Router-Switch-Commands), VyOS has a specific configuration mode, accessible with the `configure` command.*
@@ -39,6 +49,8 @@ To leave configuration mode, run `exit`.
 
 #### The way I did it
 
+*If you do it this way, then [update VyOS](#update-vyos-nightly), it will delete your key from authorized keys.*
+
 (on SSH client)
 
 `ssh-copy-id <username>@<address>`
@@ -51,7 +63,7 @@ To leave configuration mode, run `exit`.
 
 For a list of keywords to use, see [The VyOS Docs](https://docs.vyos.io/en/latest/configuration/system/syslog.html#facilities)
 
-### Configure Routing
+### Routing
 
 > VyOS does its own thing that's different enough from other Linux systems to justify a section in the general [Linux: Setup: Hostname and Static IP](Linux%3a-Setup%3a-Hostname-and-Static-IP) page. 
 > ~~(I am not only writing this because I am supposed to have a single dedicated VyOS page on this wiki.)~~
@@ -97,3 +109,98 @@ set service dns forwarding listen-address 10.10.40.1
 set service dns forwarding allow-from 10.10.40.0/24
 set service dns forwarding system
 ```
+
+### Update VyOS (nightly)
+
+0. Copy the URL for a build at [vyos.net/get/nightly-builds/](https://vyos.net/get/nightly-builds/)
+
+1. In VyOS, type the following, **without pressing enter**:
+
+`add system image`
+
+2. Paste in the URL, press enter, follow the defaults, and reboot
+
+
+### Firewall Management
+
+**For this section, I am building off of the setup I set up in the [Routing](#routing) section**
+
+#### Define zones for interfaces
+
+**DOING THIS WILL ENABLE A BLOCK-BY-DEFAULT POLICY. Without defining firewall rules, this will effectively shut down any network that relies on this system.**
+
+```
+set zone-policy zone WAN interface eth0
+set zone-policy zone LAN interface eth1
+```
+
+#### Define Firewalls
+
+0. Define two firewall rule sets - allow LAN to WAN connections by default, block and log WAN to LAN connections by default:
+
+```
+set firewall name LAN-to-WAN default-action allow
+set firewall name WAN-to-LAN default-action drop
+set firewall name WAN-to-LAN enable-default-log
+```
+
+1. Apply the new rules to the appropriate zones
+
+```
+set zone-policy zone WAN from LAN firewall name LAN-to-WAN
+set zone-policy zone LAN from WAN firewall name WAN-to-LAN
+```
+
+2. Allow TCP and UDP connections to 10.10.40.21 port 25565 - we want our pals to be able to access our Minecraft server, after all.
+
+*Disclaimer: This would require destination NAT, also known as port forwarding, in a real-world scenario, which I have not yet written instructions for. I will add a link to this section if/when I do, but in the meantime, take a look at [this VyOS Knowledgebase article on the topic](https://support.vyos.io/en/kb/articles/nat-principles)*
+
+```
+set firewall name WAN-to-LAN rule 10 action accept
+set firewall name WAN-to-LAN rule 10 destination address 10.0.40.21
+set firewall name WAN-to-LAN rule 10 destination port 25565
+set firewall name WAN-to-LAN rule 10 protocol tcp_udp
+set firewall name WAN-to-LAN rule 10 description "Allow WAN access to Minecraft server on 10.10.40.21"
+```
+
+3. Allow WAN-to-LAN connections if initiated by LAN
+
+Often data needs to be sent bidirectionally. Currently, the outbound data will be allowed, but the inboud replies won't be - this is little better than being completely disconnected from the internet. Let's fix it:
+```
+set firewall name WAN-to-LAN rule 1 action accept
+set firewall name WAN-to-LAN rule 1 state established enable
+```
+***Don't forget to `commit` and `save`!***
+
+
+
+### Router Information Protocol (RIP)
+
+Say we wanted to connect a second private network (192.168.30.0/23, on eth0 on a new router) to the LAN used in previous examples, and configure routing between them. Here's how it would work:
+
+To configure RIP, run the following on the original router:
+```
+set protocols rip interface eth1
+# advertise the network 
+set protocols rip network 10.10.40.0/24
+```
+
+Similarly, on the new router, run the following
+```
+set protocols rip interface eth0
+set protocols rip network 192.168.30.0/23
+```
+
+### Export/Import Configuration
+
+In configuration mode, you can run `save <path/to/file>`, `save scp://<user>:<pass>@<host>/</path/to/file>`, `save sftp://<user>:<pass>@<host>/</path/to/file>`, or `save tftp://<host>/file` to write the running config to that location instead of /config/config.boot. The remote host must have an SSH server or TFTP server running for those to work (see [The VyOS Docs](https://docs.vyos.io/en/latest/cli.html#cfgcmd-save)). You can also run `load <file>` (in configuration mode) to load a saved configuration from a file, or any of the following:
+
+* `load scp://<user>:<passwd>@<host>/</path/to/file>`
+* `load sftp://<user>:<passwd>@<host>/</path/to/file>`
+* `load ftp://<host>/</path/to/file>`
+* `load http://<host>/<path/to/file>`
+* `load https://<host>/<path/to/file>`
+* `load tftp://<host>/</path/to/file>`
+
+Again, see [the VyOS Docs](https://docs.vyos.io/en/latest/cli.html?highlight=backup#cfgcmd-load-uri)
+
