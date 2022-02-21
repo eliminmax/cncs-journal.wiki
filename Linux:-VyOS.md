@@ -153,7 +153,7 @@ set zone-policy zone LAN from WAN firewall name WAN-to-LAN
 
 2. Allow TCP and UDP connections to 10.10.40.21 port 25565 - we want our pals to be able to access our Minecraft server, after all.
 
-*Disclaimer: This would require destination NAT, also known as port forwarding, in a real-world scenario, which I have not yet written instructions for. I will add a link to this section if/when I do, but in the meantime, take a look at [this VyOS Knowledgebase article on the topic](https://support.vyos.io/en/kb/articles/nat-principles)*
+*Disclaimer: This would require destination NAT, also known as port forwarding, in a real-world scenario, which I have added instructions for ([see below](#port-forwarding))*
 
 ```
 set firewall name WAN-to-LAN rule 10 action accept
@@ -204,3 +204,19 @@ In configuration mode, you can run `save <path/to/file>`, `save scp://<user>:<pa
 
 Again, see [the VyOS Docs](https://docs.vyos.io/en/latest/cli.html?highlight=backup#cfgcmd-load-uri)
 
+
+### Port Forwarding
+
+Building on [the above scenario], here's how to allow external access to a Minecraft server hosted on a private network:
+
+Add the Destination NAT rules as follows
+
+```
+set nat destination rule 10 description "Port forward to Minecraft server"
+set nat destination rule 10 inbound-interface eth1
+set nat destination rule 10 destination port 25565
+set nat destination rule 10 translation address 10.10.40.20
+set nat destination rule 10 protocol tcp_udp
+```
+
+For more information, see [this VyOS Knowledgebase article on the topic](https://support.vyos.io/en/kb/articles/nat-principles)
