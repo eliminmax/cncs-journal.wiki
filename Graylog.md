@@ -142,8 +142,27 @@ Navigate to the **System > Inputs** menu, and, in the **Select Input** Syslog UD
 
 On the rsyslog client - that is, the server which sends its log messages to Graylog, add or change the rules to point to the address and port configured in Step 4, then restart the rsyslog service.
 
-##### Example - modify the Log Client set up in [Linux: Save Logs Remotely](Linux%3a-Save-Logs-Remotely#setup-on-log-client)
+**Example - modify the Log Client set up in [Linux: Save Logs Remotely](Linux%3a-Save-Logs-Remotely#setup-on-log-client)**
 Assuming the rsyslog input is running on port 1514, edit /etc/rsyslog.d/send-to-log-server.conf, so that it reads as follows:
 ```
 user.notice @10.0.4.12:1514
 ```
+
+# Send Windows EventLogs to Graylog with Sidecar and Winlogbeat
+
+0. On the Graylog web console, create a new input of the type **Beats**
+
+1. Navigate to **System/Sidecars**, and generate an API token. Make sure not to lose it, and keep the Graylog web console open here
+
+2. On the Windows system, download and install Graylog Sidecar, Download the latest Graylog Sidecar installer from [GitHub releases](https://github.com/Graylog2/collector-sidecar/releases/latest) to its own directory - e.g. `C:\Program Files\Graylog\Sidecar`
+
+3. At the command line, run the following:
+```
+.\graylog_installer_X.Y.Z-a.exe /S -SERVERURL=http://<logserver:port>/api -APITOKEN=<the-aforementioned-token>
+.\graylog_installer_X.Y.Z-a.exe -service install
+.\graylog_installer_X.Y.Z-a.exe -service start
+```
+
+**At this point, Graylog should detect the sidecar. If it doesn't, fix that before moving on**
+
+4. Back on Graylog, create a collector configuration, adjust it, and apply it to the collector you've set up, then start it.
