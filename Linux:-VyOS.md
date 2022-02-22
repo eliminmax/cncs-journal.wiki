@@ -59,9 +59,21 @@ To leave configuration mode, run `exit`.
 
 ([from the VyOS Docs](https://docs.vyos.io/en/latest/configuration/system/syslog.html#cfgcmd-set-system-syslog-host-address-facility-keyword-level-keyword))
 
-`set system syslog host <address> facility <keyword> level <keyword>`
+```
+set system syslog host <address> facility <keyword> level <keyword>
+set system syslog host <address> format <format>
+set system syslog host <address> port <port>
+```
 
 For a list of keywords to use, see [The VyOS Docs](https://docs.vyos.io/en/latest/configuration/system/syslog.html#facilities)
+
+**For example:** send kernel debug logs to a [Gralyog](Graylog) listener on 10.0.22.32 port 1514:
+
+```
+set system syslog host 10.0.222.32 facility kern level debug
+set system syslog host 10.0.222.32 format octet-counted
+set system syslog host 10.0.22.32 port 1514
+```
 
 ### Routing
 
@@ -120,7 +132,6 @@ set service dns forwarding system
 
 2. Paste in the URL, press enter, follow the defaults, and reboot
 
-
 ### Firewall Management
 
 **For this section, I am building off of the setup I set up in the [Routing](#routing) section**
@@ -172,8 +183,6 @@ set firewall name WAN-to-LAN rule 1 state established enable
 ```
 ***Don't forget to `commit` and `save`!***
 
-
-
 ### Router Information Protocol (RIP)
 
 Say we wanted to connect a second private network (192.168.30.0/23, on eth0 on a new router) to the LAN used in previous examples, and configure routing between them. Here's how it would work:
@@ -203,7 +212,6 @@ In configuration mode, you can run `save <path/to/file>`, `save scp://<user>:<pa
 * `load tftp://<host>/</path/to/file>`
 
 Again, see [the VyOS Docs](https://docs.vyos.io/en/latest/cli.html?highlight=backup#cfgcmd-load-uri)
-
 
 ### Port Forwarding
 
