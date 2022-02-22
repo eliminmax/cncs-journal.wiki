@@ -36,12 +36,12 @@
   * [Graylog](./Graylog)
   * [Log Timing Configuration](./Log-Timing-Configuration)
   * [SNMP on various systems](./SNMP-on-various-systems)
-  * Windows 10
-    * Windows 10
-      * [IPv4 Settings](./Windows-10%3A-Windows-10%3A-IPv4-Settings)
   * Windows
     * Server
       * [Hostname and Static IP](./Windows%3A-Server%3A-Hostname-and-Static-IP)
+      * [Time](./Windows%3A-Server%3A-Time)
+    * Windows 10
+      * [IPv4 Settings](./Windows%3A-Windows-10%3A-IPv4-Settings)
   * Working Notes
     * SEC350
       * [Lab 2.1 Syslog Organization Reflection](./Working-Notes%3A-SEC350%3A-Lab-2.1-Syslog-Organization-Reflection)
