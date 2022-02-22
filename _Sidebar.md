@@ -46,7 +46,7 @@
     * SEC350
       * [Lab 2.1 Syslog Organization Reflection](./Working-Notes%3A-SEC350%3A-Lab-2.1-Syslog-Organization-Reflection)
       * [Lab 2.2 Graylog](./Working-Notes%3A-SEC350%3A-Lab-2.2-Graylog)
-      * [Lab 5.2](./Working-Notes%3A-SEC350%3A-Lab-5.2)
+      * [Lab 5.2   Windows Logging](./Working-Notes%3A-SEC350%3A-Lab-5.2---Windows-Logging)
     * SYS255
       * [Week 1 Environment Setup Working Notes](./Working-Notes%3A-SYS255%3A-Week-1-Environment-Setup-Working-Notes)
       * [Week 2 Server 2019, ADDS and DNS Working Notes](./Working-Notes%3A-SYS255%3A-Week-2-Server-2019,-ADDS-and-DNS-Working-Notes)
