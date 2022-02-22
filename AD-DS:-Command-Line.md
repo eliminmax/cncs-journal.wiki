@@ -25,6 +25,14 @@ To set up a new AD DS Forest, run `PS> Install-ADDSForest -DomainName <yourdomai
 
 > (e.g. to set up the forest for the domain for.example, you would run `PS> Install-ADDSForest -DomainName for.example`
 
+### Add DNS Records
+
+0. Set up a Reverse Lookup zone
+
+To add a DNS Reverse Lookup zone for 192.0.2.0/24, run `PS> Add-DnsServerPrimaryZone -NetworkID "192.0.2.0/24" -ReplicationScope "Domain"`
+
+1. Add A record w/ associated PTR record: `PS> Add-DnsServerResourceRecordA -Name "host" -ZoneName "for.example" -IPv4Address "192.0.2.201" -CreatePtr
+
 ### Print DNS Records
 
 To print all DNS type A records stored on the AD DNS Server, run `PS> Get-DnsServerResourceRecord -ZoneName <AD DS DNS Zone> -ComputerName <AD DS DNS Server> -RRType A`
