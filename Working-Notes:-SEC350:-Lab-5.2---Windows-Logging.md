@@ -1,4 +1,4 @@
-#SEC 350 Lab 5-2
+# SEC 350 Lab 5-2
 
 Related pages/sections on this wiki:
 
