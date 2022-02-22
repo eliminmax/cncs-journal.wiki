@@ -12,7 +12,6 @@ Distro/s|Group Name
 
 **WARNING:** You should **never** edit **/etc/sudoers** directly - use the `visudo` command. (This will ensure that if your changes have any errors, they will be caught and reverted.)
 
-
 ## Specify Permissions:
 
 ### NOPASSWD
@@ -32,5 +31,3 @@ Allow the user **example** to use **sudo** without a password, but only when run
 `example ALL=NOPASSWD: /sbin/reboot, /sbin/halt, /sbin/poweroff`
 
 **WARNING:** Giving limited sudo access to a user can still be dangerous, depending on the commands you give access - this should be considered a convinience, not a security control, unless you ***really*** know what you're doing.
-
-

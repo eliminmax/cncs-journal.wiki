@@ -9,7 +9,6 @@
 > Unix/Linux and Windows: <code>$/></code>,<code>#/></code>: Works in Windows and Unix/Linux. On Windows, you might need to put file paths in quotes.
 > </details>
 
-
 0. install the required software:
 
  * CentOS 7: `# yum install realmd samba samba-common oddjob oddjob-mkhomedir sssd`

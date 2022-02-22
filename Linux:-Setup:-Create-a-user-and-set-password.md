@@ -1,4 +1,3 @@
-# Create a User and Set/Reset password
 
 > <details>
 > <summary>Meaning of different command prompts</summary>
@@ -27,7 +26,6 @@ To set the password for the new user, use the `passwd` command.
 `# passwd <USERNAME>`
 
   * `<USERNAME>`: name of the user who's password is changing
-    
 
 If you are setting/resetting someone else's password, pass the `-e` flag to make change the password when they log in
 

@@ -5,7 +5,6 @@ Edited Pages:
 >
 > [Linux: Save Logs Remotely](Linux%3a-Save-Logs-Remotely)
 
-
 ## Reflection
 
 ### VyOS Troubles

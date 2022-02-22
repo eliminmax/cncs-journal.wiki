@@ -68,8 +68,6 @@ It can also be shortened to a set of three octal numerals. **4** is read permiss
 
 `$ chmod u+x,g-w example.sh`: grants execute permissions to the **u**ser, revokes write permissions from **g**roup.
 
-
 `$ chmod u=rwx,g=rx,o=r example.sh`: changes the permissions for **example<nolink>.sh** to `rwxr-xr--`
 
 `$ chmod a+x example.sh`, `$chmod +x example.sh`: allow **a**ll to execute
-

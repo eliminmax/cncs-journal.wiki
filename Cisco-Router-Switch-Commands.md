@@ -76,7 +76,6 @@ R0(config)#
 R0(config)#ip nat inside source static 10.0.1.113 203.0.113.102
 ```
 
-
 ### Port Address Translation
 *Setup is similar to [above](#static-nat)*
 
@@ -118,5 +117,3 @@ To get `R1111` to advertise the 192.0.2.0/24 network to its neighbors, run the f
 R111(config-router)#network 192.0.2.0 mask 255.255.255.0
 ```
 It will then share this network with any mutually-established neighbors, and pass along other BGP routes from neighbor to neighbor.
-
-

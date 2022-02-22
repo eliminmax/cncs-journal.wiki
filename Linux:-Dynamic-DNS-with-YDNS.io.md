@@ -25,7 +25,6 @@
 
 2. On your YDNS account home, click the ***+ New Host*** button, choose a domain from the dropdown menu, and enter a name, then enter the EC2 instance public IP Address in the content field.
 
-
 #### Linux:
 
 3. Install cURL, if necessary, then run the following: `# curl -o /root/ddns-updater.sh https://raw.githubusercontent.com/ydns/bash-updater/master/updater.sh`
@@ -35,7 +34,6 @@
 6. Edit *ddns-updater<nolink>.sh*, so that the values of `$YDNS_USER` and `$YDNS_PASSWD` reflect either your login or [api credentials](https://ydns.io/user/api), and the change the `$YDNS_HOST` value to reflect the name and domain you chose in Step 2
 
 7. Edit your crontab with `# crontab -e`, and add the line `@reboot /root/ddns-updater.sh &>/dev/null`
-
 
 #### Windows:
 
@@ -54,4 +52,3 @@
 0. Log in to [DuckDNS](https://www.duckdns.org) using a Google, Twitter, or GitHub account, then add a domain.
 
 1. Go to the [DuckDNS install instructions](https://www.duckdns.org/install.jsp), and select an install method, and follow the instructions.
-

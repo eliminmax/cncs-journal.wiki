@@ -63,7 +63,6 @@ DOMAIN=for.example
 ```
 2. Restart the network service with `# systemctl restart network`.
 
-
 ### Ubuntu Netplan
 
 > Starting with Ubuntu 18.04, networking can be configured with **netplan**, which will automatically configure networking based on the contents of a YAML file using either **NetworkManager** or **Systemd-networkd**.
@@ -120,7 +119,6 @@ network:
 
 ```
 
-
 * `<RENDERER>`: `networkd` or `NetworkManager`, depending on which you use.
   * **NetworkManager** is the default on Ubuntu Desktop, and **systemd-networkd** is the default for Ubuntu Server
 * `<IP_ADDRESS>`: the IP address of the server
@@ -131,7 +129,6 @@ network:
    * if you have multiple search domains or DNS servers,separate them with a comma followed by a space
 * `<SSID>`: the SSID (display name) of the network
 * `<WPA2_PASS>`: The WPA2 password for the network
-
 
 4. test the configuration file with `# netplan try`
 

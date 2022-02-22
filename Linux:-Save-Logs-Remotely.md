@@ -29,7 +29,6 @@ $InputTCPServerRun 514
 ```
 Restart the rsyslog service with `[user@logserver01 ~]$ sudo systemctl restart rsyslog`
 
-
 ## Setup on Log Client
 
 Create an additional configuration file:
@@ -45,7 +44,6 @@ Add the following line for TCP-based connections (slower, more reliable):
 user.notice @@10.0.4.12
 ```
 
-
 ## Save different logs to different files
 
 Create a file in `/etc/rsyslog.d/` on the log server with the following contents to automatically save logs to subdirectories of `/var/log/remote-syslog` based on the hostname, date, and program name of the log source.
@@ -60,4 +58,3 @@ ruleset(name="RemoteDevice"){
         action(type="omfile" dynaFile="DynFile")
 }
 ```
-

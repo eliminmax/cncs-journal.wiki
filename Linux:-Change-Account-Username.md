@@ -22,8 +22,6 @@
 
 6. Log out, and log in as the original user. If you created a temporary user, delete it: `$ sudo userdel temp -r`
 
-
-
 ---
 
 > References:

@@ -56,7 +56,6 @@ Ensure that the EC2 firewall is configured to allow Inbound RDP traffic.
 
 [How to find the default password for your instance](./Amazon-EC2%3A-Get-Default-Windows-Password)
 
-
 ### On Windows:
 
 Use Remote Desktop Connection. Enter the IP address, and when it asks for your credentials, enter them.

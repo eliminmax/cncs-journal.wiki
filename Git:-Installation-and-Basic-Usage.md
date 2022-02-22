@@ -84,4 +84,3 @@ You can combine this with the previous one:
 `$ git push`
 
 > Changes must be committed for this to go through.
-

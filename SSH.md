@@ -13,7 +13,6 @@
 > * <a href="#edit-remote-files-with-vim">Edit remote files with Vim</a><br>
 > </details>
 
-
 This is a page documenting the use of **OpenSSH**, the *de facto* standard system for remote access to Linux/Unix servers.
 
 ## Security
@@ -34,7 +33,6 @@ This is a page documenting the use of **OpenSSH**, the *de facto* standard syste
 
    * The entry should now read `PermitRootLogin no`.
 
-
 3. Restart the OpenSSH Daemon: `# systemctl restart sshd`.
 
 ### Set Up Key-based Authentication
@@ -50,7 +48,6 @@ This is a page documenting the use of **OpenSSH**, the *de facto* standard syste
 1. Append the public key (*~/.ssh/id_rsa.pub by default*) to the server's *~/.ssh/authorized_keys* file.
 
 * on Unix and Linux, this can be done automatically with `ssh-copy-id user@host`
-
 
 #### With PuTTY
 

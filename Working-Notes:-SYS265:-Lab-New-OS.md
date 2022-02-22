@@ -9,7 +9,6 @@ Not edited (beyond a slight formatting inconsistency), but relevant to the lab:
 
 > [Linux Setup: Hostname and Static IP | Section: NetworkManager with `nmcli`](Linux%3A-Setup%3A-Hostname-and-Static-IP#networkmanager-with-nmcli)
 
-
 # Working Notes
 
 This week, I'm writing my notes live, rather than after the rest of the lab work is done. I will be going back and adding to sections as things develop. I was working with the CentOS 8 system known as **ansible2-eli** (first used in [the Automation and Ansible lab](SYS265-Lab-Automation-and-Ansible)) from the Windows Server system known as **mgmt01-eli**
@@ -27,7 +26,6 @@ There were a few issues I ran into surrounding the use of the `nmcli` command:
 ## Issues with Windows DNS
 
 After fixing the IP address, and updating the Active Directory DNS records accordingly, I still couldn't connect to **ansible2-eli** over **SSH** - `nslookup` returned the right address, but connections using the `ssh` command or **PuTTY** timed out. The issue wound up fairly easy to diagnose - running `> ping ansible2-eli` on **mgmt01-eli** still tried to ping the old address (**10.0.5.92**), so I reasoned that there must be an issue with the DNS cache. Sure enough, running `> ipconfig.exe /flushdns` fixed the issue.
-
 
 ## CentOS 8 Active Directory Domain Join issue
 %3A

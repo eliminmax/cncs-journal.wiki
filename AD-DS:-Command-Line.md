@@ -60,5 +60,3 @@ Use the `Move-ADObject` cmdlet: `PS> Move-ADObject -Identity "CN=Example User,CN
 Use the `Get-WinEvent` command
 
   * Read more at the [PowerShell Docs](https://docs.microsoft.com/en-us/powershell/module/microsoft.powershell.diagnostics/get-winevent?view=powershell-7.1)
-
-
