@@ -44,6 +44,11 @@ Add the following line for TCP-based connections (slower, more reliable):
 user.notice @@10.0.4.12
 ```
 
+To send Authentication events specifically, you could instead set up the following:
+
+```
+auth,authpriv.* @10.0.4.12
+```
 ## Save different logs to different files
 
 Create a file in `/etc/rsyslog.d/` on the log server with the following contents to automatically save logs to subdirectories of `/var/log/remote-syslog` based on the hostname, date, and program name of the log source.
