@@ -37,7 +37,7 @@ This is a page documenting the use of **OpenSSH**, the *de facto* standard syste
 
 ### Set Up Key-based Authentication
 
-> Generate a public/private RSA key, and replace password-based authentication with something more secure
+> Generate a public/private key pair, and replace password-based authentication with something more secure
 
 #### With OpenSSH Client
 
@@ -95,6 +95,18 @@ To specify a remote path, "*user@host:/path/to/filename.ext*"
 You can also use pattern matching:
 
    `$ scp eli@203.0.113.233:~/Pictures/*.png .` will copy any files with the `.png` extension in the *~/Pictures* directory on the remote server to the current directory.
+
+### Dealing with known_hosts file
+
+> When attempting to connect to a new system with the same hostname or IP address as a system you previously connected to, the OpenSSH client will refuse to connect. You can get around that by editing the known_hosts file (*~/.ssh/known_hosts)
+
+#### Option 1: Delete the offending line
+
+Find the offending line in the known_hosts file, and delete it
+
+#### Option 2: Empty or delete the known_hosts file
+
+Delete the file, or clear its contents. A bit drastic, but it's an option.
 
 ### Edit remote files with Vim
 
