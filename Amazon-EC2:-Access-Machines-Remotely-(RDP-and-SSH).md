@@ -1,15 +1,15 @@
 # Amazon EC2: Access Machines Remotely
 
+> <details>
+> <summary>Meaning of different command prompts</summary>
+> <code>$</code>: can be run as any user<br>
+> <code>#</code>: must be run as root (or with <code>sudo</code>)<br>
+> <code>></code>: <strong>Command Prompt</strong> or <strong>PowerShell</strong><br>
+> <code>PS></code>: <strong>PowerShell</strong> only<br>
+> <code>$/></code>,<code>#/></code>: Works in Windows and Unix/Linux.
+> </details>
+>
 > **NOTE:** This covers the following two types of EC2 instances: **Red Hat Enterprise Linux** and **Windows Server 2019 with Containers**. I can't promise it will work on any other instance types.
-
-<details>
-<summary>Meaning of different command prompts</summary>
-<code>$</code>: can be run as any user<br>
-<code>#</code>: must be run as root (or with <code>sudo</code>)<br>
-<code>></code>: <strong>Command Prompt</strong> or <strong>PowerShell</strong><br>
-<code>PS></code>: <strong>PowerShell</strong> only<br>
-<code>$/></code>,<code>#/></code>: Works in Windows and Unix/Linux. On Windows, you might need to put file paths in quotes.
-</details>
 
 ## Accessing a RHEL Instance via SSH
 

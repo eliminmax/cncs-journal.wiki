@@ -1,19 +1,19 @@
 # Linux: Dynamic DNS with YDNS or DuckDNS
 
-> Dynamic DNS (a.k.a. DDNS) services automatically update DNS records whenever a device's public IP changes, so that there is a consistent way to access a device which might not have a persistent public IP. There are various DDNS providers out there, both free and paid. When setting up DDNS on my RHEL EC2 instance, I found the free DDNS provider YDNS.io to be quite easy to use, but I've since switched to DuckDNS, because it sets all subdomains of the domain automatically.
->
 > <details>
 > <summary>Meaning of different command prompts</summary>
 > Unix/Linux: <code>$</code>: can be run as normal user<br>
 > Unix/Linux: <code>#</code>: must be run as root (or with <code>sudo</code>)<br>
 > Windows: <code>></code>: Command Prompt or PowerShell<br>
 > Windows: <code>PS></code>: PowerShell only<br>
-> Unix/Linux and Windows: <code>$/></code>,<code>#/></code>: Works in Windows and Unix/Linux. On Windows, you might need to put file paths in quotes.
+> Unix/Linux and Windows: <code>$/></code>,<code>#/></code>: Works in Windows and Unix/Linux.
 > </details>
+>
+> Dynamic DNS (a.k.a. DDNS) services automatically update DNS records whenever a device's public IP changes, so that there is a consistent way to access a device which might not have a persistent public IP. There are various DDNS providers out there, both free and paid. When setting up DDNS on my RHEL EC2 instance, I found the free DDNS provider YDNS.io to be quite easy to use, but I've since switched to DuckDNS, because it sets all subdomains of the domain automatically.
 
 ## Setting up Dynamic DNS with YDNS (NOT RECOMMENDED)
 
-> While I originally recommended this method, I don't anymore. YDNS and DuckDNS both limit you to five subdomains, DuckDNS automatically sets 
+> While I originally recommended this method, I don't anymore. YDNS and DuckDNS both limit you to five subdomains, DuckDNS automatically sets all subdomains as well.
 
 **Note:** I've noticed when testing this that it can take a few minutes for the update to the DNS record to propogate.
 

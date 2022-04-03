@@ -6,7 +6,7 @@
 > Unix/Linux: <code>#</code>: must be run as root (or with <code>sudo</code>)<br>
 > Windows: <code>></code>: Command Prompt or PowerShell<br>
 > Windows: <code>PS></code>: PowerShell only<br>
-> Unix/Linux and Windows: <code>$/></code>,<code>#/></code>: Works in Windows and Unix/Linux. On Windows, you might need to put file paths in quotes.
+> Unix/Linux and Windows: <code>$/></code>,<code>#/></code>: Works in Windows and Unix/Linux.
 > </details>
 
 This page will introduce the most basic uses of the `git` version control system

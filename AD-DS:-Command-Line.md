@@ -6,7 +6,7 @@
 > Unix/Linux: <code>#</code>: must be run as root (or with <code>sudo</code>)<br>
 > Windows: <code>></code>: Command Prompt or PowerShell<br>
 > Windows: <code>PS></code>: PowerShell only<br>
-> Unix/Linux and Windows: <code>$/></code>,<code>#/></code>: Works in Windows and Unix/Linux. On Windows, you might need to put file paths in quotes.
+> Unix/Linux and Windows: <code>$/></code>,<code>#/></code>: Works in Windows and Unix/Linux.
 > </details>
 
 This document includes instructions for managing parts of Active Directory Domain Services through the command line. If you are in a gui-free environment, you can invoke **PowerShell** with `> powershell`, and return to the normal command prompt with `PS>exit`

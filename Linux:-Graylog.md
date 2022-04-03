@@ -1,1 +1,1 @@
-This page has moved from Linux: Graylog to [Graylog](Gralyog).
+This page has moved from Linux: Graylog to [Graylog](Graylog).
