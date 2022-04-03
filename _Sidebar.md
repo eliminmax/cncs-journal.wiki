@@ -3,6 +3,7 @@
     * Setup
       * [Create a user and set password](./Linux%3A-Setup%3A-Create-a-user-and-set-password)
       * [Hostname and Static IP](./Linux%3A-Setup%3A-Hostname-and-Static-IP)
+      * [Firewalls](./Linux%3A-Setup%3A-Firewalls)
     * [Groups and File Permissions](./Linux%3A-Groups-and-File-Permissions)
     * CentOS
       * [Installing Apache](./Linux%3A-CentOS%3A-Installing-Apache)
@@ -16,6 +17,8 @@
     * [Save Logs Remotely](./Linux%3A-Save-Logs-Remotely)
     * [VyOS](./Linux%3A-VyOS)
     * [Basic how to for vi](./Linux%3A-Basic-how-to-for-vi)
+    * [Create A Certificate Authority](./Linux%3A-Create-A-Certificate-Authority)
+    * [Nginx](./Linux%3A-Nginx)
   * AD DS
     * [Command Line](./AD-DS%3A-Command-Line)
     * [DNS Setup](./AD-DS%3A-DNS-Setup)
@@ -36,6 +39,7 @@
   * [Graylog](./Graylog)
   * [Log Timing Configuration](./Log-Timing-Configuration)
   * [SNMP on various systems](./SNMP-on-various-systems)
+  * [TLS Certificate Signing](./TLS-Certificate-Signing)
   * Windows
     * Server
       * [Hostname and Static IP](./Windows%3A-Server%3A-Hostname-and-Static-IP)
