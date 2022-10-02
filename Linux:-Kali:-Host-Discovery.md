@@ -7,7 +7,6 @@ Ping sends ICMP ECHO_REQUEST packets to a specified host, and note the replies
 * `-c {{number}}`: send `{{number}}` ping requests - by default, it keeps sending them, not stopping until the process is killed.
 * `-i {{seconds}}`: wait `{{seconds}}` between pings (default is 1)
 
-
 To ping all hosts in the `192.0.2.0/24` (`TEST-NET-1`) IP subrange, and **only** export the IP addresses that reply, run the following in `bash`:
 ```sh
 for ip in 192.0.2.{1..254}; do ping -c1 "$ip" &>/dev/null && echo "$ip"; done
@@ -17,7 +16,6 @@ for ip in 192.0.2.{1..254}; do ping -c1 "$ip" &>/dev/null && echo "$ip"; done
 <code>192.0.2.{1..254}</code>: expands to <code>192.0.2.1 192.0.2.2</code>... <code>192.0.2.254</code>. The network and broadcast addresses are left out.<br>
 ...<code>&>/dev/null && echo "$ip"</code>: redirect stdout and stderr of the `ping` command to /dev/null, effectively discarding it. If the ping was successful, echo the IP address itself.
 </details>
-
 
 ### `fping`
 
