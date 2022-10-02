@@ -18,6 +18,8 @@
     * [VyOS](./Linux%3A-VyOS)
     * [Basic how to for vi](./Linux%3A-Basic-how-to-for-vi)
     * [Create A Certificate Authority](./Linux%3A-Create-A-Certificate-Authority)
+    * Kali
+      * [Host Discovery](./Linux%3A-Kali%3A-Host-Discovery)
     * [Nginx](./Linux%3A-Nginx)
   * AD DS
     * [Command Line](./AD-DS%3A-Command-Line)
@@ -48,6 +50,8 @@
       * [IPv4 Settings](./Windows%3A-Windows-10%3A-IPv4-Settings)
   * [Wireguard](./Wireguard)
   * Working Notes
+    * SEC335
+      * [Activity 2.1 Host Discovery](./Working-Notes%3A-SEC335%3A-Activity-2.1-Host-Discovery)
     * SEC350
       * [Lab 2.1 Syslog Organization Reflection](./Working-Notes%3A-SEC350%3A-Lab-2.1-Syslog-Organization-Reflection)
       * [Lab 2.2 Graylog](./Working-Notes%3A-SEC350%3A-Lab-2.2-Graylog)

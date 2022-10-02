@@ -13,7 +13,6 @@
 
 ### Rocky Linux 8
 
-
 #### Installation/Setup
 This was adaped from [A DigitalOcean Tutorial](https://www.digitalocean.com/community/tutorials/how-to-set-up-and-configure-a-certificate-authority-ca-on-centos-8)
 
