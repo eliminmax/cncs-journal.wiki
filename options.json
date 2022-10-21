@@ -6,7 +6,10 @@
   },
   "rules": {
     "exclude": [
-      "Linux:-Graylog.md"
+      "Linux:-Graylog.md",
+      "wip_Linux:-Kali:-DNS-Enumeration.md",
+      "wip_Working-Notes:-SEC335:-Activity-3.1-DNS-Enumeration.md",
+      "wip_Working-Notes:-SEC335:-Activity-4.1-Exploiting-Cupcake.md"
     ],
     "order": [
       "Home.md",
