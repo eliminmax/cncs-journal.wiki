@@ -1,12 +1,8 @@
 # Password Guessing/Cracking - Tools and techniques
 
-
-
 ## CeWL
 
 The Custom Word List generator can be used to generate wordlists based on the contents of target websites. It parses a webpage and any pages it links to, up to a given depth.
-
-
 
 Example usage from [Kali docs](https://www.kali.org/tools/cewl/)
 ```bash
@@ -19,13 +15,11 @@ Breakdown of example:
 * `-w docswords.txt`: write wordlist generated to docswords.txt
 * `https://example.com`: start spidering from this url
 
-
 ## RSMangler
 
 Mangle a given wordlist to create a much longer one
 
 Specify input file with `-f`, output file with `-o`, minimum password size with `-x`, and maximum password size with `-m`. Other options disable specific mangling techniques - list them with `--help` or `-h`.
-
 
 ## Hydra
 
@@ -37,7 +31,6 @@ hydra -l admin -P wordlist -s 22 -f 192.0.2.5 ssh -t 4
 # try to access http://192.0.2.5:8080/admin/ protected by http basic authentication using the username user and passwords in wordlist
 hydra -l user -P wordlist -s 8080 -f 192.0.2.5 http-get /admin/
 ```
-
 ## /etc/shadow
 
 The /etc/shadow file contains password data. It's extensively documented in the [SHADOW(5)](https://manpages.org/shadow/5) man page (accessible with the command `man 5 shadow`). Each line the following nine fields, in order, separated by colons (`:`):
@@ -66,8 +59,6 @@ awk is a text processing domain-specific language that is a standard part of *ni
 
 I tested this with 3 different implementations of `awk` (GNU's `gawk`, `mawk`, and `busybox awk`)
 
-
-
 # Password Cracking
 
 ## unshadow
@@ -77,7 +68,6 @@ I tested this with 3 different implementations of `awk` (GNU's `gawk`, `mawk`, a
 ## John the Ripper
 
 John the Ripper cracks passwords. That's his one and only job, passion, and talent. Summon him with the command `john unshadowed`. To give him a wordlist, rather than letting him bring his own, use the command `john -wordlist:/path/to/list unshadowed`.
-
 
 ## Hashcat
 
