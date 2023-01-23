@@ -1,39 +1,14 @@
-  * [Home](./Home)
-  * Linux
-    * Setup
-      * [Create a user and set password](./Linux%3A-Setup%3A-Create-a-user-and-set-password)
-      * [Hostname and Static IP](./Linux%3A-Setup%3A-Hostname-and-Static-IP)
-      * [Firewalls](./Linux%3A-Setup%3A-Firewalls)
-    * [Groups and File Permissions](./Linux%3A-Groups-and-File-Permissions)
-    * CentOS
-      * [Installing Apache](./Linux%3A-CentOS%3A-Installing-Apache)
-      * [Set Up DHCP Service](./Linux%3A-CentOS%3A-Set-Up-DHCP-Service)
-    * [Change Account Username](./Linux%3A-Change-Account-Username)
-    * [Sudoers](./Linux%3A-Sudoers)
-    * Docker
-      * [Useful Commands](./Linux%3A-Docker%3A-Useful-Commands)
-    * [Dynamic DNS with YDNS.io](./Linux%3A-Dynamic-DNS-with-YDNS.io)
-    * [Join AD DS](./Linux%3A-Join-AD-DS)
-    * [Save Logs Remotely](./Linux%3A-Save-Logs-Remotely)
-    * [VyOS](./Linux%3A-VyOS)
-    * [Basic how to for vi](./Linux%3A-Basic-how-to-for-vi)
-    * [Create A Certificate Authority](./Linux%3A-Create-A-Certificate-Authority)
-    * GRUB
-      * [Single User Password Reset](./Linux%3A-GRUB%3A-Single-User-Password-Reset)
-    * Kali
-      * [Host Discovery](./Linux%3A-Kali%3A-Host-Discovery)
-    * [Nginx](./Linux%3A-Nginx)
+  * [Course Overview SEC335](./Course-Overview-SEC335)
   * AD DS
-    * [Command Line](./AD-DS%3A-Command-Line)
     * [DNS Setup](./AD-DS%3A-DNS-Setup)
     * [Group Policy Objects](./AD-DS%3A-Group-Policy-Objects)
-    * [Setting up a Windows DHCP Server](./AD-DS%3A-Setting-up-a-Windows-DHCP-Server)
     * [Map Shared Network Folder to Drive](./AD-DS%3A-Map-Shared-Network-Folder-to-Drive)
+    * [Setting up a Windows DHCP Server](./AD-DS%3A-Setting-up-a-Windows-DHCP-Server)
+    * [Command Line](./AD-DS%3A-Command-Line)
   * Amazon EC2
     * [Access Machines Remotely (RDP and SSH)](./Amazon-EC2%3A-Access-Machines-Remotely-(RDP-and-SSH))
     * [Firewall Management](./Amazon-EC2%3A-Firewall-Management)
     * [Get Default Windows Password](./Amazon-EC2%3A-Get-Default-Windows-Password)
-  * [SSH](./SSH)
   * Ansible
     * [Basic Usage](./Ansible%3A-Basic-Usage)
   * [Cisco Packet Tracer DHCP](./Cisco-Packet-Tracer-DHCP)
@@ -43,8 +18,35 @@
   * [Graylog](./Graylog)
   * Hacking
     * [Password Guessing](./Hacking%3A-Password-Guessing)
+  * Linux
+    * [Basic how to for vi](./Linux%3A-Basic-how-to-for-vi)
+    * CentOS
+      * [Installing Apache](./Linux%3A-CentOS%3A-Installing-Apache)
+      * [Set Up DHCP Service](./Linux%3A-CentOS%3A-Set-Up-DHCP-Service)
+    * [Change Account Username](./Linux%3A-Change-Account-Username)
+    * [Create A Certificate Authority](./Linux%3A-Create-A-Certificate-Authority)
+    * Docker
+      * [Useful Commands](./Linux%3A-Docker%3A-Useful-Commands)
+    * [Dynamic DNS with YDNS.io](./Linux%3A-Dynamic-DNS-with-YDNS.io)
+    * [Groups and File Permissions](./Linux%3A-Groups-and-File-Permissions)
+    * GRUB
+      * [Single User Password Reset](./Linux%3A-GRUB%3A-Single-User-Password-Reset)
+    * [Join AD DS](./Linux%3A-Join-AD-DS)
+    * Kali
+      * [Host Discovery](./Linux%3A-Kali%3A-Host-Discovery)
+    * [Nginx](./Linux%3A-Nginx)
+    * [Save Logs Remotely](./Linux%3A-Save-Logs-Remotely)
+    * Setup
+      * [Create a user and set password](./Linux%3A-Setup%3A-Create-a-user-and-set-password)
+      * [Firewalls](./Linux%3A-Setup%3A-Firewalls)
+      * [Hostname and Static IP](./Linux%3A-Setup%3A-Hostname-and-Static-IP)
+    * [Sudoers](./Linux%3A-Sudoers)
+    * [VyOS](./Linux%3A-VyOS)
   * [Log Timing Configuration](./Log-Timing-Configuration)
+  * Penetration Testing
+    * [Passive Recon](./Penetration-Testing%3A-Passive-Recon)
   * [SNMP on various systems](./SNMP-on-various-systems)
+  * [SSH](./SSH)
   * [TLS Certificate Signing](./TLS-Certificate-Signing)
   * Windows
     * Server
@@ -55,7 +57,7 @@
   * [Wireguard](./Wireguard)
   * Working Notes
     * SEC335
-      * [Activity 2.1 Host Discovery](./Working-Notes%3A-SEC335%3A-Activity-2.1-Host-Discovery)
+      * [Week 1](./Working-Notes%3A-SEC335%3A-Week-1)
     * SEC350
       * [Lab 2.1 Syslog Organization Reflection](./Working-Notes%3A-SEC350%3A-Lab-2.1-Syslog-Organization-Reflection)
       * [Lab 2.2 Graylog](./Working-Notes%3A-SEC350%3A-Lab-2.2-Graylog)
