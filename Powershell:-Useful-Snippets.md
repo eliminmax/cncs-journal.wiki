@@ -1,0 +1,37 @@
+# Useful PowerShell Snippets
+
+<!-- vim-markdown-toc GFM -->
+
+* [Windows Exclusive](#windows-exclusive)
+  * [Check IP Addresses](#check-ip-addresses)
+  * [Enable RDP](#enable-rdp)
+* [Cross-platform](#cross-platform)
+  * [Filter objects](#filter-objects)
+
+<!-- vim-markdown-toc -->
+
+# Windows Exclusive
+
+## Check IP Addresses
+
+```ps1
+Get-NetIPAddress
+```
+
+## Enable RDP
+
+```ps1
+Set-ItemProperty -Path 'HKLM:\System\CurrentControlSet\Control\Terminal Server' -Name "fDenyTSConnections" -Value 0
+Enable-NetFirewallRule -DisplayGroup "Remote Desktop"
+```
+
+# Cross-platform
+
+*Note: not all examples are cross-platform, but the concepts they are being used to illustrate are.*
+
+## Filter objects
+
+example: get the Id and Name of all processes that have been running since before midnight on 19 Jan. 2023
+```ps1
+Get-Process | Where-Object {$_.StartTime -lt (Get-Date '2023-01-29 00:00')} | Select-Object Id,Name
+```
