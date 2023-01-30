@@ -54,6 +54,7 @@ Due to some health issues, I was unable to complete this course during the Fall 
 ### New Quick Guides
 
 * [Powershell: Useful Snippets](Powershell%3a-Useful-Snippets)
+* [NMap](NMap)
 
 ### Quick Guides Used
 
