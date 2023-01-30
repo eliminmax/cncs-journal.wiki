@@ -1,6 +1,5 @@
 # Week 2
 
-
 <!-- vim-markdown-toc GFM -->
 
 * [Overview](#overview)
@@ -17,7 +16,6 @@ Did Assignment 2.1 and Labs 2.1 and 2.2.
 
 Assignment 2.1 was unremarkable. While I removed my working notes from last semester, they're still [in the Git history](https://github.com/eliminmax/cncs-journal/wiki/Working-Notes:-SEC335:-Activity-2.1-Host-Discovery/7780919c8d64485a825ecdc4aaa19ae8d27092d6). My notes on Assignment 2.1 last semester were as follows:
 
-
 > Working Notes/Tech Journal for Activity 2.1 - Host Discovery
 >
 > Not much to say about this one - it went smoothly.
@@ -27,7 +25,6 @@ Assignment 2.1 was unremarkable. While I removed my working notes from last seme
 The only things that I'd change are as follows:
 * this semester, instead of reading the TLDR page, I simply looked at my screenshots from last semester.
 * I'm now using the official python client for TLDR pages, at [tldr-pages/tldr-python-client](https://github.com/tldr-pages/tldr-python-client).
-
 
 ### Lab 2.1
 
