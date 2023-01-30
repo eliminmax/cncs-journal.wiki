@@ -9,6 +9,11 @@ Due to some health issues, I was unable to complete this course during the Fall 
   * [Working Notes](#working-notes)
   * [New Quick Guides](#new-quick-guides)
   * [Quick Guides Used](#quick-guides-used)
+* [Week 2](#week-2)
+  * [Assigned Work](#assigned-work-1)
+  * [Working Notes](#working-notes-1)
+  * [New Quick Guides](#new-quick-guides-1)
+  * [Quick Guides Used](#quick-guides-used-1)
 
 <!-- vim-markdown-toc -->
 
@@ -24,7 +29,7 @@ Due to some health issues, I was unable to complete this course during the Fall 
 
 ### Working Notes
 
-* [Week 1 Working Notes](Working-Notes%3a-SEC335-Week-1.md)
+* [Week 1 Working Notes](Working-Notes%3a-SEC335-Week-1)
 
 ### New Quick Guides
 
@@ -32,4 +37,24 @@ Due to some health issues, I was unable to complete this course during the Fall 
 
 ### Quick Guides Used
 
-* [Linux: GRUB: Single User Password Reset](Linux%3a-GRUB%3a-Single-User-Password-Reset.md)
+* [Linux: GRUB: Single User Password Reset](Linux%3a-GRUB%3a-Single-User-Password-Reset)
+
+## Week 2
+
+### Assigned Work
+
+* Activity 2.1: Host Discovery
+* Lab 2.1: Port Scanning 1
+* Lab 2.2: Port Scanning 2
+
+### Working Notes
+
+* [Week 2 Working Notes](Working-Notes%3a-SEC335-Week-2)
+
+### New Quick Guides
+
+* [Powershell: Useful Snippets](Powershell%3a-Useful-Snippets)
+
+### Quick Guides Used
+
+* [Linux: Kali: Host Discovery](Linux%3a-Kali%3a-Host-Discovery)
