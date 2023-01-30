@@ -2,7 +2,6 @@
 
 Due to some health issues, I was unable to complete this course during the Fall 2022 semester, and am retaking it during the Spring 2023 semester. I have removed **Working Notes** from last semester, but not **Quick Guides**.
 
-
 <!-- vim-markdown-toc GFM -->
 
 * [Week 1](#week-1)
