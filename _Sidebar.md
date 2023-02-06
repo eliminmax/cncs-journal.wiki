@@ -78,6 +78,7 @@
       * [Lab Git and SSH](./Working-Notes%3A-SYS265%3A-Lab-Git-and-SSH)
       * [Lab Network Management](./Working-Notes%3A-SYS265%3A-Lab-Network-Management)
       * [Lab New OS](./Working-Notes%3A-SYS265%3A-Lab-New-OS)
+  * [NMap](./NMap)
   * Powershell
     * [Useful Snippets](./Powershell%3A-Useful-Snippets)
 
