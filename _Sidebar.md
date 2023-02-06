@@ -45,6 +45,7 @@
   * [Log Timing Configuration](./Log-Timing-Configuration)
   * Penetration Testing
     * [Passive Recon](./Penetration-Testing%3A-Passive-Recon)
+    * [DNS Enumeration](./Penetration-Testing%3A-DNS-Enumeration)
   * [SNMP on various systems](./SNMP-on-various-systems)
   * [SSH](./SSH)
   * [TLS Certificate Signing](./TLS-Certificate-Signing)
@@ -59,6 +60,7 @@
     * SEC335
       * [Week 1](./Working-Notes%3A-SEC335%3A-Week-1)
       * [Week 2](./Working-Notes%3A-SEC335%3A-Week-2)
+      * [Week 3](./Working-Notes%3A-SEC335%3A-Week-3)
     * SEC350
       * [Lab 2.1 Syslog Organization Reflection](./Working-Notes%3A-SEC350%3A-Lab-2.1-Syslog-Organization-Reflection)
       * [Lab 2.2 Graylog](./Working-Notes%3A-SEC350%3A-Lab-2.2-Graylog)
