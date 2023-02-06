@@ -29,15 +29,15 @@ Due to some health issues, I was unable to complete this course during the Fall 
 
 ### Working Notes
 
-* [Week 1 Working Notes](Working-Notes%3a-SEC335-Week-1)
+* [Week 1 Working Notes](./Working-Notes%3a-SEC335-Week-1)
 
 ### New Quick Guides
 
-* [Penetration Testing: Passive Recon](Penetration-Testing%3a-Passive-Recon)
+* [Penetration Testing: Passive Recon](./Penetration-Testing%3a-Passive-Recon)
 
 ### Quick Guides Used
 
-* [Linux: GRUB: Single User Password Reset](Linux%3a-GRUB%3a-Single-User-Password-Reset)
+* [Linux: GRUB: Single User Password Reset](./Linux%3a-GRUB%3a-Single-User-Password-Reset)
 
 ## Week 2
 
@@ -49,13 +49,13 @@ Due to some health issues, I was unable to complete this course during the Fall 
 
 ### Working Notes
 
-* [Week 2 Working Notes](Working-Notes%3a-SEC335-Week-2)
+* [Week 2 Working Notes](./Working-Notes%3a-SEC335-Week-2)
 
 ### New Quick Guides
 
-* [Powershell: Useful Snippets](Powershell%3a-Useful-Snippets)
-* [NMap](NMap)
+* [Powershell: Useful Snippets](./Powershell%3a-Useful-Snippets)
+* [NMap](./NMap)
 
 ### Quick Guides Used
 
-* [Linux: Kali: Host Discovery](Linux%3a-Kali%3a-Host-Discovery)
+* [Linux: Kali: Host Discovery](./Linux%3a-Kali%3a-Host-Discovery)
