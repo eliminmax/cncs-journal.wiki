@@ -78,6 +78,12 @@
       * [Lab Git and SSH](./Working-Notes%3A-SYS265%3A-Lab-Git-and-SSH)
       * [Lab Network Management](./Working-Notes%3A-SYS265%3A-Lab-Network-Management)
       * [Lab New OS](./Working-Notes%3A-SYS265%3A-Lab-New-OS)
+  * [Course Overview 480](./Course-Overview-480)
+  * ESXi
+    * [Installation](./ESXi%3A-Installation)
+    * [WebUI](./ESXi%3A-WebUI)
+  * IPMI
+    * [Install An OS](./IPMI%3A-Install-An-OS)
   * [NMap](./NMap)
   * Powershell
     * [Useful Snippets](./Powershell%3A-Useful-Snippets)
