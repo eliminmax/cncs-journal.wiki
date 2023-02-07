@@ -1,6 +1,5 @@
 # SYS/NET/SEC-480-01: Advanced DevOps
 
-
 <!-- vim-markdown-toc GFM -->
 
 * [Milestone 1](#milestone-1)
@@ -9,7 +8,6 @@
   * [New Pages](#new-pages)
 
 <!-- vim-markdown-toc -->
-
 
 ## Milestone 1
 
