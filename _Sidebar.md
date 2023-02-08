@@ -84,6 +84,8 @@
   * ESXi
     * [Installation](./ESXi%3A-Installation)
     * [WebUI](./ESXi%3A-WebUI)
+  * High Availability
+    * [HAProxy](./High-Availability%3A-HAProxy)
   * IPMI
     * [Install An OS](./IPMI%3A-Install-An-OS)
   * [NMap](./NMap)

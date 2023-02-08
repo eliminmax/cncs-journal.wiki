@@ -1,6 +1,5 @@
 # Week 1
 
-
 <!-- vim-markdown-toc GFM -->
 
 * [Overview](#overview)
@@ -9,7 +8,6 @@
   * [Assignment 3.2](#assignment-32)
 
 <!-- vim-markdown-toc -->
-
 
 ## Overview
 
@@ -24,7 +22,6 @@ I collect shells of the command-line variety. PowerShell is one of the few shell
 ### Class Activity 3.1
 
 I had to do a bunch of DNS enumeration related things, some of which involved using the following structure:
-
 
 ```sh
 for i in 192.0.2.{1..254}; do
@@ -56,7 +53,10 @@ I have the following shells in my collection:
 * `dash` (the Debian Almquist Shell - simple, stable, mininalist, not at all flashy. Just like the distro it was made for. It is the only appropriace shell to symlink `/bin/sh` to)
 * `rc` (Byron `rc`, specifically - based on the shell of the same name from "Plan 9 from Bell Labs", the experimental OS created by the creators of UNIX once they moved on).
 
-Of those, most returned a `file not found` error of some kind. I was going to elaborate, but I've got like 2 minutes before this assignment is due. I'll come back and edit my notes after I submit the link to this page.
+Of those, most returned a `file/directory not found` error of some kind. The exceptions were as follows:
+
+* `nu` literally echoed `>/dev/tcp/192.168.122.1/53`
+* `ksh` and `bash` opened the socket connection and returned success, which makes sense. It is a `ksh`ism that `bash` copied, after all. What surprised me is `yash` also did that - given that it's literally called "Yet Another SHell" and I only installed it because it was another shell in the collection. Maybe I've overlooked it.
 
 ### Assignment 3.2
 
