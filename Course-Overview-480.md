@@ -6,6 +6,9 @@
   * [Notes](#notes)
   * [Device Configuration](#device-configuration)
   * [New Pages](#new-pages)
+* [Milestone 2](#milestone-2)
+  * [New Pages](#new-pages-1)
+* [Milestone 3](#milestone-3)
 
 <!-- vim-markdown-toc -->
 
@@ -24,3 +27,13 @@ Rather than Xubuntu, I installed Debian with the XFCE environment. I then modifi
 * [IPMI: Install An OS](./IPMI%3a-Install-An-OS.md)
 * [ESXi: Installation](./ESXi%3a-Installation.md)
 * [ESXi: WebUI](./ESXi%3a-WebUI.md)
+
+## Milestone 2
+
+### New Pages
+
+* [Powershell: Active Directory Administration](./Powershell%3a-Active-Directory-Administration) (Sort of - I took an older page, migrated it to the new location, heavily adjusted its formatting, and added the sections about DHCP and user creation.
+
+## Milestone 3
+
+This was a pain - I thought I'd be clever and set this up while waiting for windows updates for the domain controller, but alas, that did not play out how I'd hoped. It failed several times, even after the server was set up, in different ways every time, because of the lack of a PTR record for its domain name, or because it detected the previous failed installs even though I'd deleted them. At one point, while waiting on the 4th or 5th attempt, I got bored, and logged into ESXi from within the debian-xfce-wan management system, and opened the browser console of the very same debian-xfce-wan management system. It was not nearly as interesting a result as I'd hoped. I then documented what I'd done on this page.
