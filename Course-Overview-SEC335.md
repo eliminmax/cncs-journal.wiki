@@ -32,7 +32,7 @@ Due to some health issues, I was unable to complete this course during the Fall 
 
 ### Working Notes
 
-* [Week 1 Working Notes](./Working-Notes%3a-SEC335-Week-1)
+* [Week 1 Working Notes](./Working-Notes%3a-SEC335%3a-Week-1)
 
 ### New Quick Guides
 
@@ -52,7 +52,7 @@ Due to some health issues, I was unable to complete this course during the Fall 
 
 ### Working Notes
 
-* [Week 2 Working Notes](./Working-Notes%3a-SEC335-Week-2)
+* [Week 2 Working Notes](./Working-Notes%3a-SEC335%3a-Week-2)
 
 ### New Quick Guides
 
@@ -67,7 +67,7 @@ Due to some health issues, I was unable to complete this course during the Fall 
 
 ### Working Notes
 
-* [Week 3 Working Notes](./Working-Notes%3a-SEC335-Week-3)
+* [Week 3 Working Notes](./Working-Notes%3a-SEC335%3a-Week-3)
 
 ### New Quick Guides
 
