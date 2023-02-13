@@ -4,7 +4,6 @@
     * [Group Policy Objects](./AD-DS%3A-Group-Policy-Objects)
     * [Map Shared Network Folder to Drive](./AD-DS%3A-Map-Shared-Network-Folder-to-Drive)
     * [Setting up a Windows DHCP Server](./AD-DS%3A-Setting-up-a-Windows-DHCP-Server)
-    * [Command Line](./AD-DS%3A-Command-Line)
   * Amazon EC2
     * [Access Machines Remotely (RDP and SSH)](./Amazon-EC2%3A-Access-Machines-Remotely-(RDP-and-SSH))
     * [Firewall Management](./Amazon-EC2%3A-Firewall-Management)
@@ -46,6 +45,7 @@
   * Penetration Testing
     * [Passive Recon](./Penetration-Testing%3A-Passive-Recon)
     * [DNS Enumeration](./Penetration-Testing%3A-DNS-Enumeration)
+    * [Password Guessing](./Penetration-Testing%3A-Password-Guessing)
   * [SNMP on various systems](./SNMP-on-various-systems)
   * [SSH](./SSH)
   * [TLS Certificate Signing](./TLS-Certificate-Signing)
@@ -90,6 +90,7 @@
     * [Install An OS](./IPMI%3A-Install-An-OS)
   * [NMap](./NMap)
   * Powershell
+    * [Active Directory Administration](./Powershell%3A-Active-Directory-Administration)
     * [Useful Snippets](./Powershell%3A-Useful-Snippets)
 
 
