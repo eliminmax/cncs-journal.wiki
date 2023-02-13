@@ -4,19 +4,21 @@ Due to some health issues, I was unable to complete this course during the Fall 
 
 <!-- vim-markdown-toc GFM -->
 
-  * [Week 1](#week-1)
-    * [Assigned Work](#assigned-work)
-    * [Working Notes](#working-notes)
-    * [New Quick Guides](#new-quick-guides)
-    * [Quick Guides Used](#quick-guides-used)
-  * [Week 2](#week-2)
-    * [Assigned Work](#assigned-work-1)
-    * [Working Notes](#working-notes-1)
-    * [New Quick Guides](#new-quick-guides-1)
-    * [Quick Guides Used](#quick-guides-used-1)
+* [Week 1](#week-1)
+  * [Assigned Work](#assigned-work)
+  * [Working Notes](#working-notes)
+  * [New Quick Guides](#new-quick-guides)
+  * [Quick Guides Used](#quick-guides-used)
+* [Week 2](#week-2)
+  * [Assigned Work](#assigned-work-1)
+  * [Working Notes](#working-notes-1)
+  * [New Quick Guides](#new-quick-guides-1)
+  * [Quick Guides Used](#quick-guides-used-1)
 * [Week 3](#week-3)
-    * [Working Notes](#working-notes-2)
-    * [New Quick Guides](#new-quick-guides-2)
+  * [Working Notes](#working-notes-2)
+  * [New Quick Guides](#new-quick-guides-2)
+* [Week 4](#week-4)
+  * [Working Notes](#working-notes-3)
 
 <!-- vim-markdown-toc -->
 
@@ -63,7 +65,7 @@ Due to some health issues, I was unable to complete this course during the Fall 
 
 * [Linux: Kali: Host Discovery](./Linux%3a-Kali%3a-Host-Discovery)
 
-# Week 3
+## Week 3
 
 ### Working Notes
 
@@ -72,3 +74,9 @@ Due to some health issues, I was unable to complete this course during the Fall 
 ### New Quick Guides
 
 * [Penetration Testing: DNS Enumeration](./Penetration-Testing%3a-DNS-Enumeration)
+
+## Week 4
+
+### Working Notes
+
+* [Week 4 Working Notes](./Working-Notes%3a-SEC335%3a-Week-4)
