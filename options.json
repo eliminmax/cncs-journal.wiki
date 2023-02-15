@@ -8,7 +8,8 @@
     "exclude": [
       "AD-DS:-Command-Line.md",
       "Home.md",
-      "Linux:-Graylog.md"
+      "Linux:-Graylog.md",
+      "Linux:-Install-Powershell.md"
     ],
     "order": [
       "Course-Overview-SEC335.md",
