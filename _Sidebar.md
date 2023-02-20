@@ -15,8 +15,6 @@
   * Git
     * [Installation and Basic Usage](./Git%3A-Installation-and-Basic-Usage)
   * [Graylog](./Graylog)
-  * Hacking
-    * [Password Guessing](./Hacking%3A-Password-Guessing)
   * Linux
     * [Basic how to for vi](./Linux%3A-Basic-how-to-for-vi)
     * CentOS
@@ -45,7 +43,7 @@
   * Penetration Testing
     * [Passive Recon](./Penetration-Testing%3A-Passive-Recon)
     * [DNS Enumeration](./Penetration-Testing%3A-DNS-Enumeration)
-    * [Password Guessing](./Penetration-Testing%3A-Password-Guessing)
+    * [Password Guessing and Cracking](./Penetration-Testing%3A-Password-Guessing-and-Cracking)
   * [SNMP on various systems](./SNMP-on-various-systems)
   * [SSH](./SSH)
   * [TLS Certificate Signing](./TLS-Certificate-Signing)

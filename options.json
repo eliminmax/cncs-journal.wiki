@@ -9,7 +9,9 @@
       "AD-DS:-Command-Line.md",
       "Home.md",
       "Linux:-Graylog.md",
-      "Linux:-Install-Powershell.md"
+      "Linux:-Install-Powershell.md",
+      "Hacking:-Password-Guessing.md",
+      "Penetration-Testing:-Password-Guessing.md"
     ],
     "order": [
       "Course-Overview-SEC335.md",
@@ -25,7 +27,6 @@
       "Cisco-Router-Switch-Commands.md",
       "Git:-Installation-and-Basic-Usage.md",
       "Graylog.md",
-      "Hacking:-Password-Guessing.md",
       "Linux:-Basic-how-to-for-vi.md",
       "Linux:-CentOS:-Installing-Apache.md",
       "Linux:-CentOS:-Set-Up-DHCP-Service.md",
@@ -46,6 +47,7 @@
       "Linux:-VyOS.md",
       "Log-Timing-Configuration.md",
       "Penetration-Testing:-Passive-Recon.md",
+      "Penetration-Testing:-Password-Guessing-and-Cracking.md",
       "SNMP-on-various-systems.md",
       "SSH.md",
       "TLS-Certificate-Signing.md",
