@@ -2,7 +2,7 @@
 
 A part of a group of 3, I attempted to gain information about a local small business using passive recon techniques.
 
-Some notes on the techniques and resources used can be found in the Quick Notes page [Penetration Testing: Passive Recon](Penetration-Testing%3a-Passive-Recon.md).
+Some notes on the techniques and resources used can be found in the Quick Notes page [Penetration Testing: Passive Recon](Penetration-Testing%3a-Passive-Recon).
 
 When I first got access to the Kali VM, I figured that it would be faster to forcibly change the preconfigured account's password by booting into single-user mode, rather than look up the default out-of-the-box. I then searched the file system for all occurrences of the string `champuser`, and replaced most occurrences with `eliminmax` - only leaving occurrences in logs and in the backup files `/etc/passwd-`, `/etc/shadow-`, etc.
 

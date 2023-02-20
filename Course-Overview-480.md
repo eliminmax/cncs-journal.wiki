@@ -24,9 +24,9 @@ Rather than Xubuntu, I installed Debian with the XFCE environment. I then modifi
 
 ### New Pages
 
-* [IPMI: Install An OS](./IPMI%3a-Install-An-OS.md)
-* [ESXi: Installation](./ESXi%3a-Installation.md)
-* [ESXi: WebUI](./ESXi%3a-WebUI.md)
+* [IPMI: Install An OS](./IPMI%3a-Install-An-OS)
+* [ESXi: Installation](./ESXi%3a-Installation)
+* [ESXi: WebUI](./ESXi%3a-WebUI)
 
 ## Milestone 2
 
