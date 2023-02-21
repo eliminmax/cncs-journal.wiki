@@ -7,14 +7,15 @@
   "rules": {
     "exclude": [
       "AD-DS:-Command-Line.md",
+      "Course-Overview-480.md",
+      "Course-Overview-SEC335.md",
+      "Hacking:-Password-Guessing.md",
       "Home.md",
       "Linux:-Graylog.md",
       "Linux:-Install-Powershell.md",
-      "Hacking:-Password-Guessing.md",
       "Penetration-Testing:-Password-Guessing.md"
     ],
     "order": [
-      "Course-Overview-SEC335.md",
       "AD-DS:-DNS-Setup.md",
       "AD-DS:-Group-Policy-Objects.md",
       "AD-DS:-Map-Shared-Network-Folder-to-Drive.md",
