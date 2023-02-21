@@ -19,6 +19,8 @@ Due to some health issues, I was unable to complete this course during the Fall 
   * [New Quick Guides](#new-quick-guides-2)
 * [Week 4](#week-4)
   * [Working Notes](#working-notes-3)
+* [Week 5](#week-5)
+  * [Quick Guides Used](#quick-guides-used-2)
 
 <!-- vim-markdown-toc -->
 
@@ -59,7 +61,7 @@ Due to some health issues, I was unable to complete this course during the Fall 
 ### New Quick Guides
 
 * [Powershell: Useful Snippets](./Powershell%3a-Useful-Snippets)
-* [NMap](./NMap)
+* [NMap](./Penetration-Testing%3a-NMap)
 
 ### Quick Guides Used
 
@@ -80,3 +82,11 @@ Due to some health issues, I was unable to complete this course during the Fall 
 ### Working Notes
 
 * [Week 4 Working Notes](./Working-Notes%3a-SEC335%3a-Week-4)
+
+## Week 5
+
+* [Week 5 Working Notes](./Working-Notes%3a-SEC335%3a-Week-5)
+
+### Quick Guides Used
+
+* [Penetration Testing: Password Guessing and Cracking](Penetration-Testing%3A-Password-Guessing-and-Cracking)
