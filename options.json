@@ -7,11 +7,15 @@
   "rules": {
     "exclude": [
       "AD-DS:-Command-Line.md",
+      "Course-Overview-480.md",
+      "Course-Overview-SEC335.md",
+      "Hacking:-Password-Guessing.md",
       "Home.md",
-      "Linux:-Graylog.md"
+      "Linux:-Graylog.md",
+      "Linux:-Install-Powershell.md",
+      "Penetration-Testing:-Password-Guessing.md"
     ],
     "order": [
-      "Course-Overview-SEC335.md",
       "AD-DS:-DNS-Setup.md",
       "AD-DS:-Group-Policy-Objects.md",
       "AD-DS:-Map-Shared-Network-Folder-to-Drive.md",
@@ -24,7 +28,6 @@
       "Cisco-Router-Switch-Commands.md",
       "Git:-Installation-and-Basic-Usage.md",
       "Graylog.md",
-      "Hacking:-Password-Guessing.md",
       "Linux:-Basic-how-to-for-vi.md",
       "Linux:-CentOS:-Installing-Apache.md",
       "Linux:-CentOS:-Set-Up-DHCP-Service.md",
@@ -45,6 +48,7 @@
       "Linux:-VyOS.md",
       "Log-Timing-Configuration.md",
       "Penetration-Testing:-Passive-Recon.md",
+      "Penetration-Testing:-Password-Guessing-and-Cracking.md",
       "SNMP-on-various-systems.md",
       "SSH.md",
       "TLS-Certificate-Signing.md",

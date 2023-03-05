@@ -7,6 +7,7 @@
   * [Enable RDP](#enable-rdp)
 * [Cross-platform](#cross-platform)
   * [Filter objects](#filter-objects)
+  * [Install Module](#install-module)
 
 <!-- vim-markdown-toc -->
 
@@ -31,7 +32,15 @@ Enable-NetFirewallRule -DisplayGroup "Remote Desktop"
 
 ## Filter objects
 
-example: get the Id and Name of all processes that have been running since before midnight on 19 Jan. 2023
+example: get the ID and Name of all processes that have been running since before midnight on 19 Jan. 2023
 ```ps1
 Get-Process | Where-Object {$_.StartTime -lt (Get-Date '2023-01-29 00:00')} | Select-Object Id,Name
+```
+
+## Install Module
+
+For the sake of example, I'll demonstrate the installation of VMware's PowerCLI toolset
+
+```ps1
+Install-Module -Name VMware.PowerCLI
 ```

@@ -1,4 +1,3 @@
-  * [Course Overview SEC335](./Course-Overview-SEC335)
   * AD DS
     * [DNS Setup](./AD-DS%3A-DNS-Setup)
     * [Group Policy Objects](./AD-DS%3A-Group-Policy-Objects)
@@ -15,8 +14,6 @@
   * Git
     * [Installation and Basic Usage](./Git%3A-Installation-and-Basic-Usage)
   * [Graylog](./Graylog)
-  * Hacking
-    * [Password Guessing](./Hacking%3A-Password-Guessing)
   * Linux
     * [Basic how to for vi](./Linux%3A-Basic-how-to-for-vi)
     * CentOS
@@ -44,8 +41,8 @@
   * [Log Timing Configuration](./Log-Timing-Configuration)
   * Penetration Testing
     * [Passive Recon](./Penetration-Testing%3A-Passive-Recon)
+    * [Password Guessing and Cracking](./Penetration-Testing%3A-Password-Guessing-and-Cracking)
     * [DNS Enumeration](./Penetration-Testing%3A-DNS-Enumeration)
-    * [Password Guessing](./Penetration-Testing%3A-Password-Guessing)
   * [SNMP on various systems](./SNMP-on-various-systems)
   * [SSH](./SSH)
   * [TLS Certificate Signing](./TLS-Certificate-Signing)
@@ -57,11 +54,12 @@
       * [IPv4 Settings](./Windows%3A-Windows-10%3A-IPv4-Settings)
   * [Wireguard](./Wireguard)
   * Working Notes
-    * SEC335
+    * [SEC335](./Working-Notes%3A-SEC335)
       * [Week 1](./Working-Notes%3A-SEC335%3A-Week-1)
       * [Week 2](./Working-Notes%3A-SEC335%3A-Week-2)
       * [Week 3](./Working-Notes%3A-SEC335%3A-Week-3)
       * [Week 4](./Working-Notes%3A-SEC335%3A-Week-4)
+      * [Week 5](./Working-Notes%3A-SEC335%3A-Week-5)
     * SEC350
       * [Lab 2.1 Syslog Organization Reflection](./Working-Notes%3A-SEC350%3A-Lab-2.1-Syslog-Organization-Reflection)
       * [Lab 2.2 Graylog](./Working-Notes%3A-SEC350%3A-Lab-2.2-Graylog)
@@ -81,7 +79,7 @@
       * [Lab Git and SSH](./Working-Notes%3A-SYS265%3A-Lab-Git-and-SSH)
       * [Lab Network Management](./Working-Notes%3A-SYS265%3A-Lab-Network-Management)
       * [Lab New OS](./Working-Notes%3A-SYS265%3A-Lab-New-OS)
-  * [Course Overview 480](./Course-Overview-480)
+    * [480](./Working-Notes%3A-480)
   * ESXi
     * [Installation](./ESXi%3A-Installation)
     * [WebUI](./ESXi%3A-WebUI)
@@ -92,6 +90,7 @@
   * [NMap](./NMap)
   * Powershell
     * [Active Directory Administration](./Powershell%3A-Active-Directory-Administration)
+    * [Installation](./Powershell%3A-Installation)
     * [Useful Snippets](./Powershell%3A-Useful-Snippets)
 
 
