@@ -1,8 +1,1 @@
-# DHCP in packet tracer
-
-0. Place a server, and navigate to its `Services` tab.
-
-1. For each address pool you want to configure, fill in the listed fields
-   * The default pool (`serverPool`) cannot be deleted or renamed, but otherwise, can be modified.
-
-2. Once that is done, if it is a new pool, click `Add`, otherwise, click `Save`
+The contents of this page have been moved to [Utilities: Simulation: Cisco Packet Tracer: DHCP](./Utilities%3a-Simulation%3a-Cisco-Packet-Tracer%3a-DHCP).
