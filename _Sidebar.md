@@ -25,7 +25,6 @@
     * [Dynamic DNS](./Linux%3A-Dynamic-DNS)
     * GRUB
       * [Single User Password Reset](./Linux%3A-GRUB%3A-Single-User-Password-Reset)
-    * [Graylog](./Linux%3A-Graylog)
     * [Groups and File Permissions](./Linux%3A-Groups-and-File-Permissions)
     * [Install Powershell](./Linux%3A-Install-Powershell)
     * [Join Active Directory](./Linux%3A-Join-Active-Directory)
