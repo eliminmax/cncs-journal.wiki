@@ -1,0 +1,22 @@
+# VMware: VCenter: Active Directory Login
+
+<!-- vim-markdown-toc GFM -->
+
+* [Part 1: Establish connection with domain](#part-1-establish-connection-with-domain)
+* [Part 2: Configure Active Directory](#part-2-configure-active-directory)
+
+<!-- vim-markdown-toc -->
+
+# Part 1: Establish connection with domain
+
+1. Log into VCenter as an admin, and navigate to **Administration » Single Sign-On » Configuration** in the sidebar.
+
+# Part 2: Configure Active Directory
+
+```ps1
+New-ADOrganizationalUnit -Name 480 -Path 'DC=eli,DC=local'
+New-ADOrganizationalUnit -Name Accounts -Path 'OU=480,DC=eli,DC=local'
+New-ADOrganizationalUnit -Name 'Service Accounts' -Path 'OU=Accounts,OU=480,DC=eli,DC=local'
+New-ADUser -Path 'OU=Service Accounts,OU=Accounts,OU=480,DC=eli,DC=local' -Description 'VMware VCenter LDAP Service Account' -Name 'vcenterldap' -PasswordNeverExpires $true
+Set-ADAccountPassword -Identity vcenterldap -Reset
+```

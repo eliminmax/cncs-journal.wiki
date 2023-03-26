@@ -1,6 +1,5 @@
 # Week 4
 
-
 <!-- vim-markdown-toc GFM -->
 
 * [Overview](#overview)
@@ -8,7 +7,6 @@
   * [Assignment 4.1](#assignment-41)
 
 <!-- vim-markdown-toc -->
-
 
 ## Overview
 
