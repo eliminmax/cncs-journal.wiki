@@ -1,33 +1,34 @@
-  * AD DS
-    * [DNS Setup](./AD-DS%3A-DNS-Setup)
-    * [Group Policy Objects](./AD-DS%3A-Group-Policy-Objects)
-    * [Map Shared Network Folder to Drive](./AD-DS%3A-Map-Shared-Network-Folder-to-Drive)
-    * [Setting up a Windows DHCP Server](./AD-DS%3A-Setting-up-a-Windows-DHCP-Server)
+  * Active Directory
+    * [DNS Setup](./Active-Directory%3A-DNS-Setup)
+    * [Group Policy Objects](./Active-Directory%3A-Group-Policy-Objects)
+    * [Shared Network Folder](./Active-Directory%3A-Shared-Network-Folder)
+    * [Windows DHCP Server](./Active-Directory%3A-Windows-DHCP-Server)
   * Amazon EC2
     * [Access Machines Remotely (RDP and SSH)](./Amazon-EC2%3A-Access-Machines-Remotely-(RDP-and-SSH))
     * [Firewall Management](./Amazon-EC2%3A-Firewall-Management)
     * [Get Default Windows Password](./Amazon-EC2%3A-Get-Default-Windows-Password)
   * Ansible
     * [Basic Usage](./Ansible%3A-Basic-Usage)
-  * [Cisco Packet Tracer DHCP](./Cisco-Packet-Tracer-DHCP)
-  * [Cisco Router Switch Commands](./Cisco-Router-Switch-Commands)
-  * Git
-    * [Installation and Basic Usage](./Git%3A-Installation-and-Basic-Usage)
-  * [Graylog](./Graylog)
+    * [Installation Methods](./Ansible%3A-Installation-Methods)
+  * IPMI
+    * [Install An OS](./IPMI%3A-Install-An-OS)
   * Linux
-    * [Basic how to for vi](./Linux%3A-Basic-how-to-for-vi)
     * CentOS
       * [Installing Apache](./Linux%3A-CentOS%3A-Installing-Apache)
       * [Set Up DHCP Service](./Linux%3A-CentOS%3A-Set-Up-DHCP-Service)
     * [Change Account Username](./Linux%3A-Change-Account-Username)
     * [Create A Certificate Authority](./Linux%3A-Create-A-Certificate-Authority)
+    * Debian
+      * [Apt Repository Management](./Linux%3A-Debian%3A-Apt-Repository-Management)
     * Docker
       * [Useful Commands](./Linux%3A-Docker%3A-Useful-Commands)
-    * [Dynamic DNS with YDNS.io](./Linux%3A-Dynamic-DNS-with-YDNS.io)
-    * [Groups and File Permissions](./Linux%3A-Groups-and-File-Permissions)
+    * [Dynamic DNS](./Linux%3A-Dynamic-DNS)
     * GRUB
       * [Single User Password Reset](./Linux%3A-GRUB%3A-Single-User-Password-Reset)
-    * [Join AD DS](./Linux%3A-Join-AD-DS)
+    * [Graylog](./Linux%3A-Graylog)
+    * [Groups and File Permissions](./Linux%3A-Groups-and-File-Permissions)
+    * [Install Powershell](./Linux%3A-Install-Powershell)
+    * [Join Active Directory](./Linux%3A-Join-Active-Directory)
     * Kali
       * [Host Discovery](./Linux%3A-Kali%3A-Host-Discovery)
     * [Nginx](./Linux%3A-Nginx)
@@ -37,29 +38,58 @@
       * [Firewalls](./Linux%3A-Setup%3A-Firewalls)
       * [Hostname and Static IP](./Linux%3A-Setup%3A-Hostname-and-Static-IP)
     * [Sudoers](./Linux%3A-Sudoers)
-    * [VyOS](./Linux%3A-VyOS)
-  * [Log Timing Configuration](./Log-Timing-Configuration)
+  * Networking
+    * Infrastructure
+      * [Cisco IOS](./Networking%3A-Infrastructure%3A-Cisco-IOS)
+      * VPNs
+        * [Wireguard](./Networking%3A-Infrastructure%3A-VPNs%3A-Wireguard)
+      * [VyOS](./Networking%3A-Infrastructure%3A-VyOS)
+    * Monitoring
+      * [Graylog](./Networking%3A-Monitoring%3A-Graylog)
+      * [Log Timing Configuration](./Networking%3A-Monitoring%3A-Log-Timing-Configuration)
+      * [SNMP](./Networking%3A-Monitoring%3A-SNMP)
+    * Security
+      * [TLS Certificate Signing](./Networking%3A-Security%3A-TLS-Certificate-Signing)
   * Penetration Testing
+    * [DNS Enumeration](./Penetration-Testing%3A-DNS-Enumeration)
+    * [NMap](./Penetration-Testing%3A-NMap)
     * [Passive Recon](./Penetration-Testing%3A-Passive-Recon)
     * [Password Guessing and Cracking](./Penetration-Testing%3A-Password-Guessing-and-Cracking)
-    * [DNS Enumeration](./Penetration-Testing%3A-DNS-Enumeration)
-  * [SNMP on various systems](./SNMP-on-various-systems)
-  * [SSH](./SSH)
-  * [TLS Certificate Signing](./TLS-Certificate-Signing)
+    * [Reverse Shells](./Penetration-Testing%3A-Reverse-Shells)
+  * Powershell
+    * [Active Directory Administration](./Powershell%3A-Active-Directory-Administration)
+    * [Installation](./Powershell%3A-Installation)
+    * [Useful Snippets](./Powershell%3A-Useful-Snippets)
+    * [VMware PowerCLI](./Powershell%3A-VMware-PowerCLI)
+  * Utilities
+    * Git
+      * [Basics](./Utilities%3A-Git%3A-Basics)
+    * Remote Access
+      * [SSH](./Utilities%3A-Remote-Access%3A-SSH)
+    * Simulation
+      * Cisco Packet Tracer
+        * [DHCP](./Utilities%3A-Simulation%3A-Cisco-Packet-Tracer%3A-DHCP)
+    * Vim
+      * [Basics](./Utilities%3A-Vim%3A-Basics)
+  * VMware
+    * ESXi
+      * [Installation](./VMware%3A-ESXi%3A-Installation)
+      * [WebUI](./VMware%3A-ESXi%3A-WebUI)
   * Windows
     * Server
       * [Hostname and Static IP](./Windows%3A-Server%3A-Hostname-and-Static-IP)
       * [Time](./Windows%3A-Server%3A-Time)
     * Windows 10
       * [IPv4 Settings](./Windows%3A-Windows-10%3A-IPv4-Settings)
-  * [Wireguard](./Wireguard)
   * Working Notes
+    * [480](./Working-Notes%3A-480)
     * [SEC335](./Working-Notes%3A-SEC335)
       * [Week 1](./Working-Notes%3A-SEC335%3A-Week-1)
       * [Week 2](./Working-Notes%3A-SEC335%3A-Week-2)
       * [Week 3](./Working-Notes%3A-SEC335%3A-Week-3)
       * [Week 4](./Working-Notes%3A-SEC335%3A-Week-4)
       * [Week 5](./Working-Notes%3A-SEC335%3A-Week-5)
+      * [Week 8](./Working-Notes%3A-SEC335%3A-Week-8)
     * SEC350
       * [Lab 2.1 Syslog Organization Reflection](./Working-Notes%3A-SEC350%3A-Lab-2.1-Syslog-Organization-Reflection)
       * [Lab 2.2 Graylog](./Working-Notes%3A-SEC350%3A-Lab-2.2-Graylog)
@@ -79,19 +109,6 @@
       * [Lab Git and SSH](./Working-Notes%3A-SYS265%3A-Lab-Git-and-SSH)
       * [Lab Network Management](./Working-Notes%3A-SYS265%3A-Lab-Network-Management)
       * [Lab New OS](./Working-Notes%3A-SYS265%3A-Lab-New-OS)
-    * [480](./Working-Notes%3A-480)
-  * ESXi
-    * [Installation](./ESXi%3A-Installation)
-    * [WebUI](./ESXi%3A-WebUI)
-  * High Availability
-    * [HAProxy](./High-Availability%3A-HAProxy)
-  * IPMI
-    * [Install An OS](./IPMI%3A-Install-An-OS)
-  * [NMap](./NMap)
-  * Powershell
-    * [Active Directory Administration](./Powershell%3A-Active-Directory-Administration)
-    * [Installation](./Powershell%3A-Installation)
-    * [Useful Snippets](./Powershell%3A-Useful-Snippets)
 
 
 [//]: # (generated by https://www.npmjs.com/package/github-wiki-sidebar)
