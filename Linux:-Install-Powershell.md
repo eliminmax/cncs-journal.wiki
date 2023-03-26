@@ -1,1 +1,1 @@
-See [Powershell: Installation § Linux](./Powershell%3a-Installation#linux
+See [Powershell: Installation § Linux](./Powershell%3a-Installation#linux)
