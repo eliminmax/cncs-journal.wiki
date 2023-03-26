@@ -33,7 +33,7 @@ The contents of this page have been moved to [Penetration Testing: NMap](./Penet
 
 That is because GitHub wikis do not, to my knowledge, support redirects, and the names are inconsistent with the current structure of this wiki
 
-I try to avoid more than one blank line in a row.
+I try to avoid more than one blank line in a row in the markdown files.
 
 ### Software Used
 
@@ -54,8 +54,8 @@ I use the following plugins for Neovim (maintained with [vim-plug](https://githu
   * [godlygeek/tabular](https://github.com/godlygeek/tabular/) - used by plasticboy/vim-markdown for some extra functionality
 * [tpope/vim-fugitive](https://github.com/tpope/vim-fugitive/) - git integration that's "so good, it should be illegal!"
 * [tpope/vim-commentary](https://github.com/tpope/vim-commentary/) - comment or uncomment lines in bulk
-* [xero/sourcerer.vim](https://github.com/xero/sourcerer.vim/) - color scheme I use on array-lenny
-* [tomasiser/vim-code-dark](https://github.com/tomasiser/vim-code-dark/) - VSCode Dark+ colorscheme for Neo/vim, which I use on array-ctrl
+* [xero/sourcerer.vim](https://github.com/xero/sourcerer.vim/) - A dark color scheme that I find readable and easy on the eyes. I use it on array-lenny
+* [tomasiser/vim-code-dark](https://github.com/tomasiser/vim-code-dark/) - A port of VSCode's Dark+ colorscheme for Neo/vim, which I use on array-ctrl
 * [preservim/nerdtree](https://github.com/preservim/nerdtree/) - File tree sidebar for vim
   * [Xuyuanp/nerdtree-git-plugin](https://github.com/Xuyuanp/nerdtree-git-plugin/) - git integration for NERDTree
   * [ryanoasis/vim-devicons](https://github.com/ryanoasis/vim-devicons/) - Uses "[Nerd Fonts](https://github.com/ryanoasis/nerd-fonts)" to provide pseudo-icons for files in NERDTree
