@@ -1,14 +1,1 @@
-# Logging Configuration on various systems
-
-## Linux/Unix
-
-### Rsyslog
-
-#### Send Logs to Remote Logging Server
-
-[Documented in Linux: Save Logs Remotely](Linux%3a-Save-Logs-Remotely)
-
-#### Make logs include UTC timestamp
-
-1. Comment out the line "`$ActionFileDefaultTemplate RSYSLOG_TraditionalFileFormat`" in the file `/etc/rsyslog.conf`
-2. Restart `rsyslog.service`: `# systemctl restart rsyslog.service`
+The contents of this page have been moved to [Networking: Monitoring: Log Timing Configuration](./Networking%3a-Monitoring%3a-Log-Timing-Configuration).
