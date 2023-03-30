@@ -15,13 +15,13 @@
 
 ## Check IP Addresses
 
-```ps1
+```powershell
 Get-NetIPAddress
 ```
 
 ## Enable RDP
 
-```ps1
+```powershell
 Set-ItemProperty -Path 'HKLM:\System\CurrentControlSet\Control\Terminal Server' -Name "fDenyTSConnections" -Value 0
 Enable-NetFirewallRule -DisplayGroup "Remote Desktop"
 ```
@@ -33,7 +33,7 @@ Enable-NetFirewallRule -DisplayGroup "Remote Desktop"
 ## Filter objects
 
 example: get the ID and Name of all processes that have been running since before midnight on 19 Jan. 2023
-```ps1
+```powershell
 Get-Process | Where-Object {$_.StartTime -lt (Get-Date '2023-01-29 00:00')} | Select-Object Id,Name
 ```
 
@@ -41,6 +41,6 @@ Get-Process | Where-Object {$_.StartTime -lt (Get-Date '2023-01-29 00:00')} | Se
 
 For the sake of example, I'll demonstrate the installation of VMware's PowerCLI toolset
 
-```ps1
+```powershell
 Install-Module -Name VMware.PowerCLI
 ```
