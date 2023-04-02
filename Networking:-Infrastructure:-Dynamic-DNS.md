@@ -13,8 +13,6 @@ Dynamic DNS (a.k.a. DDNS) services automatically update DNS records whenever a d
 
 **Note:** I've noticed when testing this that it can take a few minutes for the update to the DNS record to propogate.
 
-
-
 <!-- vim-markdown-toc GFM -->
 
 * [DuckDNS](#duckdns)
