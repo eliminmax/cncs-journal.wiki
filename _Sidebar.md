@@ -22,7 +22,6 @@
       * [Apt Repository Management](./Linux%3A-Debian%3A-Apt-Repository-Management)
     * Docker
       * [Useful Commands](./Linux%3A-Docker%3A-Useful-Commands)
-    * [Dynamic DNS](./Linux%3A-Dynamic-DNS)
     * GRUB
       * [Single User Password Reset](./Linux%3A-GRUB%3A-Single-User-Password-Reset)
     * [Groups and File Permissions](./Linux%3A-Groups-and-File-Permissions)
@@ -40,6 +39,7 @@
   * Networking
     * Infrastructure
       * [Cisco IOS](./Networking%3A-Infrastructure%3A-Cisco-IOS)
+      * [Dynamic DNS](./Networking%3A-Infrastructure%3A-Dynamic-DNS)
       * VPNs
         * [Wireguard](./Networking%3A-Infrastructure%3A-VPNs%3A-Wireguard)
       * [VyOS](./Networking%3A-Infrastructure%3A-VyOS)
@@ -88,7 +88,6 @@
       * [Week 3](./Working-Notes%3A-SEC335%3A-Week-3)
       * [Week 4](./Working-Notes%3A-SEC335%3A-Week-4)
       * [Week 5](./Working-Notes%3A-SEC335%3A-Week-5)
-      * [Week 8](./Working-Notes%3A-SEC335%3A-Week-8)
     * SEC350
       * [Lab 2.1 Syslog Organization Reflection](./Working-Notes%3A-SEC350%3A-Lab-2.1-Syslog-Organization-Reflection)
       * [Lab 2.2 Graylog](./Working-Notes%3A-SEC350%3A-Lab-2.2-Graylog)

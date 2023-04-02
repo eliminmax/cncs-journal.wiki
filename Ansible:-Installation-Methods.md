@@ -22,7 +22,6 @@ A list of distro repos and the versions they ship is available on [Repology](htt
 
 ### Red Hat Family
 
-
 If on a supported version on Red Hat Enterprise Linux or a "bug-for-bug compatible" distro like CentOS, Rocky Linux, or AlmaLinux, you should first enable EPEL. On Fedora systems, skip this step.
 
 ```sh
@@ -83,7 +82,6 @@ pipx install ansible --include-deps
 
 *Note: without the --include-deps flag, it would still install ansible and its dependencies to the venv, but would only add `ansible-core` to your PATH, not the full suite of commands.*
 
-
 Installing pipx can be done a few different ways:
 
 #### Install pipx with System Package Manager
@@ -117,7 +115,7 @@ This is a script of my own creation, which builds on `pipx`. Normally, pipx will
 I figured that if multiple users would be using `pipx`, it might be better to set `pipx` to install things to a directory shared across users. The way I do that is with the following:
 
 ```sh
-sudo dd of=/usr/local/sbin/spipx <<EOF                     
+sudo dd of=/usr/local/sbin/spipx <<EOF
 #!/bin/sh
 
 if [ "\$(id -u)" -ne 0 ]; then
