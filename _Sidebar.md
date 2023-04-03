@@ -10,6 +10,7 @@
   * Ansible
     * [Basic Usage](./Ansible%3A-Basic-Usage)
     * [Installation Methods](./Ansible%3A-Installation-Methods)
+    * [VyOS](./Ansible%3A-VyOS)
   * IPMI
     * [Install An OS](./IPMI%3A-Install-An-OS)
   * Linux
@@ -40,6 +41,8 @@
     * Infrastructure
       * [Cisco IOS](./Networking%3A-Infrastructure%3A-Cisco-IOS)
       * [Dynamic DNS](./Networking%3A-Infrastructure%3A-Dynamic-DNS)
+      * High Availability
+        * [HAProxy](./Networking%3A-Infrastructure%3A-High-Availability%3A-HAProxy)
       * VPNs
         * [Wireguard](./Networking%3A-Infrastructure%3A-VPNs%3A-Wireguard)
       * [VyOS](./Networking%3A-Infrastructure%3A-VyOS)
@@ -57,7 +60,9 @@
     * [Reverse Shells](./Penetration-Testing%3A-Reverse-Shells)
   * Powershell
     * [Active Directory Administration](./Powershell%3A-Active-Directory-Administration)
+    * [Configuration](./Powershell%3A-Configuration)
     * [Installation](./Powershell%3A-Installation)
+    * [Module Creation](./Powershell%3A-Module-Creation)
     * [Useful Snippets](./Powershell%3A-Useful-Snippets)
     * [VMware PowerCLI](./Powershell%3A-VMware-PowerCLI)
   * Utilities
@@ -88,10 +93,13 @@
       * [Week 3](./Working-Notes%3A-SEC335%3A-Week-3)
       * [Week 4](./Working-Notes%3A-SEC335%3A-Week-4)
       * [Week 5](./Working-Notes%3A-SEC335%3A-Week-5)
+      * [Week 8](./Working-Notes%3A-SEC335%3A-Week-8)
     * SEC350
       * [Lab 2.1 Syslog Organization Reflection](./Working-Notes%3A-SEC350%3A-Lab-2.1-Syslog-Organization-Reflection)
       * [Lab 2.2 Graylog](./Working-Notes%3A-SEC350%3A-Lab-2.2-Graylog)
       * [Lab 5.2   Windows Logging](./Working-Notes%3A-SEC350%3A-Lab-5.2---Windows-Logging)
+    * SEC440
+      * [High Availability Project](./Working-Notes%3A-SEC440%3A-High-Availability-Project)
     * SYS255
       * [Week 1 Environment Setup Working Notes](./Working-Notes%3A-SYS255%3A-Week-1-Environment-Setup-Working-Notes)
       * [Week 2 Server 2019, ADDS and DNS Working Notes](./Working-Notes%3A-SYS255%3A-Week-2-Server-2019,-ADDS-and-DNS-Working-Notes)
