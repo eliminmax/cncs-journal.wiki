@@ -8,6 +8,7 @@
   * [Start/Stop VMs](#startstop-vms)
   * [Create Snapshot](#create-snapshot)
   * [Create Linked Clone From Snapshot](#create-linked-clone-from-snapshot)
+  * [Create a Virtual Network](#create-a-virtual-network)
 
 <!-- vim-markdown-toc -->
 
@@ -54,4 +55,13 @@ Get-VM -Name foo | New-Snapshot -Name "Foo-Snapshot-$(Get-Date -Format FileDateT
 
 ```powershell
 New-VM -Name LinkedToBaz -LinkedClone -ReferenceSnapshot (Get-Snapshot -Name 'To-Clone' -VM 'Baz') -VM 'Baz'
+```
+
+### Create a Virtual Network
+
+This one has 2 steps - Create the virtual switch, and create the port group associated with it.
+```powershell
+$NetworkName = 'Foonet'
+$vswitch = New-VirtualSwitch -Name $NetworkName -VMHost '192.0.2.127'
+$vportgrp = New-VirtualPortGroup -Name $NetworkName -VirtualSwitch $vswitch
 ```

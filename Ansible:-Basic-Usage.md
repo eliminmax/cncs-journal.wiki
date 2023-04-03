@@ -2,7 +2,6 @@
 
 <!-- vim-markdown-toc GFM -->
 
-* [Installation](#installation)
 * [Basic Usage](#basic-usage)
   * [Set up an inventory file](#set-up-an-inventory-file)
   * [Run a command on all hosts in inventory](#run-a-command-on-all-hosts-in-inventory)
@@ -17,19 +16,28 @@
 
 <!-- vim-markdown-toc -->
 
-## Installation
-
-Follow the instructions in [the documentation](https://docs.ansible.com/ansible/latest/installation_guide/index.html)
-
-(optional, but highly recommended) [Set up SSH Key-based Authentication](SSH#set-up-key-based-authentication)
-
-  * if you don't, you'll need to add `--ask-pass` and type out the SSH password every time
-
 ## Basic Usage
 
 ### Set up an inventory file
 
 At its most basic, an inventory file contains a list of hostnames, with one per line. If no inventory file is specified, **Ansible** defaults to */etc/ansible/hosts*
+
+You can also create host groups by listing them under a group name specified within square brackets.
+
+You can also set per-host or per-group variables that can be referenced in Jinja templates (see [below](#templates)). Some variables, like `ansible_user`, are used to change ansible's default behavior. In the following example, Ansible will attempt to connect to servers listed under `[groupa]` as `ansible_setup_user`, while it will attempt to connect to servers listed under `[groupb]` as `administator`
+```
+[groupa]
+host1.a.example.com color=red location=philadelphia
+host2.a.example.com color=green location=burlington
+[groupb]
+host1.b.example.com color=blue location=toronto
+
+[groupa:vars]
+ansible_user=ansible_setup_user
+
+[groupb:vars]
+ansible_user=administator
+```
 
 ### Run a command on all hosts in inventory
 
