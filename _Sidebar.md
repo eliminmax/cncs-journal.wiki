@@ -25,6 +25,7 @@
       * [Useful Commands](./Linux%3A-Docker%3A-Useful-Commands)
     * GRUB
       * [Single User Password Reset](./Linux%3A-GRUB%3A-Single-User-Password-Reset)
+    * [GlusterFS](./Linux%3A-GlusterFS)
     * [Groups and File Permissions](./Linux%3A-Groups-and-File-Permissions)
     * [Install Powershell](./Linux%3A-Install-Powershell)
     * [Join Active Directory](./Linux%3A-Join-Active-Directory)
@@ -40,9 +41,12 @@
   * Networking
     * Infrastructure
       * [Cisco IOS](./Networking%3A-Infrastructure%3A-Cisco-IOS)
+      * Databases
+        * [MySQL and MariaDB](./Networking%3A-Infrastructure%3A-Databases%3A-MySQL-and-MariaDB)
       * [Dynamic DNS](./Networking%3A-Infrastructure%3A-Dynamic-DNS)
       * High Availability
         * [HAProxy](./Networking%3A-Infrastructure%3A-High-Availability%3A-HAProxy)
+        * [VRRP](./Networking%3A-Infrastructure%3A-High-Availability%3A-VRRP)
       * VPNs
         * [Wireguard](./Networking%3A-Infrastructure%3A-VPNs%3A-Wireguard)
       * [VyOS](./Networking%3A-Infrastructure%3A-VyOS)
