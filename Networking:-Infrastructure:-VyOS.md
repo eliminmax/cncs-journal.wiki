@@ -25,7 +25,7 @@
 
 ## Configuration
 
-*Much like [Cisco routers and switches](./Cisco-Router-Switch-Commands), VyOS has a specific configuration mode, accessible with the `configure` command.*
+*Much like [Cisco routers and switches](./Networking%3A-Infrastructure%3A-Cisco-IOS), VyOS has a specific configuration mode, accessible with the `configure` command.*
 
 ### Entering Configuration Mode
 
@@ -80,7 +80,7 @@ set system syslog host <address> port <port>
 
 For a list of keywords to use, see [The VyOS Docs](https://docs.vyos.io/en/latest/configuration/system/syslog.html#facilities)
 
-**For example:** send kernel debug logs to a [Gralyog](./Graylog) listener on 10.0.22.32 port 1514:
+**For example:** send kernel debug logs to a [Gralyog](./Networking%3A-Monitoring%3A-Graylog) listener on 10.0.22.32 port 1514:
 
 ```
 set system syslog host 10.0.222.32 facility kern level debug

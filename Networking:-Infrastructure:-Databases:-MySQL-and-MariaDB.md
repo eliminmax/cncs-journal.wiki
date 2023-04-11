@@ -18,7 +18,7 @@
 
 ## Note
 
-Use MariaDB. It's a fork of MySQL made by many of the original creators of MySQL,Working-Notes:-SEC440:-High-Availability-Project.mdWorking-Notes:-SEC440:-High-Availability-Project.md after it was bought out by Oracle. It's compatible with MySQL, and does not have the baggage of being owned by Oracle
+Use MariaDB. It's a fork of MySQL made by many of the original creators of MySQL, after it was bought out by Oracle. It's compatible with MySQL, and does not have the baggage of being owned by Oracle
 
 ## Installation and Setup
 

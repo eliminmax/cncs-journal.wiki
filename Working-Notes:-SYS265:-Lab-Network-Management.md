@@ -2,11 +2,11 @@
 
 > **New Pages:**
 >
-> [SNMP on various systems](./SNMP-on-various-systems) (this is home to the majority of new content).
+> [SNMP on various systems](./Networking%3A-Monitoring%3A-SNMP) (this is home to the majority of new content).
 >
-> [AD DS: Enable Remote Management](./AD-DS%3A-Enable-Remote-Management) (edit 2nd nov 2019 - this no longer exists)
+> [AD DS: Enable Remote Management](./Powershell%3A-Active-Directory-Administration#enable-remote-management)
 >
-> [AD DS: Remote Access to PowerShell on Windows Server](./AD-DS%3A-Remote-Access-to-PowerShell-on-Windows-Server) (edit 2nd nov 2019 - this no longer exists)
+> [AD DS: Remote Access to PowerShell on Windows Server](./Active-Directory%3A-Remoting)
 
 ## Working Notes
 

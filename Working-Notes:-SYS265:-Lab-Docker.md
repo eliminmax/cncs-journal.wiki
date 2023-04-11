@@ -11,7 +11,7 @@
 > ~~CentOS~~Linux Setup: Hostname and Static IP
 > * Renamed file
 > * Misc. formatting changes
-> * Added [Ubuntu static IP instructions](./Linux-Setup%3A-Hostname-and-Static-IP#ubuntu)
+> * Added [Ubuntu static IP instructions](./Linux%3A-Setup%3A-Hostname-and-Static-IP#ubuntu)
 >   * Includes instructions for using netplan, and instructions for using NetworkManager (via the `nmcli` command)
 
 ## Working Notes

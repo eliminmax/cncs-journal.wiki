@@ -2,9 +2,9 @@
 
 CentOS setup guides:
 
-> [CentOS Setup: Hostname and Static IP](./Linux-Setup%3A-Hostname-and-Static-IP)
+> [CentOS Setup: Hostname and Static IP](./Linux%3A-Setup%3A-Hostname-and-Static-IP)
 >
-> [CentOS Setup: Create a user and set password](./Linux-Setup%3A-Create-a-user-and-set-password)
+> [CentOS Setup: Create a user and set password](./Linux%3A-Setup%3A-Create-a-user-and-set-password)
 
 ## Working Notes
 

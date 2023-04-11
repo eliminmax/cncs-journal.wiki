@@ -6,7 +6,7 @@ DHCP Setup Guides:
 > [Windows 10: Accessing IPv4 Settings](./Windows%3A-Windows-10%3A-IPv4-Settings)
 >
 vi Guide:
-> [Basic how to for vi](./Linux%3ABasic-how-to-for-vi)
+> [Basic how to for vi](./Utilities%3A-Vim%3A-Basics)
 
 ## Working Notes
 

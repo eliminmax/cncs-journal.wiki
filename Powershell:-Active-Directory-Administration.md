@@ -11,7 +11,9 @@
   * [Create an Organizational Unit](#create-an-organizational-unit)
   * [Delete an Organizational Unit](#delete-an-organizational-unit)
   * [Move an Object into an Organizational Unit](#move-an-object-into-an-organizational-unit)
-* [Parsing Event Logs](#parsing-event-logs)
+* [Miscellaneous](#miscellaneous)
+  * [Enable Remote Management](#enable-remote-management)
+  * [Parsing Event Logs](#parsing-event-logs)
 
 <!-- vim-markdown-toc -->
 
@@ -81,8 +83,16 @@ Use the `Move-ADObject` cmdlet: `Move-ADObject -Identity "CN=Example User,CN=Use
 
    * Read more at the [PowerShell Docs](https://docs.microsoft.com/en-us/powershell/module/activedirectory/move-adobject?view=windowsserver2019-ps)
 
-## Parsing Event Logs
+## Miscellaneous
 
-Use the `Get-WinEvent` command
+### Enable Remote Management
+
+```powershell
+Enable-NetFirewallRule -DisplayGroup "Windows Remote Management"
+```
+
+### Parsing Event Logs
+
+Use the `Get-WinEvent` cmdlet
 
   * Read more at the [PowerShell Docs](https://docs.microsoft.com/en-us/powershell/module/microsoft.powershell.diagnostics/get-winevent?view=powershell-7.1)

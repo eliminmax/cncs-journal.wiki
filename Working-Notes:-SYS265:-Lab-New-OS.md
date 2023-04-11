@@ -1,6 +1,6 @@
 Edited Guides:
 
-> ~~CentOS: Join AD DS~~ => [Linux: Join AD DS](./Linux%3A-Join-AD-DS)
+> ~~CentOS: Join AD DS~~ => [Linux: Join AD DS](./Linux%3A-Join-Active-Directory)
 >
 > * Updated the list of packages required, and a note about fixing [the error I ran into](#centos-8-active-directory-domain-join-issue)
 > * Added list of Ubuntu packages required
@@ -11,13 +11,13 @@ Not edited (beyond a slight formatting inconsistency), but relevant to the lab:
 
 # Working Notes
 
-This week, I'm writing my notes live, rather than after the rest of the lab work is done. I will be going back and adding to sections as things develop. I was working with the CentOS 8 system known as **ansible2-eli** (first used in [the Automation and Ansible lab](./SYS265-Lab-Automation-and-Ansible)) from the Windows Server system known as **mgmt01-eli**
+This week, I'm writing my notes live, rather than after the rest of the lab work is done. I will be going back and adding to sections as things develop. I was working with the CentOS 8 system known as **ansible2-eli** (first used in [the Automation and Ansible lab](./Working-Notes:-SYS265:-Lab-Automation-and-Ansible)) from the Windows Server system known as **mgmt01-eli**
 
 ## Issues changing static IP with `nmcli`
 
 There were a few issues I ran into surrounding the use of the `nmcli` command:
 
-* The first time I tried to update the static IP, I was working in an **SSH** session. This created a bit of a problem when I brought the connection down without thinking, and, instead of bringing it back up with the new address, as I did in [the `nmcli` instructions I had written previously](./Linux-Setup%3A-Hostname-and-Static-IP#networkmanager-with-nmcli), I brought it down, with the intention of bringing it back up in the next command, forgetting that I would be instantly disconnected.
+* The first time I tried to update the static IP, I was working in an **SSH** session. This created a bit of a problem when I brought the connection down without thinking, and, instead of bringing it back up with the new address, as I did in [the `nmcli` instructions I had written previously](./Linux%3a-Setup%3A-Hostname-and-Static-IP#networkmanager-with-nmcli), I brought it down, with the intention of bringing it back up in the next command, forgetting that I would be instantly disconnected.
 
 * After that, I switched over to the actual VM I was working with, and fixed it, sort of - instead of the address "10.0.5.234/24", I entered "10.0.5.243/24".
 
@@ -29,7 +29,7 @@ After fixing the IP address, and updating the Active Directory DNS records accor
 
 ## CentOS 8 Active Directory Domain Join issue
 %3A
-I tried to join **ansible2-eli** to the **eli.local** Active Directory domain, cross-referencing [my own previous Quick Guide](./CentOS%3A-Join-AD-DS) and [this article on Computing For Geeks](https://computingforgeeks.com/join-centos-rhel-system-to-active-directory-domain/) but I ran into the error "`Could not get kerebos ticket: KDC reply did not match expectations`". Thankfully, [this serverfault (StackExchange) answer](https://serverfault.com/a/1010379/622093) led me to a rediculously simple solution: instead of using the flag `--user=eli.minkoff-adm@eli.local`, I used the flag `--user=eli.minkoff-adm@ELI.LOCAL`. I updated the old quick guide with the longer package list from the Computing For Geeks article, and added a note about the error and its solution.
+I tried to join **ansible2-eli** to the **eli.local** Active Directory domain, cross-referencing [my own previous Quick Guide](./Linux%3A-Join-Active-Directory) and [this article on Computing For Geeks](https://computingforgeeks.com/join-centos-rhel-system-to-active-directory-domain/) but I ran into the error "`Could not get kerebos ticket: KDC reply did not match expectations`". Thankfully, [this serverfault (StackExchange) answer](https://serverfault.com/a/1010379/622093) led me to a rediculously simple solution: instead of using the flag `--user=eli.minkoff-adm@eli.local`, I used the flag `--user=eli.minkoff-adm@ELI.LOCAL`. I updated the old quick guide with the longer package list from the Computing For Geeks article, and added a note about the error and its solution.
 
 ## AD DS and Cockpit together, because I can
 

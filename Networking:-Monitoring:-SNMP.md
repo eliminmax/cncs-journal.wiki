@@ -15,7 +15,7 @@ To enable SNMP on a CentOS server, install the net-snmp-utils and net-snmp packa
 
 ## Windows Server (Via AD DS)
 
-To enable SNMP on a Windows server managed by AD DS, install the SNMP feature through **Server Manage**r, and (if needed) install the associated Remote Administration Feature (i.e. **SNMP-Tools**) on the appropriate server. If needed, enable remote management.
+To enable SNMP on a Windows server managed by AD DS, install the SNMP feature through **Server Manager**, and (if needed) install the associated Remote Administration Feature (i.e. **SNMP-Tools**) on the appropriate server. If needed, enable remote management.
 
 * Note: To install the Remote Administration Feature locally as a Domain Admin, I had to run Server Manager as Administrator
 

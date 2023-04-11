@@ -1,6 +1,7 @@
   * Active Directory
     * [DNS Setup](./Active-Directory%3A-DNS-Setup)
     * [Group Policy Objects](./Active-Directory%3A-Group-Policy-Objects)
+    * [Remoting](./Active-Directory%3A-Remoting)
     * [Shared Network Folder](./Active-Directory%3A-Shared-Network-Folder)
     * [Windows DHCP Server](./Active-Directory%3A-Windows-DHCP-Server)
   * Amazon EC2
@@ -101,7 +102,7 @@
     * SEC350
       * [Lab 2.1 Syslog Organization Reflection](./Working-Notes%3A-SEC350%3A-Lab-2.1-Syslog-Organization-Reflection)
       * [Lab 2.2 Graylog](./Working-Notes%3A-SEC350%3A-Lab-2.2-Graylog)
-      * [Lab 5.2   Windows Logging](./Working-Notes%3A-SEC350%3A-Lab-5.2---Windows-Logging)
+      * [Lab 5.2 Windows Logging](./Working-Notes%3A-SEC350%3A-Lab-5.2-Windows-Logging)
     * SEC440
       * [High Availability Project](./Working-Notes%3A-SEC440%3A-High-Availability-Project)
       * [Wireguard](./Working-Notes%3A-SEC440%3A-Wireguard)

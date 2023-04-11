@@ -4,10 +4,10 @@
 >
 > Edited Pages:
 >
-> [Linux Setup: Hostname and Static IP](./Linux%3A-setup%3A-Hostname-and-Static-IP)
+> [Linux Setup: Hostname and Static IP](./Linux%3A-Setup%3A-Hostname-and-Static-IP)
 > * Changed section titles for more accuracy
 >
-> ~~Linux: SSH~~ Renamed to [SSH](./SSH)
+> ~~Linux: SSH~~ Renamed to [SSH](./Utilities%3a-Remote-Access%3a-SSH)
 > 
 > [Linux: Sudoers](./Linux%3A-Sudoers)
 > * Added new section: [Specify Permissions](./Linux%3A-Sudoers#specify-permissions)

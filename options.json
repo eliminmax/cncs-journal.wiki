@@ -8,8 +8,10 @@
     "exclude": [
       "AD-DS:-Command-Line.md",
       "AD-DS:-DNS-Setup.md",
+      "AD-DS:-Enable-Remote-Management.md",
       "AD-DS:-Group-Policy-Objects.md",
       "AD-DS:-Map-Shared-Network-Folder-to-Drive.md",
+      "AD-DS:-Remote-Access-to-PowerShell-on-Windows-Server.md",
       "AD-DS:-Setting-up-a-Windows-DHCP-Server.md",
       "Amazon-EC2:-Access-Machines-Remotely-(RDP-and-SSH).md",
       "Cisco-Packet-Tracer-DHCP.md",
@@ -35,7 +37,8 @@
       "SNMP-on-various-systems.md",
       "SSH.md",
       "TLS-Certificate-Signing.md",
-      "Wireguard.md"
+      "Wireguard.md",
+      "Working-Notes:-SEC350:-Lab-5.2---Windows-Logging.md"
     ],
     "order": [
       "Home.md"

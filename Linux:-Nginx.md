@@ -24,7 +24,7 @@ package manager.
 
 ## Configure nginx to use HTTPS
 
-Once nginx is installed, and [you have a signed certificate](./TLS-Certificate-Signing), navigate to /etc/nginx/sites-available, then edit the configuration files to use TLS/SSL - the following example redirects all HTTP requests to HTTPS:
+Once nginx is installed, and [you have a signed certificate](./Networking%3A-Security%3A-TLS-Certificate-Signing), navigate to /etc/nginx/sites-available, then edit the configuration files to use TLS/SSL - the following example redirects all HTTP requests to HTTPS:
 
 ```nginx
 server {
