@@ -4,9 +4,9 @@
     * [Shared Network Folder](./Active-Directory%3A-Shared-Network-Folder)
     * [Windows DHCP Server](./Active-Directory%3A-Windows-DHCP-Server)
   * Amazon EC2
-    * [Access Machines Remotely (RDP and SSH)](./Amazon-EC2%3A-Access-Machines-Remotely-(RDP-and-SSH))
     * [Firewall Management](./Amazon-EC2%3A-Firewall-Management)
     * [Get Default Windows Password](./Amazon-EC2%3A-Get-Default-Windows-Password)
+    * [Remote Access](./Amazon-EC2%3A-Remote-Access)
   * Ansible
     * [Basic Usage](./Ansible%3A-Basic-Usage)
     * [Installation Methods](./Ansible%3A-Installation-Methods)
@@ -104,6 +104,7 @@
       * [Lab 5.2   Windows Logging](./Working-Notes%3A-SEC350%3A-Lab-5.2---Windows-Logging)
     * SEC440
       * [High Availability Project](./Working-Notes%3A-SEC440%3A-High-Availability-Project)
+      * [Wireguard](./Working-Notes%3A-SEC440%3A-Wireguard)
     * SYS255
       * [Week 1 Environment Setup Working Notes](./Working-Notes%3A-SYS255%3A-Week-1-Environment-Setup-Working-Notes)
       * [Week 2 Server 2019, ADDS and DNS Working Notes](./Working-Notes%3A-SYS255%3A-Week-2-Server-2019,-ADDS-and-DNS-Working-Notes)
