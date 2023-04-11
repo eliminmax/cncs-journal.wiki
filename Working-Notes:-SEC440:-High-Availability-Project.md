@@ -13,8 +13,10 @@ This is an overview of how to set it up.
 
 ## Mind map
 
-I wrote a "mind-map" in YAML, because it actually works better than a visual diagram for helping me understand what's going on. I'm hiding it in a `&lt;detail&gt;` block, because it's nearly 300 lines long.
-<details><summary>Click here to see it.</summary>
+I wrote a "mind-map" in YAML, because it actually works better than a visual diagram for helping me understand what's going on. I'm hiding it in a `<details>` block, because it's nearly 300 lines long.
+<details>
+<summary>Click here to see it.</summary>
+
 ```yaml
 ---
 hosts:
@@ -282,6 +284,7 @@ vrrp:
       network: "SEC440-01-OPT-eli.minkoff"
       address: "10.0.6.1"
 ```
+
 </details>
 
 ## Set Up
