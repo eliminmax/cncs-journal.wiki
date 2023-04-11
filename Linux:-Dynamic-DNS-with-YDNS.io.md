@@ -1,1 +1,1 @@
-The contents of this page have been moved to [Networking: Infrastructure: Dynamic DNS § YDNS (NOT RECOMMENDED)](./Networking%3a-Infrastructure%3a-Dynamic-DNS#ydns-not-recommended), though you should probably use [DuckDNS](./Networking%3a-Infrastructure%3a-Dynamic-DNS#duckdns) instead.
+The contents of this page have been moved to [Networking: Infrastructure: Dynamic DNS § YDNS (NOT RECOMMENDED)](./Networking%3A-Infrastructure%3A-Dynamic-DNS#ydns-not-recommended), though you should probably use [DuckDNS](./Networking%3A-Infrastructure%3A-Dynamic-DNS#duckdns) instead.

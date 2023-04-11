@@ -64,7 +64,7 @@ This creates the manifest file. To import it, run `Import-Module ./foo.psd1`. If
 
 Powershell will search specific directories for modules to import, so you don't need to specify the path to the file. The directories are specified with the `$Env:PSModulePath` environment variable. On Windows, they are separated by semicolons (`;`), but on Linux and macOS, they are separated by colons (`:`). It searches them in order.
 
-You can add directories in your Powershell profile, which is run at the start of every Powershell session, though I'd recommend checking that the directory is not already present first. See [Powershell: Configuration § $PROFILE](./Powershell%3a-Configuration#profile) for instructions on setting that up.
+You can add directories in your Powershell profile, which is run at the start of every Powershell session, though I'd recommend checking that the directory is not already present first. See [Powershell: Configuration § $PROFILE](./Powershell%3A-Configuration#profile) for instructions on setting that up.
 
 Once set up, you can add the following to your profile, to append a directory to the `$Env:PSModulePath` variable if it is not already included. Note that I am using the Linux/macOS path separator in this.
 ```powershell

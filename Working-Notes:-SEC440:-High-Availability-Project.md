@@ -294,19 +294,19 @@ Instructions for individual services are on their own pages, and selected config
 What you need to do to replicate my setup is as follows:
 
 1. Set up routers running VyOS, and assign their addresses
-  * see [Networking: Infrastructure: VyOS](./Networking%3a-Infrastructure%3a-VyOS)
+  * see [Networking: Infrastructure: VyOS](./Networking%3A-Infrastructure%3A-VyOS)
 
 2. Configure the VRRP service for VyOS with the `vrrp` settings in the YAML mind map
-  * see [Networking: Infrastructure: High Availability: VRRP § VyOS](./Networking%3a-Infrastructure%3a-High-Availability%3a-VRRP#vyos)
+  * see [Networking: Infrastructure: High Availability: VRRP § VyOS](./Networking%3A-Infrastructure%3A-High-Availability%3A-VRRP#vyos)
 
 3. Set up the networking stack and firewalls on each of the various servers
-  * see [Linux: Setup: Hostname and Static IP](./Linux%3a-Setup%3a-Hostname-and-Static-IP))
+  * see [Linux: Setup: Hostname and Static IP](./Linux%3A-Setup%3A-Hostname-and-Static-IP))
 
 4. Install Apache on web01 and web02
-  * see [Linux: CentOS: Installing Apache](./Linux%3a-CentOS%3a-Installing-Apache)
+  * see [Linux: CentOS: Installing Apache](./Linux%3A-CentOS%3A-Installing-Apache)
 
 5. Set up Galera cluster on u1, u2, and u3, and create the needed users and database rules with the SQL commands below:
-  * see [Networking: Infrastructure: Databases: MySQL and MariaDB § Galera Clustering](./Networking%3a-Infrastructure%3a-Databases%3a-MySQL-and-MariaDB#galera-clustering)
+  * see [Networking: Infrastructure: Databases: MySQL and MariaDB § Galera Clustering](./Networking%3A-Infrastructure%3A-Databases%3A-MySQL-and-MariaDB#galera-clustering)
 
 ```sql
 CREATE USER 'haproxy'@'10.0.6.10';
@@ -326,17 +326,17 @@ FLUSH PRIVILEGES;
 Note that all 4 passwords must be the same.
 
 6. Set up GlusterFS cluster on u1, u2, and u3
-  * see [Linux: GlusterFS § Setup](./Linux%3a-GlusterFS#setup)
+  * see [Linux: GlusterFS § Setup](./Linux%3A-GlusterFS#setup)
 
 7. Set up HAproxy on ha1 and ha2. For now, omit the line starting with `cookie` from the backend configuration, and omit it from the `server` lines
-  * see [Networking: Infrastructure: High Availability: HAProxy](./Networking%3a-Infrastructure%3a-High-Availability%3a-HAProxy)
+  * see [Networking: Infrastructure: High Availability: HAProxy](./Networking%3A-Infrastructure%3A-High-Availability%3A-HAProxy)
 
 8. Set up keepalived on ha1 and ha2
-  * see [Networking: Infrastructure: High Availability: VRRP § keepalived](./Networking%3a-Infrastructure%3a-High-Availability%3a-VRRP#keepalived)
+  * see [Networking: Infrastructure: High Availability: VRRP § keepalived](./Networking%3A-Infrastructure%3A-High-Availability%3A-VRRP#keepalived)
   * I heavily based the keepalived.conf files on those from [this tutorial on kifarunix.com](https://kifarunix.com/configure-highly-available-haproxy-with-keepalived-on-ubuntu/).
 
 9. Set up port forwarding from the WAN-VRRP address to the LB_VIP address on the vyos systems
-  * see [Networking: Infrastructure: VyOS § Port Forwarding](./Networking%3a-Infrastructure%3a-VyOS#port-forwarding)
+  * see [Networking: Infrastructure: VyOS § Port Forwarding](./Networking%3A-Infrastructure%3A-VyOS#port-forwarding)
 
 10. Mount the GlusterFS volume created in step 6 to the mountpoint `/var/www/html/nextcloud` on both web01 and web02.
 

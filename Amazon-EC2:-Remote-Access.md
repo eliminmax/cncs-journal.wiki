@@ -33,7 +33,7 @@ It is a fragile mess that I hacked together without a clear understanding of wha
 
 #### Method 2 (recommended):
 
-0. Set up Dynamic DNS with DuckDNS (see [Networking: Infrastructure: Dynamic DNS](./Networking%3a-Infrastructure%3a-Dynamic-DNS))
+0. Set up Dynamic DNS with DuckDNS (see [Networking: Infrastructure: Dynamic DNS](./Networking%3A-Infrastructure%3A-Dynamic-DNS))
 
 1. Edit or create user-specific ssh config (located at **'~/.ssh/config'** on Linux, and **'%userprofile%\.ssh.\config** on Windows), adding the following:
 

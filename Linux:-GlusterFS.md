@@ -13,7 +13,7 @@ GlusterFS is a distributed filesystem, which allows you to split a volume across
 
 ## Setup
 
-For the sake of this example, I'm going to explain how to re-create my setup from my [Redundancy/High Availability project](./Working-Notes%3a-SEC440%3a-High-Availability-Project). That means I'm working with 3 nodes, all running Ubuntu 22.04, They are as follows:
+For the sake of this example, I'm going to explain how to re-create my setup from my [Redundancy/High Availability project](./Working-Notes%3A-SEC440%3A-High-Availability-Project). That means I'm working with 3 nodes, all running Ubuntu 22.04, They are as follows:
 
 hostname | ip address
 ---------|------------

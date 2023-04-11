@@ -28,7 +28,7 @@ I maintain it from 2 systems (`array-ctrl`, a System76 laptop running Pop!_OS 22
 My approach to formatting pages on this wiki has evolved over time, and I am working on restructuring older pages to fit my modern structure. Many pages are excluded from the sidebar, and contain only a line like the following:
 
 ```markdown
-The contents of this page have been moved to [Penetration Testing: NMap](./Penetration-Testing%3a-NMap).
+The contents of this page have been moved to [Penetration Testing: NMap](./Penetration-Testing%3A-NMap).
 ```
 
 That is because GitHub wikis do not, to my knowledge, support redirects, and the names are inconsistent with the current structure of this wiki

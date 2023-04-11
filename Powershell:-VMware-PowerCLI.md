@@ -14,7 +14,7 @@
 
 ## Overview
 
-PowerCLI is a Powershell module used to manage VMware ESXi and VCenter servers. To start, [install it](./Powershell%3a-Useful-Snippets#install-module), then run the following to configure it:
+PowerCLI is a Powershell module used to manage VMware ESXi and VCenter servers. To start, [install it](./Powershell%3A-Useful-Snippets#install-module), then run the following to configure it:
 
 ```powershell
 Set-PowerCLIConfiguration -InvalidCertificateAction Ignore -ParticipateInCeip $False

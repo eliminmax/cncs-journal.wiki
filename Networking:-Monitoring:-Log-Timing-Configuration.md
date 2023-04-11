@@ -6,7 +6,7 @@
 
 #### Send Logs to Remote Logging Server
 
-[Documented in Linux: Save Logs Remotely](Linux%3a-Save-Logs-Remotely)
+[Documented in Linux: Save Logs Remotely](./Linux%3A-Save-Logs-Remotely)
 
 #### Make logs include UTC timestamp
 

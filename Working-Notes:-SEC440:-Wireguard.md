@@ -15,17 +15,17 @@
 
 I have a handful of existing pages that are relevant to this lab, most of which I added to or otherwise improved while working on this lab:
 
-* [Amazon EC2: Firewall Management](./Amazon-EC2%3a-Firewall-Management.md)
-* [Amazon EC2: Remote Access](./Amazon-EC2%3a-Remote-Access)
-* [Linux: Change Account Username](./Linux%3a-Change-Account-Username)
-* [Networking: Infrastructure: Dynamic DNS](./Networking%3a-Infrastructure%3a-Dynamic-DNS)
+* [Amazon EC2: Firewall Management](./Amazon-EC2%3A-Firewall-Management
+* [Amazon EC2: Remote Access](./Amazon-EC2%3A-Remote-Access)
+* [Linux: Change Account Username](./Linux%3A-Change-Account-Username)
+* [Networking: Infrastructure: Dynamic DNS](./Networking%3A-Infrastructure%3A-Dynamic-DNS)
 
-Additionally, I had [this page about Wireguard](./Networking%3a-Infrastructure%3a-VPNs%3a-Wireguard), but it only had info about the incredibly specific use case of connecting from a Windows 10 system to a VyOS system, not any of the far more common setups.
+Additionally, I had [this page about Wireguard](./Networking%3A-Infrastructure%3A-VPNs%3A-Wireguard), but it only had info about the incredibly specific use case of connecting from a Windows 10 system to a VyOS system, not any of the far more common setups.
 I have added quite a lot to it while working on this lab.
 
 ### SYS-265 AWS Lab
 
-All but one of the existing documents were originally created for [this SYS-265 Lab from 2 years ago](./Working-Notes%3a-SYS265%3a-Amazon-EC2-Lab.md). Because of this, I decided to review my notes for that lab, and I was surprised at how much of my modern workflow can be traced back to it.
+All but one of the existing documents were originally created for [this SYS-265 Lab from 2 years ago](./Working-Notes%3A-SYS265%3A-Amazon-EC2-Lab. Because of this, I decided to review my notes for that lab, and I was surprised at how much of my modern workflow can be traced back to it.
 
 In my notes for that lab, I specifically mentioned the creation of what would become the **Linux: Change Account Username** page because the RHEL EC2 instances came with a default user with a name I did not like, and I wanted to rename it to `eliminmax`. This is now something I do on any linux system I am given control over, e.g. with the `champuser` accounts on the class VMs.
 

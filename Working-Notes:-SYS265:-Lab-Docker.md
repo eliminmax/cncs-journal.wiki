@@ -1,9 +1,9 @@
 # SYS 265 Lab: Docker
 
 **New Pages:**
-> [Ubuntu: Useful Docker Commands](Linux%3A-Docker%3A-Useful-Commands)
+> [Ubuntu: Useful Docker Commands](./Linux%3A-Docker%3A-Useful-Commands)
 >
-> [Linux: Sudoers](Linux%3A-Sudoers)
+> [Linux: Sudoers](./Linux%3A-Sudoers)
 >
 > **Edited:**
 > Renamed several files to have a more consistent naming scheme
@@ -11,7 +11,7 @@
 > ~~CentOS~~Linux Setup: Hostname and Static IP
 > * Renamed file
 > * Misc. formatting changes
-> * Added [Ubuntu static IP instructions](Linux-Setup%3A-Hostname-and-Static-IP#ubuntu)
+> * Added [Ubuntu static IP instructions](./Linux-Setup%3A-Hostname-and-Static-IP#ubuntu)
 >   * Includes instructions for using netplan, and instructions for using NetworkManager (via the `nmcli` command)
 
 ## Working Notes

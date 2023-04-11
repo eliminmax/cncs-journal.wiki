@@ -13,7 +13,7 @@ While designed for use by routers, there is no reason it can't be used for other
 
 ## VyOS
 
-Setup on VyOS is simple. All you need to do is [enter configuration mode](./Networking%3a-Infrastructure%3a-VyOS#entering-configuration-mode), run the configuration commands listed below, then [commit and save the changes](/Networking%3a-Infrastructure%3a-VyOS#save-configuration-changes).
+Setup on VyOS is simple. All you need to do is [enter configuration mode](./Networking%3A-Infrastructure%3A-VyOS#entering-configuration-mode), run the configuration commands listed below, then [commit and save the changes](/Networking%3A-Infrastructure%3A-VyOS#save-configuration-changes).
 
 For the sake of example, I'm assuming `router0` and `router1` are both fully configured, with the following interfaces and addresses:
 
@@ -49,9 +49,9 @@ On router1, the commands are nearly identical, except set the `priority` to 100 
 
 ## keepalived
 
-This is an implementation of VRRP designed for non-router systems, often used alongside [HAProxy](./Networking%3a-Infrastructure%3a-High-Availability%3a-HAProxy).
+This is an implementation of VRRP designed for non-router systems, often used alongside [HAProxy](./Networking%3A-Infrastructure%3A-High-Availability%3A-HAProxy).
 
-In my [Redundancy/High Availability project](./Working-Notes%3a-SEC-440%3a-High-Availability-Project), I adapted [this tutorial](https://kifarunix.com/configure-highly-available-haproxy-with-keepalived-on-ubuntu-20-04/)'s configuration of HAProxy+keepalived.
+In my [Redundancy/High Availability project](./Working-Notes%3A-SEC440%3A-High-Availability-Project), I adapted [this tutorial](https://kifarunix.com/configure-highly-available-haproxy-with-keepalived-on-ubuntu-20-04/)'s configuration of HAProxy+keepalived.
 
 The most notable part of the configuration file was that it included a command used to ensure that HAProxy was still running.
 

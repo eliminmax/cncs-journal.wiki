@@ -1,9 +1,9 @@
-## SYS255: Week 2 - Windows Server 2019, AD DS, and DNS
+# SYS255: Week 2 - Windows Server 2019, AD DS, and DNS
 
 > **NEW PAGES:**
 >
-> * [Configuring Windows Server 2019](Windows%3A-Server%3A-Hostname-and-Static-IP)
-> * [AD DS Setup](AD-DS%3A-DNS-Setup)
+> * [Configuring Windows Server 2019](./Windows%3A-Server%3A-Hostname-and-Static-IP)
+> * [AD DS Setup](./AD-DS%3A-DNS-Setup)
 
 ## Working Notes
 

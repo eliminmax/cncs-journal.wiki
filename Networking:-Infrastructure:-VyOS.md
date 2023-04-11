@@ -80,7 +80,7 @@ set system syslog host <address> port <port>
 
 For a list of keywords to use, see [The VyOS Docs](https://docs.vyos.io/en/latest/configuration/system/syslog.html#facilities)
 
-**For example:** send kernel debug logs to a [Gralyog](Graylog) listener on 10.0.22.32 port 1514:
+**For example:** send kernel debug logs to a [Gralyog](./Graylog) listener on 10.0.22.32 port 1514:
 
 ```
 set system syslog host 10.0.222.32 facility kern level debug
@@ -90,7 +90,7 @@ set system syslog host 10.0.22.32 port 1514
 
 ### Routing
 
-> VyOS does its own thing that's different enough from other Linux systems to justify a section in the general [Linux: Setup: Hostname and Static IP](Linux%3a-Setup%3a-Hostname-and-Static-IP) page. 
+> VyOS does its own thing that's different enough from other Linux systems to justify a section in the general [Linux: Setup: Hostname and Static IP](./Linux%3A-Setup%3A-Hostname-and-Static-IP) page. 
 > ~~(I am not only writing this because I am supposed to have a single dedicated VyOS page on this wiki.)~~
 **For this example, I am using the interface eth0 connected to WAN, with the static IP address 203.0.113.5/24, and the default gateway 203.0.113.1, and Cloudflare's 1.1.1.1 DNS servers; and the interface eth1 connected to LAN, with the static IP address 10.10.40.1/24**
 

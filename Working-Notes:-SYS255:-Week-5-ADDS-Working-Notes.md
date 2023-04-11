@@ -1,8 +1,8 @@
 # SYS255 Week 5 - AD DS Working Notes
 
-> [AD-DS-and-DNS-Setup](AD-DS%3A-DNS-Setup) | not new, but edited and expanded upon.
+> [AD-DS-and-DNS-Setup](./AD-DS%3A-DNS-Setup) | not new, but edited and expanded upon.
 >
-> [AD DS: Group Policy Objects](AD-DS%3A-Group-Policy-Objects)
+> [AD DS: Group Policy Objects](./AD-DS%3A-Group-Policy-Objects)
 
 ## Working Notes
 
@@ -14,6 +14,6 @@ Not much to say about this week. The lab was rather straightforward, with the on
 
 * I will review my notes extensively, and pay particularly close attention to whatever tripped me up last time.
 
-* I will be sure not to stay up late rereading my favorite webcomics on my phone, as I do almost every night, on the night before the assessment, as the sleep deprivation that causes led to several easily avoided mistakes. ([See my Week 2 Working Notes](Week-2-Server-2019,-ADDS-and-DNS-Working-Notes))
+* I will be sure not to stay up late rereading my favorite webcomics on my phone, as I do almost every night, on the night before the assessment, as the sleep deprivation that causes led to several easily avoided mistakes. ([See my Week 2 Working Notes](./Week-2-Server-2019,-ADDS-and-DNS-Working-Notes))
 
 * I will review all previous lab instructions, to see if there is anything important to know that did not make it into my working notes. (Things specific to the classroom vSphere setup were mostly left out, so that's one thing to keep in mind).

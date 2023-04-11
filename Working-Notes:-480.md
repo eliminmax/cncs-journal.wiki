@@ -24,15 +24,15 @@ Rather than Xubuntu, I installed Debian with the XFCE environment. I then modifi
 
 ### New Pages
 
-* [IPMI: Install An OS](./IPMI%3a-Install-An-OS)
-* [ESXi: Installation](./ESXi%3a-Installation)
-* [ESXi: WebUI](./ESXi%3a-WebUI)
+* [IPMI: Install An OS](./IPMI%3A-Install-An-OS)
+* [ESXi: Installation](./ESXi%3A-Installation)
+* [ESXi: WebUI](./ESXi%3A-WebUI)
 
 ## Milestone 2
 
 ### New Pages
 
-* [Powershell: Active Directory Administration](./Powershell%3a-Active-Directory-Administration) (Sort of - I took an older page, migrated it to the new location, heavily adjusted its formatting, and added the sections about DHCP and user creation.
+* [Powershell: Active Directory Administration](./Powershell%3A-Active-Directory-Administration) (Sort of - I took an older page, migrated it to the new location, heavily adjusted its formatting, and added the sections about DHCP and user creation.
 
 ## Milestone 3
 

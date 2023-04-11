@@ -173,7 +173,7 @@ The appropriate values can be determined as followed:
 
 ##### Example: Installing PowerShell on Debian Bullseye
 
-Adapted from [Powershell: Installation § Debian 11 (Bullseye)](./Powershell-Installation#debian-11-bullseye)
+Adapted from [Powershell: Installation § Debian 11 (Bullseye)](./Powershell%3A-Installation#debian-11-bullseye)
 
 ```sh
 # ensure that curl and gpg commands are installed

@@ -4,13 +4,13 @@
 >
 > [Making Linux Your Own: Change Account Username](./Linux%3A-Change-Account-Username)
 >
-> [Amazon EC2: Access Machines Remotely](./Amazon-AWS%3A-EC2%3A-Access-Machines-Remotely-(RDP-and-SSH))
+> [Amazon EC2: Access Machines Remotely](./Amazon-EC2%3A-Remote-Access)
 >
-> [Amazon EC2: Firewall Management](./Amazon-AWS%3A-EC2%3A-Firewall-Management)
+> [Amazon EC2: Firewall Management](./Amazon-EC2%3A-Firewall-Management)
 >
-> [Amazon EC2: Get Default Windows Password](./Amazon-AWS%3A-EC2%3A-Get-Default-Windows-Password)
+> [Amazon EC2: Get Default Windows Password](./Amazon-EC2%3A-Get-Default-Windows-Password)
 >
-> **Added after submitting lab, because I felt like it and couldn't sleep:** [Amazon EC2: Dynamic DNS with YDNS.io](./Amazon-AWS%3A-EC2%3A-Dynamic-DNS-with-YDNS.io)
+> **Added after submitting lab, because I felt like it and couldn't sleep:** [Amazon EC2: Dynamic DNS with YDNS.io](./Networking%3A-Infrastructure%3A-Dynamic-DNS)
 
 ## Working Notes
 

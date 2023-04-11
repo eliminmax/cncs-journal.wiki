@@ -142,7 +142,7 @@ Navigate to the **System > Inputs** menu, and, in the **Select Input** Syslog UD
 
 On the rsyslog client - that is, the server which sends its log messages to Graylog, add or change the rules to point to the address and port configured in Step 4, then restart the rsyslog service.
 
-**Example - modify the Log Client set up in [Linux: Save Logs Remotely](Linux%3a-Save-Logs-Remotely#setup-on-log-client)**
+**Example - modify the Log Client set up in [Linux: Save Logs Remotely](./Linux%3A-Save-Logs-Remotely#setup-on-log-client)**
 Assuming the rsyslog input is running on port 1514, edit /etc/rsyslog.d/send-to-log-server.conf, so that it reads as follows:
 ```
 user.notice @10.0.4.12:1514
