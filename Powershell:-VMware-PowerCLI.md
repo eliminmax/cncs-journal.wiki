@@ -9,6 +9,7 @@
   * [Create Snapshot](#create-snapshot)
   * [Create Linked Clone From Snapshot](#create-linked-clone-from-snapshot)
   * [Create a Virtual Network](#create-a-virtual-network)
+  * [Create a Fresh VM with an OS Installer ISO](#create-a-fresh-vm-with-an-os-installer-iso)
 
 <!-- vim-markdown-toc -->
 
@@ -65,3 +66,57 @@ $NetworkName = 'Foonet'
 $vswitch = New-VirtualSwitch -Name $NetworkName -VMHost '192.0.2.127'
 $vportgrp = New-VirtualPortGroup -Name $NetworkName -VirtualSwitch $vswitch
 ```
+
+### Create a Fresh VM with an OS Installer ISO
+
+To start with, you'll want to know a few things about the VM, including the guest OS identifier PowerCLI uses.
+
+Per [this answer on VMware's VMTN Comminities](https://communities.vmware.com/t5/VMware-PowerCLI-Discussions/How-to-get-all-VirtualMachineGuestOsIdentifier-over-PowerCLI/m-p/1397692/highlight/true#M45696), you can get a list of all valid values for this with the following:
+
+```powershell
+[VMware.Vim.VirtualMachineGuestOsIdentifier].GetEnumValues()
+```
+
+Note that this list is *long* - on my setup, it has 195 entries, though I suspect that varies depending on the exact version of PowerCLI. I'd recommend piping the above command into `Select-String` to filter down to what you actually want - e. g. for an Ubuntu guest, I might run the following:
+
+```powershell
+[VMware.Vim.VirtualMachineGuestOsIdentifier].GetEnumValues() | Select-String 'ubuntu'
+```
+
+If you are installing from an ISO file on the datastore, you will also want the path to the ISO file in question.
+
+The way I found that was a bit convoluted, and as someone used to the Unix-like approach to file-systems, I found it surprising. For context, I knew that within my environment, I stored ISO files in a directory called `isos` on `datastore2`, and that the ISO file I wanted was the only one in the directory with `ubuntu` at the start of its name. With that knowledge, I got the path to an ISO file with the following:
+
+```powershell
+$ds2 = Get-Datastore -Name 'datastore2'
+$ISO = (Get-ChildItem ($ds2.DatastoreBrowserPath) | Where-Object {$_.Name -eq 'isos'} | Get-ChildItem | Where-Object {$_.Name.StartsWith('ubuntu')})
+```
+
+With that knowledge, and those variables defined, you can then use the following, changing the values as appropriate:
+
+```powershell
+$NewVMParams = @{
+  'Name' = 'ubuntu.22.04.server.base'
+  'VMHost' = '192.168.7.13'
+  'Datastore' = 'datastore1'
+  'DiskGB' = 24
+  'DiskStorageFormat' = 'Thin'
+  'MemoryGB' = '3'
+  'GuestId' = 'ubuntu64Guest'
+  'HardwareVersion' = 'vmx-17'
+  'NumCpu' = 2
+}
+$VM = New-VM @NewVMParams
+
+$NewCDDriveParams = @{
+  'VM' = $VM
+  'IsoPath' = $ISO.DatastoreFullPath
+  'StartConnected' = $true
+}
+New-CDDrive @NewCDDriveParams
+New-NetworkAdapter -NetworkName '480-WAN' -VM $VM
+Start-Sleep 10s
+Start-VM -VM $VM
+```
+
+Note that the above snipped was based on [this serverfault question](https://serverfault.com/q/891430), replacing the deprecated `Version` field with `HardwareVersion`, which is its more modern counterpart, and changing the field values to those I actually used for my class lab. I also replaced `Sleep` with `Start-Sleep`, as the former is an alias and I'd rather use the full form in a script or in documentation and notes. I also omitted the `Notes` parameter fo the New-VM command
