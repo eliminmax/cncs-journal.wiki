@@ -10,8 +10,9 @@
     * [Remote Access](./Amazon-EC2%3A-Remote-Access)
   * Ansible
     * [Basic Usage](./Ansible%3A-Basic-Usage)
+    * Collections
+      * [VyOS](./Ansible%3A-Collections%3A-VyOS)
     * [Installation Methods](./Ansible%3A-Installation-Methods)
-    * [VyOS](./Ansible%3A-VyOS)
   * IPMI
     * [Install An OS](./IPMI%3A-Install-An-OS)
   * Linux
