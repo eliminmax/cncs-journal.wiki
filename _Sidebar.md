@@ -100,6 +100,7 @@
       * [Week 4](./Working-Notes%3A-SEC335%3A-Week-4)
       * [Week 5](./Working-Notes%3A-SEC335%3A-Week-5)
       * [Week 8](./Working-Notes%3A-SEC335%3A-Week-8)
+      * [Week 9](./Working-Notes%3A-SEC335%3A-Week-9)
     * SEC350
       * [Lab 2.1 Syslog Organization Reflection](./Working-Notes%3A-SEC350%3A-Lab-2.1-Syslog-Organization-Reflection)
       * [Lab 2.2 Graylog](./Working-Notes%3A-SEC350%3A-Lab-2.2-Graylog)
