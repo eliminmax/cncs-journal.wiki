@@ -112,7 +112,7 @@ Note that in this example, it might be better to install VSCodium, which is buil
 
 #### Manually Adding a Repository
 
-If at all possible, I would recommend using [`extrepo`](#extrepo), as explained above. If extrepo does not include the repository, **and you trust the repository's administrator/s**, you can add it manually. Typically, the administrator/s of the repository will have instructions available online, but, in my experience, they will typically recommend the use of tools like `apt-key`, or manually adding the key to **/etc/apt/trusted.gpg.d**, which has the same security implications and should be considered bad practice. In such cases would recommend referring to the instructions, but not following them directly. The good news is that this seems to be changing - of the 4 repositories I looked at while writing this section, 2 of them instructed users to save the keys to **/usr/share/keyrings** instead. That is an improvement, but it's still not good practice to do that either, as paths in **/usr** (other than **/usr/local**) should be used for system packages exclusively.
+If at all possible, I would recommend using [`extrepo`](#extrepo), as explained above. If extrepo does not include the repository, **and you trust the repository's administrator/s**, you can add it manually. Typically, the administrator/s of the repository will have instructions available online, but, in my experience, they will typically recommend the use of tools like `apt-key`, or manually adding the key to `/etc/apt/trusted.gpg.d`, which has the same security implications and should be considered bad practice. In such cases would recommend referring to the instructions, but not following them directly. The good news is that this seems to be changing - of the 4 repositories I looked at while writing this section, 2 of them instructed users to save the keys to `/usr/share/keyrings` instead. That is an improvement, but it's still not good practice to do that either, as paths in `/usr` (other than `/usr/local`) should be used for system packages exclusively.
 
 There are 3 steps to adding a repository manually: 
 
@@ -125,8 +125,10 @@ There are 3 steps to adding a repository manually:
 Create a directory to store the key/s in if it doesn't yet exist, with permission mode 755:
 
 ```sh
-install -dm755 /usr/local/share/keyrings
+install -dm755 /etc/apt/keyrings
 ```
+
+*Note:* a previous version of this page used `/usr/local/share/keyrings`, which I though made sense as `/usr/local/share` is the equivalent of `/usr/share` that is expected to be managed by the local admin, as I alluded to above. It turns out the man page for Debian Bookworm, which is the testing release at time of writing, specifically recommends using `/etc/apt/keyrings` for that purpose, so I've updated this page to reflect that.
 
 Determine the key to add. For example, the [PowerShell installation instructions for Debian 11](https://learn.microsoft.com/en-us/powershell/scripting/install/install-debian?view=powershell-7.3#installation-on-debian-11-via-package-repository) contains the following command:
 
@@ -137,7 +139,7 @@ curl https://packages.microsoft.com/keys/microsoft.asc | sudo apt-key add -
 
 I do not recommend running that command - instead, what I'd run is the following:
 ```sh
-curl https://packages.microsoft.com/keys/microsoft.asc | gpg --dearmor --output /usr/local/share/keyrings/microsoft-apt-repo.gpg
+curl https://packages.microsoft.com/keys/microsoft.asc | gpg --dearmor --output /etc/apt/keyrings/microsoft-apt-repo.gpg
 ```
 Change the URL and `--output` path as appropriate. If the URL ends with "`.gpg`", you don't need to `--dearmor` it, and should instead just delete `| gpg --dearmor `, to pass the `--output` argument straight to `curl`.
 
@@ -180,14 +182,14 @@ Adapted from [Powershell: Installation § Debian 11 (Bullseye)](./Powershell%3A-
 if ! which curl gpg >/dev/null; then apt update && apt install -y curl gnupg; fi
 
 # ensure that the keyring directory exists
-test -d /usr/local/share/keyrings || install -dm755 /usr/local/share/keyrings
+test -d /etc/apt/keyrings || install -dm755 /etc/apt/keyrings
 
 # download the GPG signing key
-curl https://packages.microsoft.com/keys/microsoft.asc | gpg --dearmor --output /usr/local/share/keyrings/microsoft-apt-repo.gpg
+curl https://packages.microsoft.com/keys/microsoft.asc | gpg --dearmor --output /etc/apt/keyrings/microsoft-apt-repo.gpg
 
 # use the .list format
 cat >/etc/apt/sources.list.d/microsoft-apt-repo.list <<EOF
-deb [arch=amd64 signed-by=/usr/local/share/keyrings/microsoft-apt-repo.gpg] https://packages.microsoft.com/repos/microsoft-debian-bullseye-prod bullseye main
+deb [arch=amd64 signed-by=/etc/apt/keyrings/microsoft-apt-repo.gpg] https://packages.microsoft.com/repos/microsoft-debian-bullseye-prod bullseye main
 EOF
 
 # update apt cache to add the new repo contents
