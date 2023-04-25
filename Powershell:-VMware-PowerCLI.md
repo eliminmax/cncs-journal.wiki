@@ -101,7 +101,7 @@ $NewVMParams = @{
   'Datastore' = 'datastore1'
   'DiskGB' = 24
   'DiskStorageFormat' = 'Thin'
-  'MemoryGB' = '3'
+  'MemoryGB' = 3
   'GuestId' = 'ubuntu64Guest'
   'HardwareVersion' = 'vmx-17'
   'NumCpu' = 2
@@ -119,7 +119,7 @@ Start-Sleep 10s
 Start-VM -VM $VM
 ```
 
-Note that the above snipped was based on [this serverfault question](https://serverfault.com/q/891430), replacing the deprecated `Version` field with `HardwareVersion`, which is its more modern counterpart, and changing the field values to those I actually used for my class lab. I also replaced `Sleep` with `Start-Sleep`, as the former is an alias and I'd rather use the full form in a script or in documentation and notes. I also omitted the `Notes` parameter for the `New-VM` cmdlet.
+Note that the above snippet was based on [this serverfault question](https://serverfault.com/q/891430), replacing the deprecated `Version` field with `HardwareVersion`, which is its more modern counterpart, and changing the field values to those I actually used for my class lab. I also replaced `Sleep` with `Start-Sleep`, as the former is an alias and I'd rather use the full form in a script or in documentation and notes. I also omitted the `Notes` parameter for the `New-VM` cmdlet.
 
 Once the OS was installed, I shut off the VM and removed the ISO using the following 2 cmdlets:
 
