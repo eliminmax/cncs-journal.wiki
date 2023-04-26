@@ -93,6 +93,7 @@
       * [Time](./Windows%3A-Server%3A-Time)
     * Windows 10
       * [IPv4 Settings](./Windows%3A-Windows-10%3A-IPv4-Settings)
+    * [Windows Admin Center](./Windows%3A-Windows-Admin-Center)
   * Working Notes
     * [480](./Working-Notes%3A-480)
     * [SEC335](./Working-Notes%3A-SEC335)
