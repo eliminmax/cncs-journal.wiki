@@ -57,6 +57,8 @@
       * [Log Timing Configuration](./Networking%3A-Monitoring%3A-Log-Timing-Configuration)
       * [SNMP](./Networking%3A-Monitoring%3A-SNMP)
     * Security
+      * Authorization
+        * [OAuth](./Networking%3A-Security%3A-Authorization%3A-OAuth)
       * [TLS Certificate Signing](./Networking%3A-Security%3A-TLS-Certificate-Signing)
   * Penetration Testing
     * [DNS Enumeration](./Penetration-Testing%3A-DNS-Enumeration)
@@ -106,6 +108,7 @@
       * [Lab 2.2 Graylog](./Working-Notes%3A-SEC350%3A-Lab-2.2-Graylog)
       * [Lab 5.2 Windows Logging](./Working-Notes%3A-SEC350%3A-Lab-5.2-Windows-Logging)
     * SEC440
+      * [Federated Identity](./Working-Notes%3A-SEC440%3A-Federated-Identity)
       * [High Availability Project](./Working-Notes%3A-SEC440%3A-High-Availability-Project)
       * [Wireguard](./Working-Notes%3A-SEC440%3A-Wireguard)
     * SYS255
