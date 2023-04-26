@@ -20,14 +20,13 @@
 ## Install and Configure Domain Controller and DNS Server
 
 ```powershell
-# Install Domain Configure functionality
 Install-WindowsFeature AD-Domain-Services -IncludeManagementTools
 ```
 
 ### Set up AD DS Forest
 
 ```powershell
-Install-ADDSForest -DomainName for.example
+Install-ADDSForest -DomainName 'for.example'
 ```
 
 ### Add DNS Records
@@ -35,13 +34,13 @@ Install-ADDSForest -DomainName for.example
 ```powershell
 
 # Create lookup zone
-Add-DnsServerPrimaryZone -NetworkID "192.0.2.0/24" -ReplicationScope "Domain"
+Add-DnsServerPrimaryZone -NetworkID '192.0.2.0/24' -ReplicationScope 'Domain'
 
 # Add A record and associated PTR
-Add-DnsServerResourceRecordA -Name "host" -ZoneName "for.example" -IPv4Address "192.0.2.201" -CreatePtr
+Add-DnsServerResourceRecordA -Name 'host' -ZoneName 'for.example' -IPv4Address '192.0.2.201' -CreatePtr
 
 # Add PTR Record
-Add-DnsServerResourceRecordPTR -Name "12" -ZoneName "1.0.192.in-addr.arpa." -PtrDomainName "gateway"
+Add-DnsServerResourceRecordPTR -Name '12' -ZoneName '1.0.192.in-addr.arpa.' -PtrDomainName 'gateway'
 ```
 
 ### Print DNS Records
@@ -67,19 +66,19 @@ Add-DHCPServerv4Scope -Name 'for.example DHCP scope' -StartRange 192.0.2.50 -End
 
 ### Create an Organizational Unit
 
-Use the `New-ADOrganizationalUnit` cmdlet: `New-ADOrganizationalUnit -Name "Example OU" -Path "DC=for,DC=example"`
+Use the `New-ADOrganizationalUnit` cmdlet: `New-ADOrganizationalUnit -Name 'Example OU' -Path 'DC=for,DC=example'`
 
    * Read more at the [PowerShell Docs](https://docs.microsoft.com/en-us/powershell/module/activedirectory/new-adorganizationalunit?view=windowsserver2019-ps)
 
 ### Delete an Organizational Unit
 
-Use the `Remove-ADOrganizationalUnit` cmdlet: `Remove-ADOrganizationalUnit -Identity "OU=Example OU,DC=for,DC=example"`
+Use the `Remove-ADOrganizationalUnit` cmdlet: `Remove-ADOrganizationalUnit -Identity 'OU=Example OU,DC=for,DC=example'`
 
    * Read more at the [PowerShell Docs](https://docs.microsoft.com/en-us/powershell/module/activedirectory/remove-adorganizationalunit?view=windowsserver2019-ps)
 
 ### Move an Object into an Organizational Unit
 
-Use the `Move-ADObject` cmdlet: `Move-ADObject -Identity "CN=Example User,CN=Users,DC=for,DC=example"`
+Use the `Move-ADObject` cmdlet: `Move-ADObject -Identity 'CN=Example User,CN=Users,DC=for,DC=example'`
 
    * Read more at the [PowerShell Docs](https://docs.microsoft.com/en-us/powershell/module/activedirectory/move-adobject?view=windowsserver2019-ps)
 
@@ -88,7 +87,7 @@ Use the `Move-ADObject` cmdlet: `Move-ADObject -Identity "CN=Example User,CN=Use
 ### Enable Remote Management
 
 ```powershell
-Enable-NetFirewallRule -DisplayGroup "Windows Remote Management"
+Enable-NetFirewallRule -DisplayGroup 'Windows Remote Management'
 ```
 
 ### Parsing Event Logs
