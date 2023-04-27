@@ -52,7 +52,7 @@ done
 *I've replaced the 9-12 character passwords with 12 full-block characters. I'm writing this page in Neovim, and the way that I did that was typing the following in normal mode: `12i<ctrl+k>FB<esc>`.
 In insert mode, entering `ctrl+k` followed by 2 characters inserts another character that might not be easily typed. The available combinations can be listed with `:digraphs`. I recently learned about that and think it's neat, and useful to redact the passwords in case any classmates hope to get the answer off of my wiki.*
 
-As for the use of `cewl`, `rsmangker`, `hydra` itself, I already have those notes from last semester. I did, however, adjust the formatting and rename the file they are stored in, and add a bit to the section on `hydra`. The notes can be found at [Penetration Testing: Password Guessing and Cracking § Password Guessing](./Penetration-Testing%3A-Password-Guessing-and-Cracking#password-guessing)
+As for the use of `cewl`, `rsmangler`, `hydra` itself, I already have those notes from last semester. I did, however, adjust the formatting and rename the file they are stored in, and add a bit to the section on `hydra`. The notes can be found at [Penetration Testing: Password Guessing and Cracking § Password Guessing](./Penetration-Testing%3A-Password-Guessing-and-Cracking#password-guessing)
 
 ### Assignment 5.1
 
