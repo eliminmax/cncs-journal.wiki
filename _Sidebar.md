@@ -66,6 +66,7 @@
     * [Passive Recon](./Penetration-Testing%3A-Passive-Recon)
     * [Password Guessing and Cracking](./Penetration-Testing%3A-Password-Guessing-and-Cracking)
     * [Reverse Shells](./Penetration-Testing%3A-Reverse-Shells)
+    * [SUID Binaries](./Penetration-Testing%3A-SUID-Binaries)
   * Powershell
     * [Active Directory Administration](./Powershell%3A-Active-Directory-Administration)
     * [Configuration](./Powershell%3A-Configuration)
@@ -111,6 +112,7 @@
     * SEC440
       * [Federated Identity](./Working-Notes%3A-SEC440%3A-Federated-Identity)
       * [High Availability Project](./Working-Notes%3A-SEC440%3A-High-Availability-Project)
+      * [Redundant Infrastructure](./Working-Notes%3A-SEC440%3A-Redundant-Infrastructure)
       * [Wireguard](./Working-Notes%3A-SEC440%3A-Wireguard)
     * SYS255
       * [Week 1 Environment Setup Working Notes](./Working-Notes%3A-SYS255%3A-Week-1-Environment-Setup-Working-Notes)
