@@ -38,6 +38,7 @@ I try to avoid more than one blank line in a row in the markdown files.
 ### Software Used
 
 #### GitHub Wiki Sidebar
+
 I use [github-wiki-sidebar](https://www.npmjs.com/package/github-wiki-sidebar) to maintain the… sidebar *(shocker)*.
 
 #### Neovim
